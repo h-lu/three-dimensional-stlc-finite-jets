@@ -1,0 +1,258 @@
+\section{Increasing radius}\label{sec:outward}
+
+Suppose $\varepsilon=1$. Within one group $Y$ decreases
+on each $V$ interval, up to factors $1+o(1)$ from $S$
+connections. We show that $L_j=O(G+R)$, then bound the
+number of segments where $L_j$ is comparable to $G+R$.
+
+\subsection{Bounds from the two turns}
+Write $0,1$ for the ends of a complete $V$ interval, in
+order of time. Put $W=a C_jG-h_j L_j$ using the $V$ letter
+at the indicated turn, and use $i$ for the $H$ occurrence
+there. The letters at the two ends may differ.
+Since $\eta=1,-1$ at the two ends respectively,
+\eqref{eq:signedturn} and \eqref{eq:turn} give
+\begin{equation}\label{eq:outturn}
+ \begin{array}{ll}
+ W+L_j/\alpha-R_i/\beta\le o(N)&\text{at }0,\\
+ W-L_j/\alpha+R_i/\beta\ge -o(N)&\text{at }1,\\
+ \mathcal B=O(N)&\text{at both ends}.
+ \end{array}
+\end{equation}
+At every active $V$ point we have
+\begin{equation}\label{eq:outbound}
+ L_j=O(G+R),\qquad D_0=O(G+R),\qquad Q=C_jG+L_j+o(G+R).
+\end{equation}
+Indeed if $L_j\gg G+R$ at some point, then $l_j\gg r$
+throughout the sector and $G/L_j$ cannot increase along
+this segment except by a factor $1+o(1)$ since $b\ge1$.
+The inequality persists at its end. This contradicts
+\eqref{eq:joinL} if there is another $V$ segment in the
+interval, and the second line of \eqref{eq:outturn}
+otherwise. Now apply \eqref{eq:sharper} and \eqref{eq:portion}.
+
+From any active $V$ point $*$ to end $1$ we thus have
+\begin{equation}\label{eq:outint}
+ P_1-P_*=\sum_j\int(a C_jG-h_j L_j)\,|d\log Y|
+                              +o(G_*+R).
+\end{equation}
+Here $R$ can be taken anywhere in the interval. At each
+designated $V$ start,
+\begin{equation}\label{eq:outstart}
+ R=O(G_*).
+\end{equation}
+Otherwise the right side of \eqref{eq:outint} is at most
+$o(R)$ because the amounts $h_j L_j$ are nonnegative and
+the integral of $G$ is $O(G_*)$. But $P_1=R_{i(1)}+o(R)$
+by \eqref{eq:Nturn} and $P_*\le\Lambda_E^* r$ by
+\eqref{eq:design}, which is impossible for $K>\max_i U_i$.
+
+\subsection{When a transverse amount is comparable to the height}
+To retain entire cycles of designated starts satisfying
+\eqref{eq:outstart}, we bound the number of segments on
+which the transverse charge is comparable to $G+R$.
+
+\begin{lemma}\label{lem:outcount}
+The number of actual $V$ segments in complete $V$ intervals
+having a point at which $L_j\asymp G+R$ is bounded independently
+of the group and the word.
+\end{lemma}
+
+\begin{proof}
+Since $l_j/r$ tends to zero or infinity, any such point
+satisfies
+\begin{equation}\label{eq:outevent}
+ L_j\asymp G,\qquad R=o(G),\qquad
+                  j\text{ slow},\qquad h_j>0 .
+\end{equation}
+By \eqref{eq:outbound} and the same monotonicity of $G/L_j$
+as before, \eqref{eq:outevent} also holds at the end of
+that segment. We select just its end and put $d=l_j$ there.
+We bound their durations, then count orders of $d$ and ends
+of a given order.
+
+\noindent\textbf{Step 1. Duration estimates at selected ends.}
+There is no $S$ connection here since
+$D_0=O(\lambda_* d)=o(\lambda_*)$ and \eqref{eq:Sconn} holds.
+The next letter $k$ has unit $d_k=r/U_k$ or $l_k$, and
+$d_k=O(d)$ by \eqref{eq:outbound} and \eqref{eq:outevent}.
+Using height unit $\lambda_* d$ as in
+\eqref{eq:switchunits} gives
+$d d_k |p[V_j,V_k]|\lesssim\lambda_* d$.
+Take the coefficient of duration $j$ in \eqref{eq:pairvariation}
+equal to one and solve for the other two coefficients to
+cancel the plane derivative at this point. In scaled units
+$\partial q$ has two strictly positive limiting plane
+components and the next velocity is along one axis.
+Thus the coefficient of duration $k$ is $O(d_k/d)$
+and the prefix coefficient is $O(1/d)$. The bracket
+term in \eqref{eq:hinge} is $O(\lambda_*/d)$.
+For any set of these ends with $d\gtrsim D>0$ and
+selected durations $o(D)$, Corollary~\ref{cor:exc}(2)
+with $\Sigma=1/D$ bounds their number by twenty. Here
+$D$ may tend to zero.
+
+In addition, the sum of all durations in the group up to
+each selected end is $O(d)$. Indeed \eqref{eq:outturn}
+and \eqref{eq:outbound} at end $1$ of its interval give
+$\mathcal B_1=O(G_1+R)=O(\lambda_* d)$. Each earlier
+duration in this group contributes at least a positive
+constant times $\lambda_*$ times that duration, by
+\eqref{eq:mathB} and \eqref{eq:tder}.
+
+\noindent\textbf{Step 2. Distinct orders and partial intervals.}
+Fix $h=h_j>0$. Then $d\asymp Y/r^h$, which is nonincreasing
+up to factors $1+o(1)$ apart from the fixed field constants.
+Indeed along the group $r$ is nondecreasing and $Y$ is
+nonincreasing up to such factors. If there were twenty-two
+different orders of $d$, take one end of each order, in
+chronological order. Let $D$ be the penultimate size.
+The duration sum bound for the last one would give
+$o(D)$ for the preceding twenty-one selected durations,
+contradicting Step 1.
+
+Between the first and last selected ends of the same order
+and $h$, both $r$ and $Y$ stay comparable to their initial
+values since $h>0$. At most two $V$ intervals are cut short.
+At a selected joint, $C_j+\ell_j=C_k+\ell_k$ with
+$\ell_m=\lim L_m/G$ and $\ell_j>0$. Here $h_k\le h$ by
+Step~1, so either $\ell_k=0$ or $\ell_k\ge K_0\ell_j$.
+One ratio with exponent $h$ thus lies in a fixed compact
+subinterval of $(0,\infty)$. The ratios for this $h$ grow
+by at least $K_0>2$ at successive occurrences, giving the
+bound $C_{\rm part}$ per partial interval in
+Appendix~\ref{sub:partverify}.
+
+\noindent\textbf{Step 3. Complete intervals of comparable sizes.}
+Consider a complete $V$ interval with
+$k=\lim Y_1/Y_0>0$ and containing a selected end.
+Now $G\asymp G_0$, $R=o(G_0)$ throughout, and
+$P_0,P_1=o(G_0)$ by \eqref{eq:Nturn} and \eqref{eq:Azero}.
+Use $t=Y/Y_0$. In the limit each $V$ segment gives
+a decreasing interval of $t$, possibly a single point,
+covering $[k,1]$ in succession. By \eqref{eq:outbound},
+the limiting values of $Q/G_0$ on these intervals are
+\begin{equation}\label{eq:qt}
+ q(t)=C_j t^b+\mu_j t,\qquad
+ \mu_j=\lim\frac{\Lambda_j Y_0}{c_j^+ r_0^{h_j} G_0}\ge0 .
+\end{equation}
+The values agree at joints, including those with $S$
+connections by \eqref{eq:Sconn}. Thus $q$ is continuous.
+Put $\Delta t_j\ge0$ equal to the limiting decrease of $t$
+on each segment. From \eqref{eq:outint},
+\begin{equation}\label{eq:outid}
+ 0=b\lim\frac{P_1-P_0}{G_0}
+   =a(q(1)-q(k))-\sum_j(a+b h_j)\mu_j\,\Delta t_j .
+\end{equation}
+Indeed on each piece $b(a C_j t^b-h_j\mu_j t)
+=a t q'(t)-(a+b h_j)\mu_j t$, and $r/r_0\to1$
+uniformly.
+
+We claim $a q(1)\le0$ and $a q(k)\ge0$. At $1$ use
+the first line of \eqref{eq:outturn}. If $\mu_j>0$
+there, $L_j\asymp G$ implies
+\begin{equation}\label{eq:orderL}
+ 1=(a+h_j)\alpha+(b-1)\beta,\qquad
+ 1/\alpha-h_j-a=(b-1)\beta/\alpha\ge0 .
+\end{equation}
+Thus $a C_j+(1/\alpha-h_j)\mu_j\le0$ implies the claim
+there. At $k$ use the second line of \eqref{eq:outturn},
+which gives
+\[
+ a C_j k^b\ge(h_j+1/\alpha)\mu_j k .
+\]
+For $\mu_j>0$ this entails $C_j\ne0$ and $a+h_j\ge0$
+by \eqref{eq:AC}. This proves the other inequality.
+
+If $a\ge0$, every term on the right of \eqref{eq:outid}
+is nonpositive, and $h_j>0$ for $\mu_j>0$.
+Thus $\Delta t_j=0$ whenever $\mu_j>0$. If $a<0$,
+then $q(1)\ge0$ and $q(k)\le0$. But $q(t)/t^b$ is
+nondecreasing as $t$ decreases by \eqref{eq:qt} and
+$b\ge1$. Hence $q$ vanishes identically. For $\mu_j>0$
+we now have $C_j<0$, so $a+h_j\ge0$. Equality
+$a+b h_j=0$ would require $b=1$ and $a+h_j=0$,
+contrary to \eqref{eq:orderL} applied on that segment.
+Again \eqref{eq:outid} gives $\Delta t_j=0$ whenever
+$\mu_j>0$.
+
+In particular all selected durations on these complete
+intervals are $o(d)$ since $|f_j|\sim c_j^+ r^{h_j}$.
+For each order in Step 2, use Step 1 with $D$ any one
+of the comparable sizes, simultaneously on all the complete
+intervals between the first and last selected ends of that
+order. There are at most twenty selected ends on those complete
+intervals together. Including the two partial intervals,
+the bound over all $h$ and all orders is therefore
+$21|V|(20+2C_{\rm part})$.
+\end{proof}
+
+\subsection{Comparison of successive transverse intervals}
+By Lemma~\ref{lem:outcount} we may keep arbitrarily many
+consecutive complete cycles such that on their interior
+$V$ intervals
+\begin{equation}\label{eq:outfree}
+ L_j=o(G+R)\qquad\text{at all active }V\text{ points}.
+\end{equation}
+On each complete $V$ interval we have $R=O(G_0)$.
+Otherwise the integral in \eqref{eq:outint} from end $0$
+to end $1$ is at most $o(R)$. This gives
+$R_{i(1)}\le R_{i(0)}+o(R)$ by \eqref{eq:Nturn},
+contrary to increasing prices and
+$K>\max_i U_i/\min_i U_i$ for $i\in H$.
+
+All active $V$ points of this interval satisfying $R=O(G)$
+have a common coefficient $C_j=C$. Indeed $G/R$ is
+nonincreasing up to factors $1+o(1)$, so the same size
+condition holds from end $0$ up to each such point.
+At every intervening joint \eqref{eq:outbound} and
+\eqref{eq:outfree} give $Q=C_jG+o(G)$ on each side, and
+\eqref{eq:Sconn} gives agreement of the coefficients.
+
+For $k=\lim Y_1/Y_0\in[0,1]$, we obtain
+\begin{equation}\label{eq:outwhole}
+ R_{i(1)}-R_{i(0)}
+       =\frac{aC}{b}\,G_0(1-k^b)+o(G_0).
+\end{equation}
+In \eqref{eq:outint} the integral of each $L_j$ is
+$o(G_0)$ by \eqref{eq:outfree} and the bound by a constant
+times its maximum. On every segment starting at a positive
+limiting ratio $Y/Y_0$ the coefficient is $C$. Every
+remaining segment has integral of $G$ equal to $o(G_0)$.
+Integrating $Y^b$ against $|d\log Y|$ and using the
+relative errors on $r$ and at $S$ connections gives
+\eqref{eq:outwhole} by \eqref{eq:Nturn}.
+
+If $R\asymp G_0$, the first line of \eqref{eq:outturn}
+gives $a C G_0\le R_{i(0)}/\beta+o(G_0)$.
+Here $1=(a-1)\alpha+b\beta$ and $\beta\ge\alpha$, so
+$\beta\ge1/(|a-1|+b)$. Therefore
+\[
+ R_{i(1)}\le (1+1/(b\beta))R_{i(0)}+o(R).
+\]
+This contradicts the price ratio if
+\[
+ K>2\big(1+(|a-1|+b)/b\big)\max_i U_i/\min_i U_i,
+\]
+a requirement over a finite table. Hence on every such interval
+$R=o(G_0)$. Equation~\eqref{eq:outwhole} gives $aC=0$
+or $k=1$. In the latter case \eqref{eq:outturn} gives
+both $aC\le0$ and $aC\ge0$ since the end coefficients
+agree and \eqref{eq:outfree} holds. Thus $aC=0$ in all
+cases. For $a\ne0$ every designated $V$ start has $C_j=0$
+by \eqref{eq:outstart}, contrary to \eqref{eq:Csome}.
+
+For $a=0$, $G=Y^b$ changes by a factor $1+o(1)$ across
+the $H$ interval to the next $V$ interval. Since $R=o(G)$
+at the start of the latter and $r$ increases up to factors
+$1+o(1)$, the same bound holds throughout the $H$ interval
+and at the preceding turn. Thus the coefficient $C$ is
+common up to the end of the preceding $V$ interval.
+By \eqref{eq:dQlog}, with $o(G)$ in place of $C G$ by
+\eqref{eq:Azero}, and \eqref{eq:Sconn}, the change of $Q$
+along the $H$ interval is $o(G)$. It starts with $Q=O(G)$,
+and the logarithmic length is $O(|\log s|)$. Hence the
+next $V$ interval has the same coefficient. All designated
+$V$ starts in the interior therefore have identical $C_j$.
+But $C_{j_0}=0$ by the choice of height. This contradicts
+\eqref{eq:Csome} and completes the exclusion of increasing radius.

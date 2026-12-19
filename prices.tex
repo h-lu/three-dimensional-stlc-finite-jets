@@ -1,0 +1,220 @@
+\section{Two graphs obtained by charging for time}\label{sec:prices}
+
+Assuming Proposition~\ref{prop:ray}, we now construct ordered
+graphs and prove that their minimizing paths cannot return
+to the prescribed arc when the gap is sufficiently small.
+
+\subsection{Data and order of choice}
+We fix coordinates and horizontal penalties before choosing the
+lists and tests. The tests determine the initial points. Time
+prices come last.
+
+We allow a generic linear shear $P\mapsto P+zv$ of our
+original plane coordinates, leaving height unchanged. Use it
+before choosing the coordinates of Section~\ref{sec:ray}.
+In addition to all vertex fields, include among the slow
+fields for comparisons a constant convex combination of
+each pair of fast fields with opposite initial directions,
+chosen to vanish at zero. For each fast field $E$ and every
+field $W$ on these lists we require the following. In a flow
+box of $E$ with transverse first integrals $Y,Z$, where
+$dY(0)e_z=0$ and $dZ(0)=dz$, the order of $WY$ on the axis
+of $E$ is the order of the pair $(WY,WZ)$ there.
+Here $e_z$ denotes the vertical vector in the sheared coordinates.
+This choice is possible simultaneously. Along the axis take the
+class of $W$ modulo $E$, identifying the quotients analytically
+with a fixed two-dimensional space. Its first nonzero coefficient
+is well defined up to the induced change of basis at zero and
+a scalar from the choice of axis parameter. The requirement
+says that this coefficient is not parallel to the class of
+the chosen vertical vector. There are only finitely many
+proper affine subspaces of shear parameters to avoid. A zero
+class along the whole axis requires no choice. We take
+\eqref{eq:badtime} in the resulting coordinates.
+
+Fix finite lists of flow boxes for all pairs under consideration,
+including the interchanged fields and the reversed systems. We
+also permit any prescribed finite list of analytic plane
+projections $\pi$ taking zero to zero, with $D_P\pi(0)$ invertible.
+For the crossing count we use the projections with $D\pi(0)e_z=0$.
+The others serve only on lifted arcs in Section~\ref{sec:orientation}.
+Choose $b>0$ small in terms of the fixed coordinate changes
+and bounds at zero specified there. Take $0<a<b/4$ sufficiently
+small for \eqref{eq:exins} and \eqref{eq:largetrans}.
+These choices do not depend on the lists of positions or
+the time prices.
+
+For each time direction fix a finite ordered list of positions.
+At each position prescribe one vertex field, allowing any
+nonnegative duration, including zero. For each such pair of
+lists choose the following data of Definition~\ref{def:tests}
+before setting prices.
+\begin{itemize}
+\item The sources include zero, the outgoing half of every fast
+axis, and all source comparisons of
+Propositions~\ref{prop:fs}, \ref{prop:independent}
+and~\ref{prop:parallel}, with their final flows. We use
+both directions with their own signs of height.
+The fixed height bounds there may be chosen large
+in terms of the coordinate changes.
+\item Include the fixed families of \eqref{eq:profiles} that
+realize the short insertions \eqref{eq:su} for the applicable pairs, with a prescribed
+small error ratio. Include also the individual slow flows. Allow enough pieces for a prefix
+of one word, an insertion of at most three pieces, a suffix
+of a second word and a return word, also for their truncations.
+Ordinary flows of a vertex field include partial segments.
+\end{itemize}
+Part~\ref{part:sources} constructs these finite families
+independently of the arc to be tested.
+The path reaching a source need not be a word on either
+list. Its time bound enters $\tau$ in Definition~\ref{def:tests},
+while only durations at listed positions will incur charges.
+
+We call the chosen plane arc, including zero, the \emph{cut}.
+Under \eqref{eq:noaxis} it is the ray $P_r$. Otherwise take
+the projection of a common half-axis traversable both ways,
+write $P_r$ for its point at distance $r$ from zero and $F_0(r)$
+for the actual height there. The following choices specify the
+two starting heights and the common height used for comparison.
+In the last row take $0<\chi<\omega<\theta<d$.
+\begin{equation}\label{eq:initial-table}
+\begin{array}{l|cccc}
+ &G_+ &G_c&G_-&w(r)\\ \hline
+ \text{common half-axis}&F_0&F_0&F_0&0\\
+ \text{Proposition~\ref{prop:ray}(1)}& F&F&F&0\\
+ \text{Proposition~\ref{prop:ray}(2)}& F_\theta&F_\omega&F_\chi&r^h
+\end{array}
+\end{equation}
+In addition to sources, forward words may start at
+$(P_r,G_+(r))$ and reverse words at $(P_r,-G_-(r))$ in their
+own coordinates. In the first row these are already sources,
+so \eqref{eq:two-sources} applies to all comparisons.
+In the two ray cases the prescribed starting points need not
+be reachable from zero.
+
+Choose small fixed upper bounds on the source parameters $h$
+of Definition~\ref{def:tests}, the radii of the cut, and the
+total duration of each word. They give compact definable sets
+of choices and can be small enough to apply all the tests
+just described. We allow also additional short comparisons
+within these bounds, choosing the upper bounds for the individual
+parts strictly inside the ranges of the tests.
+
+\subsection{The gap between the graphs}
+Let $\Lambda_i>0$ be the price at position $i$, separately in
+each direction, and write $t_i$ for its duration. Denote
+by $\mathcal T$ all the data just chosen, including the two
+lists, the bounds and the initial sets. For a fixed vector
+$\rho^0$ with one factor $\rho_i^0\ge1$ per position of the two
+lists, put $\Lambda_i=\lambda\rho_i^0$, $\lambda>0$.
+For forward and reverse words minimize, in their respective
+coordinates,
+\begin{equation}\label{eq:min}
+ Z_*+b|P-P_*|+\sum_i\Lambda_i t_i ,
+\end{equation}
+where $(P_*,Z_*)$ is the true endpoint of the word from its
+chosen initial point. This minimum is attained by compactness.
+Denote the resulting functions by
+$U_\lambda$ and $-D_\lambda$, respectively, and put
+$e_\lambda=U_\lambda-D_\lambda$. They are definable, and
+$U_\lambda,D_\lambda$ have Lipschitz constant at most $b$
+in $P$. For fixed $\rho^0$ the slopes of the affine functions of
+$\lambda$ being minimized are bounded by the duration bound
+times $\max_i\rho_i^0$. Thus both graphs are jointly continuous
+in $(P,\lambda)$. For $V_j=(A_j,B_j)$ the reversed field in our
+convention is $(-A_j(P,-z),B_j(P,-z))$. In particular
+\[
+ R^{\rm rev}_j(-D_\lambda)
+  = B_j(P,D_\lambda)-dD_\lambda\,A_j(P,D_\lambda)
+  = R_j(D_\lambda).
+\]
+Thus we may exchange the two minimizations in studying
+\eqref{eq:reslow}. For the comparison below assign radius zero to any source,
+including a point on the common half-axis. This convention
+sets its weight $w$ to zero. We still use the true source
+position to compute the endpoint in \eqref{eq:min}.
+
+\begin{lemma}\label{lem:gap}
+At the same $P$ take any pair of forward and reverse candidates.
+Write $\Delta Z$ for the forward endpoint height minus the height
+of the reverse endpoint expressed in forward coordinates, $l$
+for the sum of the horizontal distances of these endpoints to
+$P$, and $r,s$ for the two initial radii. Then
+\begin{equation}\label{eq:gap}
+ \Delta Z+b l\ge c(l+w(r)+w(s)).
+\end{equation}
+Consequently for minimizers in both directions,
+\begin{equation}\label{eq:gapprice}
+ 2b|P|\ge e_\lambda(P)\ge
+ c(l+w(r)+w(s))+\sum_{\text{both words}}\Lambda_i t_i .
+\end{equation}
+Also $U_\lambda(0)=D_\lambda(0)=0$.
+\end{lemma}
+
+\begin{proof}
+In forward time start the first word at its source or at height
+$G_c(r)$, then follow the second word in the direction of
+return, using the durations already specified. At the end
+compare with the return source or with height $G_c(s)$.
+Let $t$ be the sum of durations of the words. Since the return
+flow differs from the identity by a function of Lipschitz
+constant $O(t)$, and the same holds for the forward flow,
+the gain \eqref{eq:gain} satisfies
+\begin{equation}\label{eq:gaptest}
+ J\ge-\Delta Z-a l+c_1(w(r)+w(s))-
+          C t\big(|\Delta Z|+l+w(r)+w(s)\big).
+\end{equation}
+Here $c_1>0$ may be taken as the smaller of
+$\theta-\omega,\omega-\chi$ in the interval case. Indeed the
+horizontal difference at the join is at most $l$. A vertical
+change at either end is transmitted with its original sign
+up to the indicated error.
+
+For two positive cut radii the upper bound for $J$ is
+$C t\max(w(r),w(s))$, since the test uses only the words.
+For a zero radius $J\le0$. Choosing $t$ small and $a<b/4$,
+we obtain
+$\Delta Z+C t|\Delta Z|\ge -b l/2+c_2(w(r)+w(s))$
+with $c_2>0$. Separating the two signs of $\Delta Z$ gives
+\eqref{eq:gap}. Adding the charges gives the lower bound in
+\eqref{eq:gapprice}. For the other bound take zero and empty
+words for both candidates. At zero each minimum is at most
+zero, so both are zero.
+\end{proof}
+
+\subsection{Restarting on the cut}\label{sub:restart}
+Consider minimizers for which $P\to0$, $\lambda\downarrow0$,
+$e_\lambda(P)=o(\lambda)$ and $\Lambda_i\ge\lambda$.
+The factors may vary. By \eqref{eq:gapprice} both durations
+are $o(1)$, so the duration constraints are slack.
+Both endpoints tend to zero since the graphs vanish there
+and have common Lipschitz bound $b$. Hence both words tend
+uniformly to zero. We claim that after any positive elapsed
+time the projected path of either word avoids the cut.
+
+In forward coordinates suppose the word meets it at radius
+$v$ after time $t'>0$. If the height falls short of $G_+(v)$
+by $\alpha>0$, the prefix has positive gain. By
+\eqref{eq:two-sources} and Proposition~\ref{prop:ray} only
+the last row of \eqref{eq:initial-table} with both radii
+positive is possible. The prefix test then has budget exactly
+$t'$. By \eqref{eq:neutral}, $v\le2r$, and by \eqref{eq:gapprice},
+\begin{equation}\label{eq:restart}
+ \alpha\le C t' r^h=o(\lambda t').
+\end{equation}
+Restart at $(P_v,G_+(v))$, keeping the positions of the suffix
+and shortening the interrupted position if necessary. This
+starting point is available since $v\to0$. By \eqref{eq:flow}
+the increase in the terminal height plus the horizontal penalty
+is at most $(1+o(1))\alpha$. If there was no shortfall,
+restart only lowers the initial height or keeps it fixed.
+The horizontal change at the endpoint is then $o(1)$ times the
+height decrease and the terminal cost cannot increase.
+In either case we save at least $\lambda t'$ in charges, a
+strict improvement. In reverse time we use $-G_-$ in the same
+argument.
+
+It follows that a continuous polar angle at positive elapsed
+times has range of length at most $3\pi$. Indeed, after subtracting
+the angle of the cut at the current radius, the range has length
+at most $2\pi$, and the angle of the cut oscillates by $o(1)$.

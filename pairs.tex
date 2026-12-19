@@ -1,0 +1,255 @@
+\subsection{Tests for opposite crossing signs}\label{sec:pairs}
+If two negative fields had opposite signs on the lifted arc,
+we could use one of the following comparisons. Their proofs
+in Part~\ref{part:sources} use only the fields, charts and
+prescribed bounds, so Section~\ref{sec:prices} can include
+the families before the heights and prices are chosen.
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.46\linewidth}>{\raggedright\arraybackslash}p{.48\linewidth}@{}}
+\hline
+Source test \eqref{eq:bothsrc}, any gain
+ & Insertion \eqref{eq:exins}, $m\gtrsim\lbase$\\
+\hline
+Independent fast fields (Prop.~\ref{prop:independent}) &
+Two slow fields (Prop.~\ref{prop:shortss})\\
+Same direction, distinct axes (Prop.~\ref{prop:parallel}) &
+Fast and slow, axis term bounded by the transverse coordinate
+(Prop.~\ref{prop:shortfs})\\
+Fast and slow, dominant axis term (Prop.~\ref{prop:fs}) &\\
+\hline
+\end{tabular}
+\end{center}
+We include both time directions and all applicable ordered
+pairs. Positive analytic changes of speed with positive value
+at zero affect durations by at most a fixed factor.
+Bounds on times can be reduced after the choices. The threshold
+along a Puiseux arc may depend on that arc and on the bound.
+
+\paragraph{\textbf{Two slow fields.}}
+We begin with \eqref{eq:vw} in any fixed orthonormal plane
+frame for which $Q(x)=(x,Y(x),H(x))$ tends to zero and the
+Puiseux germs $Y',H',\mu$ are bounded.
+
+\begin{proposition}\label{prop:shortss}
+If $d_1,d_2>0$ and $v_1v_2\le0$, then \eqref{eq:su}
+holds with $D_0(T)=\min(d_1(T),d_2(T))$ for the arc parameter
+$x$. The fields may coincide.
+\end{proposition}
+
+If the signs differ, use the frame of \eqref{eq:vw} for the lifted arc.
+The transverse coefficients in \eqref{eq:vw} have opposite
+signs and $d_i\gtrsim\lbase$. Proposition~\ref{prop:shortss}
+then gives the excluded insertion \eqref{eq:exins}. The
+same argument about comparable parameters applies when
+using any nonzero coordinate of positive Puiseux order
+as arc parameter.
+
+\paragraph{\textbf{One fast and one slow field.}}
+In a fixed flow box of the fast field, take $E=\partial_x$
+and $W=(a,f,g)$ with $W(0)=0$. Let $d$ be the order of the
+pair $(f(x,0,0),g(x,0,0))$, possibly infinite.
+
+\begin{proposition}\label{prop:shortfs}
+Let $Q(t)=(A(t),t,H(t))\to0$ be a Puiseux arc with
+$H(t)=O(t)$. Suppose either $d=\infty$ or $|A(t)|^d=O(t)$.
+If along the arc
+\[
+ L=A'f-a\ge0,\qquad D=H'f-g>0,
+\]
+then \eqref{eq:su} holds with $D_0(T)=D(T)$.
+\end{proposition}
+
+We give the proofs in Appendices~\ref{sec:profiles}--\ref{sec:shortpaths}.
+The essential uniformity is in Proposition~\ref{prop:window}.
+In the scaled flow box the reference motion uses at most
+three pieces from a fixed analytic family and adds vertical
+velocity $k\ge0$ and an error $\epsilon$ satisfying
+\[
+ \int k\ge c\,d_0,\qquad
+ \int|\epsilon|\le\eta\int k,\qquad \epsilon_X=0 ,
+\]
+where $d_0$ is a lower bound for the required vertical velocity
+on the chosen subinterval. In Proposition~\ref{prop:shortfs}
+the spatial scales are $(|A(T)|+T,T,T)$. The exact zero in
+the first component ensures that both the gain and the error
+are multiplied by $T$ on returning to the original coordinates.
+The same cancellation is needed when the two slow fields
+require very different longitudinal and transverse scales.
+Removing the added velocities gives the genuine endpoint
+estimate \eqref{eq:remove}.
+
+The arc-dependent representation in \eqref{eq:Bgood} estimates
+a derivative. The control uses \eqref{eq:Bt} and \eqref{eq:alpha}
+with bounded parameters. Equations \eqref{eq:alphaL} and
+\eqref{eq:Xstar} justify the analytic square root and the zero
+first error component. The bound in \eqref{eq:profiles} is
+restored at the actual starting point of each piece.
+
+When the term on the axis dominates, we need a source instead.
+In a fast flow box consider
+\begin{equation}\label{eq:fs}
+ \begin{split}
+ E&=(1,0,0),\qquad W=(a,f,g),\qquad W(0)=0,\\
+ f(x,0,0)&=c x^d+O(x^{d+1}),\quad
+ g(x,0,0)=e x^d+O(x^{d+1})
+ \end{split}
+\end{equation}
+with $d\ge1$, $c>0$, and use $t=y$.
+
+\begin{proposition}\label{prop:fs}
+Fix $C_0>0$. For every Puiseux arc $(A(t),t,H(t))\to0$ with
+\begin{equation}\label{eq:fstarget}
+ A>0,\qquad t=o(A^d),\qquad |H|\le C_0 t,\qquad
+ H'>(g/f)(A,t,H),
+\end{equation}
+there is a point $(x_*,t_*,z_*)$ of a fixed set of sources with
+\begin{equation}\label{eq:fsgoal}
+ D=H(t)-z_*>0,\qquad |x_*-A(t)|+|t_*-t|=o(D).
+\end{equation}
+This holds for every fixed small time bound on the sources,
+for all sufficiently small $t$. The sources are independent
+of the tested arc.
+\end{proposition}
+
+In Appendix~\ref{sec:fastslow} we select from finitely many
+positions $B(t)$ using Lemma~\ref{lem:position}. The limiting
+case $B\asymp t^{1/d}$ has reciprocal speed of order $1/t$.
+Lemma~\ref{lem:fslowend} uses three flows $E,W,E$ there.
+One first chooses a large fixed $L$ so that the middle
+duration $O(L^{-d})$ fits the source time bound and only
+then lets the target parameter tend to zero. At this scale
+a source need only respect the prescribed upper bound.
+
+In the fast flow box reflect the transverse coordinate if
+needed to have $t=Y>0$. Write
+\[
+ \widetilde q=(A(t),t,H(t)),\quad
+ E=\partial_X,\quad W=(a_1,f,g),\quad
+ n_1=dZ-\mu\,dt-\alpha\,dX .
+\]
+By \eqref{eq:fastangle} we have $|H|\le C b t$.
+Since the determinant with $E$ is negative, opposite signs
+give
+\begin{equation}\label{eq:conflict}
+ L_1=A'f-a_1>0,\qquad
+ H'f-g=-n_1 W+\alpha L_1\gtrsim\lbase .
+\end{equation}
+Let $d$ be the order of $(f,g)$ on the axis. If it is infinite
+or $|A|^d=O(t)$, Proposition~\ref{prop:shortfs} gives the
+forbidden insertion \eqref{eq:exins}. Otherwise $t=o(|A|^d)$, and $f$ has order
+$d$ on the axis by the initial shear. Thus
+$|A'f|\gg |A|$ and $a_1=O(|A|)$, so $A'f>0$.
+For $A>0$ we have $f>0$ and Proposition~\ref{prop:fs}
+gives a forbidden source comparison. For $A<0$ reverse time
+and negate $X,Z$. In these coordinates the new field has
+components $(a_1,-f,g)$ at the corresponding point, the arc
+has components $(-A,t,-H)$, and both inequalities in
+\eqref{eq:conflict} persist. The reverse source comparison
+is equally impossible.
+
+\noindent\textbf{Two fast fields with opposite initial directions.}
+Their convex combination chosen to vanish at zero is a negative
+slow field. If the signs of the fast fields differ, the
+combination has either zero determinant or sign opposite to
+one fast field. Both possibilities have been excluded.
+
+\subsection{Independent and parallel fast fields}\label{sub:fast-pairs}
+Let the fields be $E,W$, with independent horizontal velocities
+at zero. Choose an analytic first integral $t$ of $E$ and $a$ of
+$W$, with $Et=Wa=0$ and $Ea,Wt>0$. Choose $Z$ a first integral
+of $E$ with $dZ(0)=dz$. We take all three coordinates zero at
+zero, and $da(0),dt(0)$ dual to the two velocities on the plane
+and zero on $e_z$. These choices follow from local analytic
+flow boxes. The two fields increase $a$ and $t$ separately.
+The height equation is $dZ=k(t,a,Z)\dd t$, $k=WZ/Wt$ analytic.
+
+\begin{proposition}\label{prop:independent}
+Fix $C_0>0$. Include the chart with $E,W$ interchanged,
+swapping $a,t$ and using a first integral of $W$ for height
+with the same differential $dz$ at zero. Suppose that $a,t$ strictly increase along a
+Puiseux arc from zero. In both choices of coordinates assume
+$|Z|\le C_0\max(a,t)$ and let $n$ be a covector along the
+arc annihilating its tangent, with positive height component
+and $nE,nW<0$. There are fixed sources in
+Definition~\ref{def:tests} which, under any given small
+time bound, reach the same $a,t$ with strictly smaller
+height for every sufficiently small point of the arc.
+\end{proposition}
+
+The construction in Appendix~\ref{sec:fastpair} uses the
+larger coordinate as parameter and the actual height
+equation \eqref{eq:actual}.
+
+Since the two fields increase $a$ and $t$ separately,
+opposite determinants would place the tangent
+in the strict positive or strict negative quadrant. In the
+latter case pass to reverse time with reverse horizontal
+coordinates and negated height. The covector is then the
+negative of the transformed covector, preserving both
+negativities and positivity of its height component. Now both
+coordinates increase. By \eqref{eq:qsmall} and invertibility
+on the plane their maximum is comparable to $r$, and the
+height relative to it is bounded in both choices of first
+integral for height. The vertical vector is preserved at
+zero in both charts, so $n$, which is close to $dz$, has
+positive height component in both. Proposition~\ref{prop:independent}
+therefore contradicts \eqref{eq:bothsrc}.
+
+For two fields in the same initial direction we use the order
+of separation of the axes. In a flow box of the
+first field and after changes of speed, let
+\begin{equation}\label{eq:parallel}
+ \begin{split}
+ E&=(1,0,0),\quad W=(1,f,g),\qquad c>0,\quad d\ge1,\\
+ f(x,0,0)&=c x^d+O(x^{d+1}),\quad
+ g(x,0,0)=e x^d+O(x^{d+1}).
+ \end{split}
+\end{equation}
+Let $Y,Z$ be the $y,z$ coordinates at $x=0$ on the $W$-orbit
+and write $b=-Y$, $t=y$, $s=d+1$. Here the letters $b,s$ refer only to this local comparison.
+The expansions at the section are given in \eqref{eq:bc}.
+
+\begin{proposition}\label{prop:parallel}
+Fix $C_0>0$. For \eqref{eq:parallel} there exist sources in
+Definition~\ref{def:tests} with the following property for
+every Puiseux arc $(x(t),t,H(t))\to0$ satisfying
+\[
+ x,t,b>0,\qquad |H|\le C_0 t,\qquad H'>g/f
+\]
+at its points. For every fixed small bound on the source times,
+at each sufficiently small $t$ there is a source point
+$(x(t),t_*,z_*)$ with
+\begin{equation}\label{eq:fasttrial}
+ z_*<H(t),\qquad |t_*-t|=o(H(t)-z_*).
+\end{equation}
+\end{proposition}
+
+By \eqref{eq:bcest} the inverse speeds grow like the integrable
+power $(b+t)^{-d/(d+1)}$. Restoring $x$ after a height gain $D$
+can require truncation by $O(x^{1-d}D)$, but the lost transverse
+motion is only $O(x^d x^{1-d}D)=o(D)$.
+
+We return to the lifted arc, with $b$ again denoting the
+horizontal penalty. If the determinants have opposite signs,
+the limiting plane
+tangent must be parallel to the common initial direction.
+Use reverse time and negated height if necessary to have
+both pointing outwards. Straighten the first field $E$ and
+use its $x$ coordinate as time for both, so that
+$E=(1,0,0)$, $W=(1,f,g)$ and $x\asymp r$ is positive.
+Use $y,z$ at the section $x=0$ also for the transverse
+first integrals $Y_W,Z_W$ of $W$. Reflect $y$ to have
+$t=y>0$. By \eqref{eq:fastangle}, $|z|\le C b t$ and
+opposite signs require $Y_W<0$. If the axes agree, however,
+$Y_W=t+O(x)(|t|+|z|)>0$. Otherwise the expansion
+\eqref{eq:bc}, with nonzero coefficient $c$ by the generic
+shear, gives
+\[
+ 0<t-Y_W=c x^{d+1}/(d+1)+O(x^{d+2}+xt).
+\]
+Since $t\le t-Y_W$, we have $c>0$, $t=O(x^{d+1})$
+and $f>0$. As in \eqref{eq:conflict}, $x'f-1>0$ and
+$H'>g/f$ for height $H(t)$. Proposition~\ref{prop:parallel}
+gives the forbidden comparison. This completes the proof
+of agreement on the lifted arc.
+

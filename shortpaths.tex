@@ -1,0 +1,215 @@
+\section{Short paths for pairs involving a slow field}\label{sec:shortpaths}
+
+We now use Proposition~\ref{prop:window} to construct actual
+motions between points near a Puiseux arc. For
+Propositions~\ref{prop:shortfs} and~\ref{prop:shortss} the
+goal is \eqref{eq:su} with the parameters and coordinates
+specified in Sections~\ref{sub:insert}--\ref{sec:pairs}.
+
+In fixed coordinates suppose the reference velocity is
+$V+k e_z+\epsilon$, with $k\ge0$, $m_*=\int k$ and
+$\int|\epsilon|\le\eta m_*$. If the nonnegative coefficients in
+$V$ have integrated sum at most $w$ sufficiently small,
+then $L=O(w)$ in \eqref{eq:strip}. Keeping these coefficients
+and removing the last two terms changes the endpoint by
+\begin{equation}\label{eq:remove}
+ -m_* e_z+O\big((\eta+w(1+\eta))m_*\big).
+\end{equation}
+
+\subsection{A fast field and a slow field}
+The first direction may need a larger spatial unit than
+the other two. We use the vanishing of the first error
+component in \eqref{eq:ref}.
+
+\begin{proof}[Proof of Proposition~\ref{prop:shortfs}]
+Put $b=|A(T)|+T$ and use $x=b X$, $y=T u$, $z=T Z$.
+Take the fields $b E$ and $W$. In these coordinates the first
+is $\partial_X$ and the second is
+\[
+ (a/b,f/T,g/T)(b X,T u,T Z).
+\]
+The latter belongs to a fixed definable family with parameters
+$b,T$. On bounded boxes the field and its first derivatives are
+bounded along the chosen parameters. Indeed $T\le b$ and
+$f,g$ each belong to the analytic ideal $(x^d,y,z)$, omitting
+$x^d$ if $d=\infty$. For finite $d$ we have $b^d=O(T)$.
+On a fixed interval around one the transformed curve
+$(A(Tu)/b,u,H(Tu)/T)$ has bounded slopes by \eqref{eq:euler}.
+The quantities \eqref{eq:LD} on it are $L(Tu)/b$
+and $D(Tu)/T$, the latter bounded below by $cD(T)/T$.
+
+By Proposition~\ref{prop:window} we have \eqref{eq:ref}.
+On returning to the original coordinates, both $k$ and the
+error are multiplied by $T$, because $\epsilon_X=0$.
+Thus $m_*\ge c_* D(T)$ and \eqref{eq:remove} proves
+\eqref{eq:su} for small $\eta,w_0$.
+To check the precise form of the controls, the initial
+point has norm comparable to $b$ in the original space
+coordinates. This follows from the leading powers and the
+invertible coordinate change. The actual motion stays at
+distance $O(w_0 b)$ from it by $W(0)=0$ and the coefficient
+$b$ of $E$ in the coordinate scaling. At the start $Q_*$ of
+each actual piece, $b/|Q_*|$ is therefore bounded. If
+$R=\max(1,b/|Q_*|)$, replace $l$ by $R l$, the slow profile
+by $R^{-1/2}$ times itself and take
+$\rho^2=b/(R|Q_*|)$ in \eqref{eq:profiles}. These extra factors
+are compact parameters. We can reduce $w_0$ in advance by any
+fixed factor needed for the duration bound.
+\end{proof}
+
+\subsection{Two slow fields}
+The two scales now depend on the tangent and the two
+transverse velocities in \eqref{eq:vw}.
+
+\begin{proof}[Proof of Proposition~\ref{prop:shortss}]
+We first choose a flow box, then bound its derivatives and
+apply the comparison in the box.
+
+\noindent\textbf{Step 1. Choice of field and scales.}
+If $d_i\ge K |v_i|$ for some $i$, with a sufficiently large
+fixed $K$, follow the arc by $\dot x=a_i$ for a small fixed
+time, starting at $T$. Since $a_i=O(x)$ the arc parameter
+stays between $T/2$ and $2T$ and $d_i(x)\asymp d_i(T)$.
+By \eqref{eq:vw} this reference motion uses $W_i$ with additional
+velocity $d_i e_z$ and error at most
+$(1+\sup|\mu|)d_i/K$. Thus \eqref{eq:remove} gives the result.
+
+Otherwise $v_1v_2<0$ and $d_i<K |v_i|$. Interchange the indices
+so that $m_0=|v_1(T)|\ge |v_2(T)|$, and set
+\[
+ M_0=\max\{m_0,|a_1(T)|,|a_2(T)|\},\qquad
+ 0<m_0\le M_0\lesssim T .
+\]
+Use $E=W_1+\theta W_2$, $W=W_2$ with $\theta=0$ or $1/4$.
+The transverse coefficient $v_E=v_1+\theta v_2$ has the sign
+of $v_1$ and magnitude at least $3m_0/4$ at the center. We can
+choose $\theta$ so that the plane velocity of $E$ there has
+magnitude at least $c M_0$. Indeed if $|a_2(T)|=M_0$, one
+choice gives $|a_1+\theta a_2|\ge M_0/8$ at $T$.
+If $|a_1(T)|=M_0$ use $\theta=0$, and if $m_0=M_0$ use
+the bound on $Y'$. Choose a signed coordinate $x_0$ from
+$x,y$ so the corresponding component of $E$ is at least
+$c' M_0$. Denote the other signed plane unit vector by
+$e_\perp$, with sign to be chosen. All these choices can be
+fixed for small $T$ by definability.
+
+Use the map
+\begin{equation}\label{eq:psi}
+ \Psi(X,t,Z)=\exp(XE)(Q(T)+m_0 t e_\perp+m_0 Z e_z).
+\end{equation}
+Here $\exp(XE)$ denotes the flow for time $X$.
+The columns of $D\Psi$ are
+\begin{equation}\label{eq:cols}
+ E(\Psi),\quad m_0(e_\perp+O(|X|)),\quad m_0(e_z+O(|X|)).
+\end{equation}
+The first column changes from its central value by at most
+$C(M_0|X|+m_0(|t|+|Z|))$, by the Lipschitz bound and the
+integral equation. Thus after division by $M_0,m_0,m_0$
+respectively, the matrix and its inverse are bounded in a
+fixed small box. The normalized matrix is uniformly close
+to its central value, whose determinant has modulus at least
+$c'$. Integrating on line segments gives, on a small enough box,
+\[
+ |\Psi(\xi)-\Psi(\xi')|\gtrsim
+ |\operatorname{diag}(M_0,m_0,m_0)(\xi-\xi')|,
+ \qquad \xi=(X,t,Z).
+\]
+In particular the chart is one-to-one.
+
+\noindent\textbf{Step 2. The curve and the second field.}
+Parametrize the arc by $x=T+M_0 u$. In a small fixed
+$u$-interval around zero its coordinates in \eqref{eq:psi}
+satisfy
+\begin{equation}\label{eq:ucontrols}
+ |X|+|t|+|Z|\le C |u|,\qquad
+ |X_u|+|Z_u|\le C,\qquad 0<c\le t_u\le C
+\end{equation}
+after choosing the sign of $e_\perp$. In fact on a sufficiently
+small relative interval about $T$, by the leading terms in
+\eqref{eq:vw},
+\[
+ E(Q)=a_E Q'+v_E e_y+O(m_0)e_z,\qquad
+ |a_E|\lesssim M_0,\qquad |v_E|\asymp m_0 .
+\]
+Solve $D\Psi(X_u,t_u,Z_u)^{\mathsf T}=M_0 Q'$ by determinants.
+The numerator of $t_u$ divided by $M_0 m_0$ is
+$\det(E,Q',e_z)+O(|X|m_0)$, with leading term $-v_E$.
+The bound on the error holds because the component parallel
+to $Q'$ contributes zero. The same cancellation bounds the
+numerator of $Z_u$ by $C M_0 m_0^2$ and this bound for $X_u$
+follows directly from \eqref{eq:cols}. Integration and local
+continuation from $u=0$ prove \eqref{eq:ucontrols}. In particular
+the transformed arc has the form $(A(t),t,\mathcal H(t))$
+with bounded slopes on a fixed interval. It is definable,
+since all the maps used here are definable on their restricted
+domains.
+
+The field $(D\Psi)^{-1} W(\Psi)=(a,f,g)^{\mathsf T}$ belongs
+to a fixed definable family, treating the central point and
+$m_0$ as parameters. We prove the uniform bounds required by
+Proposition~\ref{prop:window}. Every point of the box in
+\eqref{eq:psi} is within $C m_0$ in the original space of an
+arc point $Q(x_*)$ in the small relative interval. Indeed,
+from $Q(T)$ follow $\dot x=a_E(x)$ on the arc for time $X$.
+It stays in the interval for small enough $|X|$, and the
+velocity differs from $E$ by $O(m_0)$ by \eqref{eq:vw}.
+Gronwall's inequality gives the assertion, including the
+initial transverse shift.
+
+At this $Q(x_*)$ both $E,W$ are multiples of $Q'$ with
+coefficients $O(M_0)$, up to $O(m_0)$. If $m_0\asymp M_0$,
+the column bounds suffice. If $m_0=o(M_0)$ then
+$|a_E|\gtrsim M_0$. Subtracting a bounded multiple of $E$
+from $W$ gives $O(m_0)$, also at $\Psi$ by Lipschitz
+continuity. Thus $a,f,g$ are bounded in both cases.
+Derivatives in $t,Z$ of both $D\Psi$ and $W(\Psi)$ are
+$O(m_0)$ by \eqref{eq:psi} and bounded second derivatives
+of the flow. Since $\|(D\Psi)^{-1}\|\lesssim 1/m_0$, this
+bounds the corresponding derivatives of $(a,f,g)$.
+
+In the remaining direction
+\[
+ \partial_X(a,f,g)^{\mathsf T}=(D\Psi)^{-1}[E,W](\Psi).
+\]
+Write $R_i=W_i(Q)-a_i Q'$. By \eqref{eq:vw} and the Puiseux
+expansions $R_i=O(m_0)$ and $R_i'=O(m_0/T)$ on the relative
+interval. Also $|a_i'|\le C$ by the chain rule. Hence
+\[
+ [E,W](Q)=(a_E a_2'-a_2 a_E')Q'
+             +O(m_0)+O(M_0 m_0/T).
+\]
+Indeed in $a_E(d/dx)W(Q)-a_2(d/dx)E(Q)$ the two terms
+in $Q''$ cancel. The bracket is Lipschitz, so the same
+argument as for $W$ bounds the derivative in $X$.
+
+\noindent\textbf{Step 3. Signs and the original coordinates.}
+Along the transformed arc let $L=A'f-a$ and
+$D=\mathcal H'f-g$. Returning to the original coordinates gives
+\[
+ W=\gamma Q'-L E-m_0 D K_Z,\qquad
+ K_Z=\Psi_Z/m_0=e_z+O(|X|)
+\]
+for some $\gamma$. By \eqref{eq:vw} and $d_i<K|v_i|$,
+$\det(Q',W_i,K_Z)=v_i+O(|X|\,|v_i|)$, and the analogous
+estimate holds for $E$ since $|v_E|\asymp m_0$. Taking
+determinants, then applying $n$, gives
+\[
+ L=-(1+O(|X|))v_2/v_E>0,\qquad
+ m_0 D\,n K_Z=d_2+L(d_1+\theta d_2).
+\]
+We may keep $n K_Z$ in $[1/2,2]$. Therefore
+$D\ge c D_0(T)/m_0$, by \eqref{eq:ucontrols} and the
+Puiseux expansions.
+
+Apply Proposition~\ref{prop:window} to obtain \eqref{eq:ref}.
+Under $D\Psi$ the integrated vertical addition becomes
+$m_* =m_0\int k\ge c_* D_0(T)$ up to an error bounded by
+$C\sup |X|\, m_*$. The other integrated error has norm
+at most $C\eta m_*$ by \eqref{eq:cols} and $\epsilon_X=0$.
+The initial box in $X$ and then $\eta,w_0$ may all be taken
+sufficiently small. Formula \eqref{eq:remove} gives
+\eqref{eq:su} in the original coordinates. Only nonnegative
+combinations of $W_1,W_2$ are used, since $E=W_1+\theta W_2$.
+One can include $W_2$ twice in \eqref{eq:profiles}, multiplying
+one profile by $\sqrt{\theta}$.
+\end{proof}

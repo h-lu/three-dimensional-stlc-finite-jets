@@ -1,0 +1,188 @@
+\section{Estimates at turns and transverse switches}\label{app:turnunits}
+We verify the motion estimates in Section~\ref{sec:unbalanced}
+and the integration along radial intervals in Section~\ref{sec:turns}.
+We then check the spatial scales for the second variation and
+two counts used in the separate directions of motion.
+
+\subsection{Motion within the three classes}\label{sub:movement}
+We prove \eqref{eq:movement} between successive occurrences
+of $E$, first for fast fields and then by propagation through
+the slow ones.
+The common determinant sign is $-\varepsilon$,
+by using $E$ and $\partial Y\asymp Y$. On $H$ segments
+\eqref{eq:axisdet} gives the height and price bounds, so
+$r f_i=o(Y)$. This proves the sign of $u_i(0)$ by
+$\partial r\asymp r$. With $r_+$ the larger radius on such
+a segment, the duration is $O(r_+)$ and
+$r_+^{h_i+1}=o(Y)$ at that end. Integration of
+$|\dot Y|\lesssim r^{h_i}+Y+|z|$ gives the relative change
+asserted, absorbing $O(r_+)\sup Y$.
+
+For fast $j\in V$, \eqref{eq:axisdet} gives
+$\lambda_*=O(r^{h_j})$ and $z=o(r^{h_j})$. Thus $f_j$ is
+asymptotic to its axis term. Since
+$u_j\partial Y=o(r |f_j|)$ we get its sign.
+Constancy of $Y_j$ and \eqref{eq:axisdet} give comparability
+of the radii throughout this segment. Its duration is then
+$o(r)$ since $Y\ll r^{h_j+1}$, proving the assertion on $r$.
+
+To propagate the height estimate start at an $E$ segment
+and proceed in time direction $-\varepsilon$ up to another
+$E$ segment. For fast $j\in V$, $|g_j|\lesssim |f_j|$
+and $Y$ increases in this direction, so the estimate
+propagates. At entry into a slow segment in this traversal,
+\eqref{eq:cross} gives
+\[
+ r\lambda_*\lesssim |(\partial r) f_j-(\partial Y)u_j|
+         \lesssim r(r^{h_j}+Y+|z|).
+\]
+Here $u_j=O(r)$ by \eqref{eq:qsmall}. For $j\in V$ this
+implies $\lambda_*=O(r^{h_j})$ and $Y+|z|=o(r^{h_j})$
+at entry. The duration is $o(1)$, so $r$ changes by a
+factor $1+o(1)$ and integration of the bounds on $f_j,g_j$
+gives $Y+|z|=o(r^{h_j})$ throughout. Thus $f_j$ again has
+its axis term as leading term. The determinant gives its
+sign, and $|g_j|\lesssim|f_j|$ propagates the height
+estimate. For $j\in S$ the same entry inequality gives
+$\lambda_*=O(Y)$ and $|z|=O(Y)$. Both transverse components
+of the field are $O(Y+|z|)$ so the assertions follow by
+integration. The finite induction proves \eqref{eq:movement}.
+
+\subsection{Integration along a radial interval}\label{sub:radialintegral}
+We derive \eqref{eq:dQlog} from \eqref{eq:PQdot}
+using $|u_i|\gtrsim1$ on an $H$ segment. We have $r f_i/Y=o(1)$ by \eqref{eq:movement}. The term
+with $u_Y$ contributes $O(Y|P|)$. By \eqref{eq:AC},
+\[
+ rY|\partial_Y g_i|\le C G+O(rY|z|).
+\]
+Use \eqref{eq:zeuler} and the second bound
+in \eqref{eq:qlower}. When $A_i=0$ the $C G$ term can be
+replaced by $o(G)$. On $S$ connections the increments of
+$Q$ are $o(G+R+|Q|)$. More precisely they are
+$o(G+|Q|)$ since $\lambda_*=o(D_0)$.
+
+Starting at a turn, integrate towards larger $r$ if
+$a\ge0$ or $G=0$, and towards smaller $r$ if $a<0$.
+Thus $G$ is nondecreasing up to factors $1+o(1)$.
+On any portion traversed, if $a\ne0$ the integral of
+$G$ against $|d\log r|$ is bounded by a constant times
+its final value, since $Y$ varies by a factor $1+o(1)$.
+If $a=0$ then $A_i=0$ on every $H$ segment and the
+corresponding integral of $o(G)$ is $o(G)$.
+Here all small coefficients in the estimates have positive
+power bounds and the logarithmic length is $O(|\log s|)$.
+In particular the coefficient of $|Q|$ integrates to $o(1)$.
+The integral of $O(RY)$ is $O(\lambda_* Y\max r)=o(\lambda_* r)$
+even at the smaller radius, since $Y=o(r)$ there.
+By \eqref{eq:Qturn} the negative part at the initial turn
+is bounded by $C G$ with a possible extra $C\lambda_* l_j$
+for fast $j$. This extra term is $o(R)$ at any subsequent
+point in the integration. For increasing $r$ this follows
+from $l_j=o(r)$ at the start. For decreasing $r$, the
+initial $l_j$ is at most $(1+o(1))$ times the same
+expression at the current radius, still $o(r)$. Applying
+the integral inequality to the negative part of $Q$
+proves \eqref{eq:qlower}.
+
+\subsection{Four choices of units}\label{sub:switchunits}
+In the notation of \eqref{eq:HVS} and \eqref{eq:dHV}, freeze the
+plane units $r,Y$ and the time unit $\tau$ of each field
+($d_i,l_j,1$ on $H,V,S$, respectively). Let $B$ denote
+the local height unit in this appendix. In every row of
+the following table the scaled fields, with derivatives
+through order two, and the covector divided by $B$ in
+the scaled coordinates are bounded.
+\begin{equation}\label{eq:switchunits}
+\begin{array}{@{}llll@{}}
+ \text{Location}&B&\text{Bound used}&\text{Plane variation fixed at}\\ \hline
+ \text{End of an }S\text{ string}&\lambda_*&
+    D_0=O(\lambda_*)&\text{switch}\\
+ \text{Turn in Lemma~\ref{lem:turn}}&M&
+    \eqref{eq:turnM}&\text{original endpoint}\\
+ \text{End in }\eqref{eq:outevent}&\lambda_*d&
+    \eqref{eq:outbound},\ d=l_j&\text{switch}\\
+ V\text{ joint in }\eqref{eq:inorder}&G&
+    \eqref{eq:inV},\ \eqref{eq:joinL}&\text{original endpoint}
+\end{array}
+\end{equation}
+We translate height to the chosen point, which is optional
+in the first row since $|z|=O(\lambda_*)$. In all rows
+$D_0=O(B)$, $B=O(Y)$ and $\lambda_*\tau=O(B)$.
+For the third row use $G\asymp\lambda_*d$ and $d_k=O(d)$.
+For the fourth, at a joint $L_j+L_k=O(G)$. Any intervening
+$S$ connection in the second or fourth row has
+$\lambda_*=o(D_0)$ by \eqref{eq:Sconn}.
+
+For an active $H$ or $V$ field at its end,
+$\tau|z|=o(B)$ by \eqref{eq:zeuler}, since $\tau\to0$ and
+$\Gamma=o(\lambda_*)$. For an active $S$ field, $\tau=1$
+and $|z|=O(B)$. The plane bounds are
+$\tau|u|\lesssim r,\ \tau|f|\lesssim Y$. They hold through
+two scaled derivatives on fixed small boxes by the axis
+orders. Indeed the axial part of $f$ costs $O(\tau r^h)$,
+the rest $O(\tau(Y+|z|+B))$, using also the bound on
+$\tau|z|$. For the $u$ component use $\tau=O(r)$ for a
+fast field and $u(0)=0$ for a slow field.
+The active identity $pV=-\Lambda$ and $p_z\to1$ give
+\[
+ \tau|g(r,Y,0)|\lesssim \tau\Lambda+D_0+\tau|z|=O(B).
+\] The absolute estimate
+\eqref{eq:absolute} for this individual series extends
+the bound to the box. The height-dependent term in $g$
+is $z$ times an analytic function. After translation and
+scaling its size, including two derivatives, is bounded
+by $C\tau(|z|+B)/B$.
+
+The resulting bounds also hold in the charts of
+\eqref{eq:chartH} by Appendix~\ref{sub:chartverify}. They give
+$\tau_i\tau_j |p[V_i,V_j]|\lesssim B$ for adjacent fields.
+The intervening $S$ flows in the second and fourth rows
+are $I+o_{C^2}(1)$, so pulling a scaled field back through
+them changes it by $o_{C^1}(1)$.
+
+\subsection{Selected ends in a partial interval}\label{sub:partverify}
+In Step~2 of Lemma~\ref{lem:outcount} fix an order of
+$d=l_j$ and a value $h=h_j>0$. We bound the number
+of selected ends in a single $V$ interval or part thereof.
+At most one selected end there faces $H$. At every other
+one the next letter $k\in V$ satisfies $h_k\le h$ since
+$d_k=O(d)$, and, writing $\ell_m=\lim L_m/G$ at the joint,
+\[
+ C_j+\ell_j=C_k+\ell_k,\qquad \ell_j>0 .
+\]
+If $h_k<h$, then $\ell_k=0$ and $\ell_j$ is a positive
+difference of two field coefficients. If $h_k=h$, then
+$\ell_k\ge K_0\ell_j>2\ell_j$ and
+$C_j-C_k\le\ell_k\le2(C_j-C_k)$. Thus at least one
+side with order $h$ has its limiting amount ratio
+in a fixed compact subinterval of $(0,\infty)$, using
+the finite list of positive differences. With no such
+difference these joints cannot occur. In chronological
+order along this $V$ interval, the amount ratios of equal
+$h$ at distinct occurrences increase by at least the
+factor $K_0$ in the limit, because $r$ changes by a factor
+$1+o(1)$ and $Y^{1-b}$ does not decrease up to such factors.
+A single occurrence can account for at most two joints.
+Writing $m_+,M_+$ for the least and greatest positive
+differences, the compact interval can be taken to be
+$[m_+,2M_+]$. Hence one partial interval contributes at most
+\[
+ C_{\rm part}=1+2\big(1+\lceil\log_2(2M_+/m_+)\rceil\big)
+\]
+selected ends of the given order and $h$. Take $C_{\rm part}=1$
+if there is no positive difference.
+
+\subsection{Subdivision by the order of the radius}\label{sub:gridverify}
+For \eqref{eq:grid} the finite list of ratios has minimum
+$\theta>1$. Use $(0,c_*/2)$ and divide $[c_*/2,1]$
+geometrically with ratio $\sqrt\theta$, shortening the
+last interval and assigning each internal endpoint to
+the interval on its right.
+If all $h_j=0$ we need no subdivision. Each internal division
+point separates the cycles below it from those at or above
+it, since $\alpha$ is nondecreasing.
+Removing at most two cycles at each division suffices to
+leave runs of whole cycles, one of which can be arbitrarily
+long.
+Thus when either end satisfies $\alpha\ge c_*$ from \eqref{eq:pressure}, $\alpha_s/\alpha_l$ is smaller than every
+ratio in \eqref{eq:grid}.

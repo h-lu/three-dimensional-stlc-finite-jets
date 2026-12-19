@@ -1,0 +1,494 @@
+\section{Comparison across a radial interval}\label{sec:passage}
+
+For $\varepsilon=-1$, fix a complete $H$ interval between
+$j,k\in V$, including all intervening $S$ segments.
+The end of $j$ and the start of $k$ have subscripts $l,s$
+respectively. Although $Y_s\sim Y_l$, we may have
+$r_s=o(r_l)$. When $C_j$ or $C_k$ vanishes we must
+recover the individual height terms. We use one chart for
+the whole interval and fix the intermediate radii exactly.
+
+\subsection{A chart for the first radial field}
+Let $i$ be the first actual $H$ letter between $j,k$.
+Keep $r$ and change $Y,z$ to their initial values on
+$r=0$ along $V_i$, using the calibrated coordinates of
+\eqref{eq:monom}. These are among the further charts
+of Section~\ref{sec:unbalanced}. The field is now
+$(-U_i(q),0,0)$ with $U_i(0)=U_i>0$.
+This preserves the physical duration and price.
+
+At all interior
+points we have $\lambda_* r=O(Y)$ by \eqref{eq:movement}
+at an earlier $H$ point of the same group and the directions
+of motion. Thus $r|z|=o(Y)$. Integration using $r$ as
+variable shows that the new second coordinate differs
+from the old by $O(r^{h_i+1}+r(Y+|z|))=o(Y)$. The height
+still satisfies \eqref{eq:movement}. At new height zero
+the inverse change has the finer estimates
+\begin{equation}\label{eq:chartH}
+ Y_{\rm old}=Y+o(Y),\qquad z_{\rm old}=o(G).
+\end{equation}
+Indeed at height zero \eqref{eq:absolute} and \eqref{eq:Azero}
+give $r\sup|f_i|=o(Y)$ and $r\sup|g_i|=o(G)$ on the box
+$|r'|\le2r,\ |Y'|\le3Y$. Integrating from $r'=0$ proves
+\eqref{eq:chartH}. Appendix~\ref{sub:chartverify} proves it
+with weighted derivatives and transforms the fields.
+In particular, if $m\in V$, then $l_m u_m=o(r)$, and
+the derivative of the height correction with respect to
+$Y$ is $o(G/Y)$. Thus neither term alters $C_mG$ in
+\eqref{eq:AC}. The bounds on the other two classes and
+the vertical vector at zero persist as well.
+We retain cycles satisfying \eqref{eq:Sconn} in all these
+charts. When $C_m=0$ the estimate $o(G)$ does not identify
+the first nonzero term in the new chart.
+
+Use the new coordinates for $P,Q,z$ on the present interval.
+For each $m\in V$ denote the leading monomial including
+its coefficient by
+\begin{equation}\label{eq:Fm}
+ F_m(r,Y)=c_m' r^{a_m}Y^{b_m}\sim l_m g_m(r,Y,0).
+\end{equation}
+If the series vanishes identically, put $F_m=0$, $a_m=0$
+and $b_m=1$ in expressions involving $F_m$. Otherwise
+$a_m\ge-h_m$, $b_m\ge1$. By the chart comparison
+$F_m=C_m G$ when $C_m\ne0$, and $F_m=o(G)$ otherwise.
+At either end, whether or not $m$ is active there,
+\eqref{eq:absolute} gives on every fixed box
+\begin{equation}\label{eq:frozenF}
+ l_m g_m(r X,Y t,0)=
+ F_m X^{a_m+h_m}t^{b_m-1}+o_{C^2}(|F_m|).
+\end{equation}
+For an identically zero series both terms and the error
+are zero. The powers are nonnegative because we scale
+the analytic $g_m$ with $l_m$ held fixed. In particular the
+error bound includes $t=0$ and involves $|F_m|$ at the
+original positive point. No division by $t^{b_m-1}$ is needed.
+The exponents and coefficients are fixed for each choice of
+chart on the retained run. Use $F_j$ at $l$ and $F_k$ at $s$,
+with
+$D=L_j(l)$, $E_*=L_k(s)$. All quantities involving
+$Y$ can use the new coordinate since the ratio tends to
+one and all the orders are preserved.
+
+\subsection{Estimates from the large-radius end}
+Define the scale
+\begin{equation}\label{eq:bridgeM}
+ M=R_l+|F_j|+D .
+\end{equation}
+It is $O(Y_l)$. At the large-radius turn we have
+\begin{equation}\label{eq:bridgeL}
+ \begin{split}
+ &D_0+\mathcal B+|z|=O(M),\qquad
+ P=R_i+o(M),\qquad Q=F_j+D+o(M),\\
+ &a_j F_j\le(h_j+1/\alpha_l)D-R_i/\beta_l+o(M).
+ \end{split}
+\end{equation}
+Indeed $P=R_i(1+o(1))$ on the first $H$ segment since
+$V_i$ has only a radial component. The second line of
+\eqref{eq:PV} holds for this $V_j$ with $F_j$ instead
+of $C_jG$ and $|F_j|$ instead of $G$ in the error.
+These estimates and \eqref{eq:Sconn} first give
+$D_0=O(M)$ on the turn and the two expansions for $P,Q$.
+Thus \eqref{eq:turnM} holds. Lemma~\ref{lem:turn} gives
+\eqref{eq:turn} at this scale $M$. In units $r_l,Y_l,M$ the scaled $V_i$ tends to $(-1,0,0)$
+through first derivatives. For $V_j$ the derivative in the
+first scaled coordinate is
+$(0,h_j,(a_j+h_j)F_j/M)+o(1)$ by \eqref{eq:frozenF}.
+Since the scaled row is $(P/M,-Q/M,1+o(1))$, we get
+\[
+ T_{ij}=h_jQ-(a_j+h_j)F_j+o(M)=-a_j F_j+h_jD+o(M).
+\]
+With $\eta=\varepsilon=-1$, \eqref{eq:turn} now gives the
+inequality in \eqref{eq:bridgeL} and $\mathcal B=O(M)$.
+Finally use \eqref{eq:zeuler} with
+$\Gamma\lesssim\mathcal B$.
+
+We claim that on the whole intervening interval
+\begin{equation}\label{eq:bridgeprop}
+ \begin{gathered}
+ D_0+|z|=O(M),\\
+ R_l=o(M)\quad\Longrightarrow\quad
+       P=o(M),\quad Q=Q_l+o(M),\quad z=z_l+o(M).
+ \end{gathered}
+\end{equation}
+Consider an $H$ segment of letter $m$ with starting
+radius $x_0$. Assume the respective bounds at its start.
+By the active pairing and $x_0 f_m/Y=o(1)$,
+\begin{equation}\label{eq:xg}
+ x_0 |g_m(x_0,Y,0)|=O(M),
+ \quad\text{with }o(M)\text{ if }R_l=o(M).
+\end{equation}
+Indeed $x_0\Lambda_m=O(R_l)$, the radial term is
+$O(|P|)$ and the height error is $O(x_0 |z|)$.
+For the first $H$ letter the height component vanishes
+identically. For every other one \eqref{eq:absolute} for its own
+series extends \eqref{eq:xg} to $|r'|\le 2x_0$,
+$|Y'|\le 2Y$, with derivatives in the scaled coordinates.
+This uses nonnegative powers and absence of cancellation
+at $(x_0,Y)$. Likewise $x_0 f_m(r',Y',0)=o(Y)$ there.
+
+Use units $x_0,Y,M$ for the coordinates and $x_0$ for
+time on this segment. Its scaled duration is bounded
+since the radial speed is bounded away from zero.
+On bounded sets of the scaled height the scaled field
+and its first two derivatives are bounded. The errors from
+height dependence in the last two components are
+$O(x_0 M/Y)$ and $O(x_0)$ times the scaled height,
+respectively. The scaled height thus stays bounded,
+and the scaled covector, divided by $M$, is bounded by
+the adjoint equation from its bounded initial value.
+This gives $D_0+|z|=O(M)$ since $r/x_0$ is bounded.
+For $R_l=o(M)$ the scaled field converges through two
+derivatives to the constant $(-U_m,0,0)$. The normalized
+height and covector then change by $o(1)$. Since the
+initial radial covector in these units is $o(1)$ and
+$Y$ changes by a factor $1+o(1)$, this proves the
+second line of \eqref{eq:bridgeprop} for that segment.
+The next segment uses its own initial radius, which can
+be much smaller than $x_0$.
+
+On any $S$ connection the inherited $D_0=O(M)$ and
+\eqref{eq:Sconn} give $\lambda_*=o(M)$ and changes of
+$P,Q$ of order $o(M)$. The active pairing gives
+$g_m=O(D_0+\lambda_*)=O(M)$, using $f_m=O(Y)$ there.
+Thus the change in $z$ is $o(M)$ as well. This proves
+\eqref{eq:bridgeprop} by induction. In particular at the
+small-radius end,
+\begin{equation}\label{eq:bridgeS}
+ |F_k|=O(M+E_*),\qquad Q_s=F_k+E_*+o(M+E_*),
+\end{equation}
+since the active pairing for $k$ first gives
+$Q_s=F_k+E_*+o(|F_k|+E_*)+o(M)$. Absorb the $o(|F_k|)$
+term using $Q_s=O(M)$ before substituting the bound back.
+
+One further consequence will be useful. After discarding
+at most one $H$ interval with $r_s=o(r_l)$ we may assume
+\begin{equation}\label{eq:Rbridge}
+ r_s=o(r_l)\quad\Longrightarrow\quad R_l=o(M).
+\end{equation}
+Indeed at a failure $\mathcal B_l=O(\lambda_* r_l)$ by
+\eqref{eq:bridgeL}. An earlier such interval has spent
+at least a constant times its own larger radius in time,
+by bounded speed. This earlier radius is of strictly
+larger size than the present $r_l$, contradicting the
+prefix bound at a second failure in the same group.
+
+\subsection{A variation fixing the intermediate radii}
+When $r_s=o(r_l)$, an $o(r_l)$ error at the first turn
+can exceed the radius at the second. We use one duration
+variable for each radial segment to impose its final radius
+exactly. This gives a comparison on the scale of the individual
+terms, even when both are smaller than $G_l$.
+
+\begin{lemma}\label{lem:radial-second}
+Let $\varepsilon=-1$ and $G>0$. Consider a complete $H$ interval
+from $j\in V$ to $k\in V$ in one group, with
+\eqref{eq:movement} and \eqref{eq:Sconn} in the chart of its
+first radial field. Use the individual terms \eqref{eq:Fm}
+at the respective ends, $M$ from \eqref{eq:bridgeM} and
+$E_*=L_k(s)$. If $R_l=o(M)$, then
+\begin{equation}\label{eq:Fsort}
+ (b_j-1)F_j-(b_k-1)F_k\ge-o(M+E_*).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We fix the original terminal plane coordinates, so that the
+penalty in \eqref{eq:min} will have zero variation. Write
+$N'=M+E_*=O(Y_l)$, using \eqref{eq:movement} and $Y_s\sim Y_l$.
+
+\noindent\textbf{Step 1. Duration variables.}
+Change the durations of $j,k$ by $l_j v,l_k w$, respectively,
+using the units at the two turns. By the flow law we may put
+the first increment at the end of $j$ and the second at the
+start of $k$. Hold all intervening $S$ durations fixed.
+Vary each $H$ duration to restore the radius at the end of
+that segment, except for the last, whose prescribed final
+radius is its original value times $1+u$.
+
+Signed increments give analytic extensions of the endpoint
+maps. All varied positions have positive original durations
+and the total duration bound is slack by \eqref{eq:smallcost}.
+Hence for each fixed small $s$ a two-sided neighborhood of zero
+gives admissible total durations. Only the analytic extensions
+will be estimated on a neighborhood independent of $s$.
+
+\noindent\textbf{Step 2. Passage through the intermediate segments.}
+In the scaled maps below $o(1)$ denotes convergence to zero
+through two derivatives in $v,w,u$ on such a neighborhood.
+Use $Y_l$ and $N'$ for
+the transverse units throughout, without translating the
+height. By \eqref{eq:bridgeprop} the initial scaled heights
+are bounded. In units $r_l,Y_l,N'$ at the first extension
+the field scaled by $l_j$ is
+\[
+ \left(0,\ X^{h_j},\
+    (F_j/N') X^{a_j+h_j} t^{b_j-1}\right)+o(1),
+ \qquad X=r/r_l,\quad t=Y/Y_l .
+\]
+Here $l_j u_j/r_l=o(1)$, and \eqref{eq:frozenF} applies
+with bounded $F_j/N'$. Appendix~\ref{sub:flowverify}
+justifies the $C^2$ estimates on the flows below.
+The radial increment is $o(1)$, the second increment
+$v+o(1)$ and the height increment
+\begin{equation}\label{eq:extj}
+ \frac{F_j}{N'}\int_0^v(1+t)^{b_j-1}\dd t+o(1).
+\end{equation}
+
+For an $H$ segment with starting radius $x_0$ use $x_0$
+again for both radius and time. The proof of
+\eqref{eq:xg} gives convergence of the scaled field to
+$(-U_m,0,0)$ through two derivatives, also with the
+larger height unit $N'$ since $N'=O(Y_l)$. This holds
+on boxes reaching all the way to radius zero, so the
+prescribed terminal radius divided by $x_0$ may tend to
+zero. Write $\mathcal R$ for the final radius divided by
+$x_0$, $t$ for the duration, and $x_1$ for its unperturbed
+final radius. We solve
+\begin{equation}\label{eq:restore}
+ \mathcal R=\frac{x_1}{x_0}(1+\delta_m u),\qquad
+ \frac{\partial\mathcal R}{\partial(t/x_0)}=-U_m+o(1),
+\end{equation}
+where $\delta_m=1$ at the last radial position and is zero
+elsewhere. The scaled flow and its first two derivatives
+are bounded, and $U_m>0$. The implicit function theorem
+therefore gives a change of duration, including its first
+two derivatives, of size $O(x_0)$ in original units, even
+if $x_1/x_0\to0$. Both scaled transverse increments are $o_{C^2}(1)$.
+The new radial ratio relative to $x_1$ is exactly
+$1+\delta_m u$. Thus changing to the next radius unit never
+multiplies an error by $x_0/x_1$.
+
+For an $S$ segment use its local radius. Its flow is
+$I+o_{C^2}(1)$ by Appendix~\ref{sub:flowverify}. Thus
+after the last radial condition the ratio $1+u$ becomes
+$1+u+o(1)$, while earlier such segments carry $1+o(1)$
+to $1+o(1)$.
+The total change in intermediate charges, with its
+first two derivatives, is $O(\lambda_* r_l)=o(N')$.
+
+\noindent\textbf{Step 3. Restoring the terminal plane coordinates.}
+At the second extension use $r_s$ as the radial unit.
+The same field approximation applies with $k$ in place
+of $j$ by \eqref{eq:bridgeS} and $Y_s/Y_l\to1$. Thus
+the final radial and transverse plane increments relative
+to the original start of $k$ are
+\[
+ u+o(1),\qquad v+(1+u)^{h_k}w+o(1).
+\]
+The scaled height increment from this extension is
+\begin{equation}\label{eq:extk}
+ \frac{F_k}{N'}(1+u)^{a_k+h_k}
+ \int_0^w\big(1+v+(1+u)^{h_k}t\big)^{b_k-1}\dd t+o(1).
+\end{equation}
+Indeed $l_k$ is frozen at the original radius, so the
+power of the new radial ratio in the height velocity is
+$a_k+h_k$.
+
+Keep the original suffix starting with the full duration
+of $k$. Require that the new state just before this suffix
+be the pullback by its flow of the original endpoint
+displaced vertically by $N' d$ in the original coordinates.
+The required increments at the start of the suffix in units
+$r_s,Y_l,N'$ are
+\[
+ (o(1),o(1),d+o(1)).
+\]
+Indeed the suffix flow tends to the identity through two
+derivatives, the vertical vector at zero is unchanged in
+the chart, and $N'=O(Y_l)=O(r_s)$. The same estimate holds
+through two derivatives in $d$.
+
+Subtract the required increments from the actual ones.
+The three differences vanish at $v=u=w=d=0$. By
+\eqref{eq:extj} and \eqref{eq:extk} their Jacobian there
+with respect to $(u,w,d)$ is
+\[
+ \begin{pmatrix}
+ 1&0&0\\
+ 0&1&0\\
+ 0&F_k/N'&-1
+ \end{pmatrix}+o(1).
+\]
+By \eqref{eq:bridgeS}, $F_k/N'$ stays bounded. The inverses
+are uniformly bounded. The scaled maps converge in $C^2$
+since the bounded Puiseux ratios have limits. Thus we can
+solve the exact equations for $u,w,d$ as functions of $v$.
+The first two limiting equations are $u=0$ and
+$v+(1+u)^{h_k}w=0$. Substituting in the last one gives,
+through two derivatives,
+\[
+ \begin{split}
+ u&=o(1),\qquad w=-v+o(1),\\
+ d&=\frac{F_j}{N'}\int_0^v (1+t)^{b_j-1}\dd t+
+ \frac{F_k}{N'}\int_0^{-v}(1+v+t)^{b_k-1}\dd t+o(1).
+ \end{split}
+\]
+
+\noindent\textbf{Step 4. The cost.}
+The terminal horizontal penalty is unchanged, and the
+height change in the original coordinates is exactly $N'd$.
+For the change $\Delta\Gamma$ in total charges,
+\[
+ \frac{(\Delta\Gamma)''(0)}{N'}
+ =\frac{E_*}{N'}w''(0)+O\left(\frac{\lambda_*r_l}{N'}\right)
+ =o(1).
+\]
+Here the change $Dv$ at $j$ is linear, $E_*\le N'$, and
+the intermediate terms use Step~2. The second integral
+in $d$ equals $-\int_0^v (1+t)^{b_k-1}\dd t$.
+By minimality on the admissible neighborhood for this $s$,
+$N'd''(0)+(\Delta\Gamma)''(0)\ge0$. Hence
+\[
+ -o(1)\le d''(0)
+ =\frac{(b_j-1)F_j-(b_k-1)F_k}{N'}+o(1),
+\]
+which proves \eqref{eq:Fsort}.
+\end{proof}
+
+\subsection{Replacing a prefix between two large decreases of radius}
+There is one configuration in which the smaller height term
+at the larger radius will matter. We give the comparison
+that bounds its repetitions. Here $G_s$ denotes the common
+monomial $G$ evaluated at the small-radius end.
+
+\begin{lemma}\label{lem:replace}
+In a group with $\varepsilon=-1$ and $G>0$, use the chart
+and estimates of Lemma~\ref{lem:radial-second}. Let $j,k\in V$
+precede and follow a complete $H$ interval and let $i$ be its
+first radial letter. Consider the intervals satisfying
+\begin{equation}\label{eq:reset}
+ \begin{gathered}
+ r_s=o(r_l),\quad R_l=o(M),\quad a>0,\quad b>1,\quad h_j>0,\\
+ F_j>0,\qquad F_j\asymp D\asymp G_s,\qquad a_j>0 .
+ \end{gathered}
+\end{equation}
+For sufficiently large $K$ depending only on the finite
+field data, two such intervals in one group with the same
+$i,j,k$ cannot have three or more complete cycles between them.
+\end{lemma}
+
+\begin{proof}
+Use a superscript $-$ for the first interval and plain
+symbols for the second. Then $r_l=o(r_l^-)$ and
+$r_s=o(r_s^-)$ by the two decreases of radius.
+At both intervals $Y=Y_l\sim Y_s$ satisfies
+\[
+ Y^{b-1}\asymp\frac{\lambda_*}{r_s^a r_l^{h_j}},
+ \qquad M\asymp\lambda_* Y/r_l^{h_j} .
+\]
+The price scale $\lambda_*$ is the same at both intervals.
+Thus
+\[
+ \left(\frac{Y^-}{Y}\right)^{b-1}\asymp
+ \left(\frac{r_s}{r_s^-}\right)^a
+ \left(\frac{r_l}{r_l^-}\right)^{h_j}=o(1),\qquad
+ \frac{M^-}{M}\asymp\frac{Y^-}{Y}
+                   \left(\frac{r_l}{r_l^-}\right)^{h_j}=o(1).
+\]
+Here $b>1$ gives $Y^-=o(Y)$. Use the same chart
+for $i$ at both intervals. At the first large-radius
+point the height and charge are $O(M^-)$ by
+\eqref{eq:bridgeL} and \eqref{eq:mathB}.
+
+At the second large-radius point, $P=o(M)$,
+$Q=F_j+D+o(M)$ and $z=O(M)$. Let
+$\gamma=a_j\alpha_l+b_j\beta_l$, the positive order
+of $M$ relative to $\lambda_*$. Then
+$\partial z=\gamma z+o(M)$, including when $z=o(M)$.
+Since $\varepsilon=-1$, \eqref{eq:mathB} gives
+\[
+ \gamma z=\beta_l Q-\mathcal B+o(M).
+\]
+We have $\Gamma=O(M)$ by \eqref{eq:bridgeL}. For each
+prefix term $\Lambda_m t_m$ comparable to $M$,
+$\partial t_m/t_m$ has limit $\gamma-\kappa_m$ where
+$\kappa_m$ is the positive price rate for this $\partial$.
+All other terms contribute $o(M)$ to $\mathcal B$.
+Consequently $\mathcal B\le\gamma\Gamma+o(M)$, so
+\begin{equation}\label{eq:paylower}
+ z+\Gamma\ge\frac{F_j+D}{a_j+b_j}+o(M).
+\end{equation}
+Indeed $z+\Gamma\ge(\beta_l/\gamma)Q+o(M)$.
+Since $\beta_l\ge\alpha_l$, we have
+$\beta_l/\gamma\ge 1/(a_j+b_j)$, and both leading terms of
+$Q$ are positive. The same lower bound holds
+at the second small-radius point by \eqref{eq:bridgeprop} and
+monotonicity of the charge.
+
+Keep the original trajectory up to the first large-radius
+point. Replace all durations from there to the second
+small-radius point by zero except for three positions,
+one designated position in each of three intervening cycles.
+By Proposition~\ref{prop:repeat}\textup{(2)} they can be chosen
+in the order $i,j,i$ within the original list. For a fixed
+$w\in(0,1)$ we first follow $i$ to $r=w r_l$, then $j$
+to the exact second coordinate $Y_s$ of the second small-radius
+point, and finally $i$ to $r=r_s$. Both uses of $i$ keep
+$Y,z$ fixed. Their total charge is
+$O(\lambda_* r_l^-)=O(R_l^-)=o(M^-)=o(M)$ by \eqref{eq:reset}.
+
+For the middle segment, $l_j\gg r_l$ by \eqref{eq:reset}.
+Thus $j$ is slow, $u_j=O(r_l)$ and $Y\ll r_l^{h_j}$. Use units $w r_l,Y,M$
+and time unit $w^{-h_j}l_j$. With $X=r/(wr_l)$ and
+$t$ the second coordinate divided by $Y$, the scaled
+field is
+\begin{equation}\label{eq:trialscaled}
+ \left(0,\ X^{h_j},\
+ \frac{F_j}{M} w^{a_j} X^{a_j+h_j}t^{b_j-1}\right)+o(1).
+\end{equation}
+For fixed $w$, this holds uniformly near $X=1$, on
+$0\le t\le2$ and bounded scaled heights by
+\eqref{eq:frozenF}. The time factor $w^{-h_j}$ cancels $w^{h_j}$ in
+the transverse velocity and leaves $w^{a_j}$ in the height
+velocity. Terms depending on height are
+$O(w^{-h_j}l_j)$ times the scaled height since $M=O(Y)$. Starting with $t=o(1)$ and
+$z^-/M=o(1)$, Gronwall's inequality bounds the scaled
+height on this passage. Thus $X=1+o(1)$ and the second
+velocity is bounded away from zero. We reach $Y_s$ exactly
+in time $(w^{-h_j}+o(1))l_j$. Integrating
+$t^{b_j-1}$ from zero to one gives terminal height
+$w^{a_j}F_j/b_j+o(M)$ and the radius is $(w+o(1))r_l$.
+Thus the final radial leg to $r_s=o(r_l)$ has positive
+duration.
+
+The price at the new $j$ position is at most $1/K$ times
+that at the second large-radius point. Thus the new height
+plus total prefix charge at the second small-radius point
+is at most
+\begin{equation}\label{eq:payupper}
+ \frac{w^{a_j}}{b_j}F_j+\frac{w^{-h_j}}{K}D+o(M).
+\end{equation}
+For every possible triple of exponents $(a_j,b_j,h_j)$
+in \eqref{eq:reset}, require
+\[
+ w^{a_j}<\frac{b_j}{3(a_j+b_j)},\qquad
+ K>3(a_j+b_j)w^{-h_j}.
+\]
+The finite exponent list and $a_j>0$ allow a single $w$
+first, then a single lower bound on $K$. At the second
+small-radius point \eqref{eq:paylower} and \eqref{eq:payupper}
+now give
+\[
+ (z+\Gamma)_{\rm old}-(z+\Gamma)_{\rm new}
+ \ \ge\ \frac{2(F_j+D)}{3(a_j+b_j)}+o(M).
+\]
+Since $F_j,D$ are both positive and comparable to $M$,
+the saving is at least a positive multiple of $M$.
+
+The two plane coordinates in the chart match exactly,
+and the height difference is $O(M)$. On returning to
+the original coordinates and applying the fixed suffix,
+the original horizontal discrepancy changes by $o(M)$
+and the height difference by $o(M)$, since the original
+vertical vector is preserved at zero and the suffix
+duration tends to zero. The penalty in \eqref{eq:min} therefore changes by at most
+$o(M)$. The new durations tend to zero, so this strict
+improvement is admissible, contradicting minimality.
+\end{proof}
+
+For each triple, the intervals covered by Lemma~\ref{lem:replace}
+can therefore affect only boundedly many cycles. Indeed
+each $H$ interval meets at most two cycles, and the first
+and last occurrences of the triple cannot have three
+whole cycles between them.

@@ -1,0 +1,156 @@
+\documentclass[10pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array}
+\usepackage[hidelinks,bookmarksnumbered,bookmarksdepth=2]{hyperref}
+% Supply missing text equivalents for Latin Modern math extension glyphs.
+\ifdefined\pdfglyphtounicode
+  \pdfglyphtounicode{parenleftbig}{0028}
+  \pdfglyphtounicode{parenrightbig}{0029}
+  \pdfglyphtounicode{parenleftBig}{0028}
+  \pdfglyphtounicode{parenrightBig}{0029}
+  \pdfglyphtounicode{parenleftbigg}{0028}
+  \pdfglyphtounicode{parenrightbigg}{0029}
+  \pdfglyphtounicode{parenleftBigg}{0028}
+  \pdfglyphtounicode{parenrightBigg}{0029}
+  \pdfglyphtounicode{parenlefttp}{239B}
+  \pdfglyphtounicode{parenleftbt}{239D}
+  \pdfglyphtounicode{parenrighttp}{239E}
+  \pdfglyphtounicode{parenrightbt}{23A0}
+  \pdfglyphtounicode{braceleftbig}{007B}
+  \pdfglyphtounicode{bracerightbig}{007D}
+  \pdfglyphtounicode{braceleftBigg}{007B}
+  \pdfglyphtounicode{bracketleftbig}{005B}
+  \pdfglyphtounicode{bracketrightbig}{005D}
+  \pdfglyphtounicode{vextendsingle}{23D0}
+  \pdfglyphtounicode{integraltext}{222B}
+  \pdfglyphtounicode{integraldisplay}{222B}
+  \pdfglyphtounicode{summationtext}{2211}
+  \pdfglyphtounicode{summationdisplay}{2211}
+  \pdfglyphtounicode{productdisplay}{220F}
+  \pdfglyphtounicode{intersectiontext}{22C2}
+  \pdfglyphtounicode{radicalbig}{221A}
+  \pdfglyphtounicode{hatwide}{0302}
+  \pdfglyphtounicode{tildewide}{0303}
+\fi
+\hypersetup{pdfauthor={Haibo Lu},pdfsubject={Local control of real analytic systems},pdftitle={Reachable balls and finite jets for small-time local controllability in dimension three}}
+\setcounter{tocdepth}{1}
+\renewcommand{\thepart}{\Roman{part}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{construction}[theorem]{Construction}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\lbase}{\lambda_{\mathrm{base}}}
+\newcommand{\Khor}{K_{\mathrm{hor}}}
+\newcommand{\Lcov}{L_{\mathrm{cov}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\hor}{\mathrm{hor}}
+\newcommand{\dd}{\,d}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\Ran}{\mathbb R_{\mathrm{an}}}
+\newcommand{\Om}{\mathcal O}
+\newcommand{\high}{O_{\infty}}
+\newcommand{\pr}{\operatorname{pr}}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\ad}{ad}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\Lip}{Lip}
+\DeclareMathOperator{\supp}{supp}
+\begin{document}
+\title[Reachable balls and finite jets in dimension three]{Reachable balls and finite jets for small-time local controllability in dimension three}
+\author[Haibo Lu]{Haibo Lu\\\normalfont\itshape\NoCaseChange{Shanghai Institute of Technology}}
+\input{intro}
+\tableofcontents
+
+\part{The reduction to a comparison of two graphs}\label{part:directions}
+\input{directions}
+\input{comparison}
+\input{scales}
+
+\part{The two minima and their initial data}\label{part:ray}
+\input{ray}
+\input{prices}
+\input{heights}
+\input{loops}
+
+\part{Consequences of failure for every finite list}\label{part:prices}
+\input{failure}
+\input{positions}
+\input{orientation}
+\input{pairs}
+\input{crossing}
+\input{variations}
+
+\part{Local bounds on repetitions}\label{part:ordered}
+\input{transport}
+\input{count}
+\input{localcriteria}
+\input{slowblock}
+
+\part{Passage near an axis}\label{part:sectors}
+\input{sectors}
+\input{nearaxis}
+\input{comparable}
+\input{modes}
+
+\part{Passage between different power scales}\label{part:unbalanced}
+\input{unbalanced}
+\input{turns}
+\input{outward}
+\input{inward}
+\input{passage}
+\input{sorting}
+\appendix
+\part{Proofs for leading directions and initial heights}\label{part:cutproofs}
+\input{cone-proofs}
+\input{classes}
+\input{cut}
+\input{precision}
+\input{overlap}
+\input{winding}
+\input{loop-variation}
+
+\part{Proofs of the two-field comparisons}\label{part:sources}
+\input{sources}
+\input{fastpair}
+\input{fastslow}
+\input{profiles}
+\input{window}
+\input{shortpaths}
+
+\part{Proofs of the variation and interval estimates}\label{part:auxiliary}
+\input{price-selection}
+\input{hessian}
+\input{ordered}
+\input{count-proof}
+\input{transport-proof}
+
+\part{Proofs for the changes of scale}\label{part:scalechecks}
+\input{scale-proof}
+\input{common-proof}
+\input{switch-proof}
+\input{radial-proof}
+
+\section*{Use of artificial intelligence}
+GPT-6.3 Astra assisted with the research, including the development
+of the proof and the analysis of its estimates, and with drafting
+and revising the manuscript. In a separate reading of an earlier
+version, GPT-6.3 Astra reconstructed the arguments for both
+conclusions of Theorem~\ref{thm:main}. That reading checked the
+hypotheses and uses of auxiliary results and examined in detail
+the second variation and the comparison of competing paths across
+different scales. No formal verification is claimed.
+
+\input{references}
+\end{document}

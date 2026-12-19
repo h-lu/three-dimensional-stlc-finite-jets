@@ -1,0 +1,362 @@
+\section{Contact of upper and lower germs}\label{sec:cut}
+
+Suppose from now until the end of the proof of
+Proposition~\ref{prop:ray} that every germ in
+Definition~\ref{def:classes} belongs to one of the two classes.
+For an upper germ $U$ and a lower germ $D$ the number
+$\ord(U-D)$ measures their contact. We first prove that these
+orders are unbounded. It matters here that the radii in the
+tests have a variable ratio and that the functions used in
+\eqref{eq:Tout}--\eqref{eq:Sin} have small Lipschitz constants.
+
+\subsection{Consequences of a finite bound}
+Let
+\[
+ \lambda=\sup_{D,U}\ord(U-D)\ge\beta
+\]
+and suppose for a contradiction that $\lambda<\infty$.
+
+\begin{lemma}\label{lem:accum}
+No pair realizes $\lambda$, and fixing either member gives a
+strictly smaller supremum. There is an infinite sequence of
+nonzero terms
+\begin{equation}\label{eq:finitecut}
+ c_j r^{k_j},\qquad
+ \beta\le k_1<k_2<\cdots<\lambda,\qquad k_j\to\lambda ,
+\end{equation}
+whose truncation through any $k<\lambda$ is the common truncation
+of every pair with contact greater than $k$.
+\end{lemma}
+
+\begin{proof}
+If contact $\lambda$ is attained, take an attaining pair $D,U$
+and consider $F_c=D+c(U-D)$ for $0\le c\le1$. By
+Lemma~\ref{lem:marked} the coefficients giving lower germs
+form an initial interval. Let $c_*$ be its supremum. If
+$F_{c_*}$ is lower, choose strict
+upper tests at $c>c_*$ with $(c,\eps,r)\to(c_*,0,0)$ by definable
+choice. Since $c(r)-c_*$ is positive and tends to zero,
+$c(r)$ increases with $r$ near zero by \eqref{eq:euler}.
+Replacing $c(r)$ at the smaller radius by $c(sr)$ cannot
+decrease the secant, leaving $F_{c(r)}(r)$
+unchanged. Thus $D(r)+c(r)(U(r)-D(r))$ is upper, with contact
+greater than $\lambda$ with $F_{c_*}$. If $F_{c_*}$ is upper, we
+take lower tests with $c<c_*$ and the secant cannot increase. Either
+case is impossible.
+
+Now suppose the supremum for a fixed $D$ is $\lambda$. Put
+\[
+ Y_\eps(r)=\sup_{0\le s<1}
+     \{S_\eps(r,s,D(r))-Q_D(r,s)\}.
+\]
+This germ is positive, and its order is a fixed rational $\mu$
+for small $\eps$ by Lemma~\ref{lem:parameters} and definability.
+For each $U$, with $\eps$ sufficiently small, $U$ has no lower
+test and hence $Y_\eps=O(U-D)$ by \eqref{eq:qlead}. Thus
+$\mu\ge\lambda$. For any rational $k>\lambda$ the germ $D+r^k$
+is lower. Its strict test gives $Y_\eps\ge r^k/2$ for all
+sufficiently small $r$, for each small fixed $\eps$. Hence
+$\mu=\lambda$. In particular $\lambda$ is rational. Every
+$D+c r^\lambda$, $c>0$, is now lower by nonattainment. At a
+single fixed small $\eps$, using $\Lip_z S_\eps<1/2$ and
+$\psi_\lambda\ge1$, we obtain
+$Y_\eps\ge c r^\lambda/2$ eventually for each $c>0$. This
+contradicts the finite leading coefficient. Interchanging
+directions and negating height proves the assertion for fixed
+$U$.
+
+For $k<\lambda$ take the shared terms through $k$ of a pair
+with greater contact. Two such intervals $[D,U]$ in the order
+of germs intersect, so the truncations agree. There are finitely
+many terms below each such $k$. If their union were finite, its
+sum would belong to one class and have contacts with the other
+class of supremum $\lambda$. The lower bound $\beta$ for the
+first exponent follows from the two germs $\pm r^\beta$.
+\end{proof}
+
+\subsection{Fixed ratios}
+The exponents in \eqref{eq:finitecut} have unbounded denominators.
+For fixed parameters we can compare their coefficients with
+those in a definable function, after controlling the dependence
+on the input height.
+
+\begin{lemma}\label{lem:fixedratio}
+Let $A(r,\xi,z)$ be definable and have Lipschitz constant at most
+$1/4$ in $z$ on a fixed small interval, for each fixed parameter
+$\xi$ and sufficiently small $r$. Let $P_b$ be any fixed Puiseux
+germ tending to zero. There is $k_*<\lambda$ such that for every
+fixed $\xi$ and $s_0\in[0,1]$, and every Puiseux germ $P$ agreeing
+with \eqref{eq:finitecut} through $k_*$,
+\begin{equation}\label{eq:fixedratio}
+ Q_{P-P_b}(r,s_0)-A(r,\xi,P(r))
+\end{equation}
+has a nonzero term of order at most $k_*$. The parameter $\xi$
+may include $s_0$.
+\end{lemma}
+
+\begin{proof}
+Use a cell decomposition in $z$ on which $A$ is twice differentiable
+in the open intervals and $A_{zz}$ has constant sign and is
+monotone. The finitely many boundary functions have a common
+denominator $d$ in $r$ for all fixed $\xi$, by
+Lemma~\ref{lem:parameters}. Choose $i$ with
+$k_i\notin d^{-1}\Z$. Every boundary therefore differs from the
+series in \eqref{eq:finitecut} by order at most $k_i$.
+
+Write $P_j=\sum_{m\le j}c_m r^{k_m}$. On the interval of
+radius $r^{k_{i+1}}$ about $P_{i+1}$ the distances to the
+boundaries are at least $c_\xi r^{k_i}$. Since $|A_z|\le1/4$,
+integrating $|A_{zz}|$ toward the side on which it increases
+gives $|A_{zz}|\le C_\xi r^{-k_i}$ throughout that interval.
+Apply Lemma~\ref{lem:parameters} also to
+$A_z(r,\xi,P_{i+1}(r))$. For a fixed $\delta>0$ independent
+of $\xi$, on the interval we have
+\begin{equation}\label{eq:fixedder}
+ A_z(r,\xi,z)=\alpha_\xi+O_\xi(r^\delta),\qquad
+ |\alpha_\xi|\le1/4 .
+\end{equation}
+Indeed one can take the minimum of $k_{i+1}-k_i$ and the
+reciprocal of the new denominator.
+
+Fix $l>i+1$ with $k_l+\delta>\lambda$. Take a common denominator
+$d'$ for $A(r,\xi,P_l(r))$, $P_l$ and $P_b$, then choose
+$k_*=k_j$ with $j>l$ and $k_j\notin(d')^{-1}\Z$. By
+\eqref{eq:fixedder},
+\[
+ A(r,\xi,P)=A(r,\xi,P_l)+\alpha_\xi(P-P_l)+o(r^{k_j}).
+\]
+The coefficient at $k_j$ of \eqref{eq:fixedratio} is
+$c_j(\psi_{k_j}(s_0)-\alpha_\xi)\ne0$. All the choices of
+exponents were independent of the fixed parameter values.
+\end{proof}
+
+\subsection{Ratios varying with the radius}
+The previous lemma excludes approximation at any fixed ratio.
+We now localize moving ratios by using two different orders of
+contact.
+
+\begin{proof}[Proof of Proposition~\ref{prop:cut}]
+Continue to assume $\lambda<\infty$. First apply
+Lemma~\ref{lem:fixedratio} with $A=T_\eps$, $\xi=(\eps,s)$
+and $P_b=0$, restricting $\eps$ so that $C\eps<1/4$.
+Take a pair $D_0,U_0$ of contact $k_0>k_*$, with $k_0>\beta$,
+and a rational $h$ between $\max(\beta,k_*)$ and $k_0$.
+For each sufficiently small fixed $\eps$ consider
+\begin{equation}\label{eq:ratioset}
+ \left\{s\in[0,1):
+ \big|T_\eps(r,s,D_0(r))-Q_{D_0}(r,s)\big|\le r^h\right\}.
+\end{equation}
+For all small $r$ it is nonempty, since $D_0$ has no upper test
+at this $\eps$ and $U_0$ has one, while their secants and
+thresholds differ by $O(r^{k_0})$. Each fixed $s$ is eventually
+outside \eqref{eq:ratioset}, by \eqref{eq:fixedratio}.
+
+Decompose \eqref{eq:ratioset} into a uniformly finite list of
+points and intervals. For fixed $\eps$ the two ends of each
+eventually nonempty interval have the same limit
+$s_j(\eps)\in[0,1]$, since otherwise a fixed interior point would
+remain. By the common denominator for these endpoints there is
+$\delta>0$, independent of $\eps$, such that in the $j$-th
+component
+\begin{equation}\label{eq:ratioorder}
+ |s-s_j(\eps)|=O_\eps(r^\delta).
+\end{equation}
+This includes point components. Absent components may be given
+an arbitrary limit and value in the definitions below.
+
+Choose a pair $D_b,U_b$ of contact
+$k_b>\max(h,\lambda-\delta)$, also greater than both
+suprema obtained by fixing $D_0$ or $U_0$ in
+Lemma~\ref{lem:accum}. Then $D_0<D_b<U_b<U_0$. Indeed $D_b\le D_0$ would imply
+$\ord(U_b-D_0)\ge k_b$, and $U_0\le U_b$ is excluded in the
+same way. For each component define
+\[
+ A_j(r,\eps,z)=
+ \inf_{s\text{ in component }j}
+ \big\{T_\eps(r,s,z)-Q_{D_b}(r,s)\big\},
+\]
+using zero on empty fibers. Apply Lemma~\ref{lem:fixedratio}
+again with $P_b=D_b$ to these finitely many functions, obtaining
+a common $k_{**}<\lambda$. Choose $D,U$ in $(D_b,U_b)$ with
+contact $k>\max(k_b,k_{**})$. Fix $\eps$ small enough for $D$
+and $D_0$ both to have no upper test. By the upper test at $U$,
+at each small $r$ there is $s$ with
+\[
+ 0\le T_\eps(r,s,D(r))-Q_D(r,s)=O(r^k).
+\]
+This $s$ belongs to \eqref{eq:ratioset} since
+$D-D_0=O(r^{k_0})$. We may select one component $j$ for all
+small $r$. Throughout this component
+\[
+ Q_{D-D_b}(r,s)=Q_{D-D_b}(r,s_j(\eps))
+                  +O_\eps(r^{k_b+\delta}).
+\]
+This follows from \eqref{eq:ratioorder}, $\ord(D-D_b)\ge k_b>1$
+and the Lipschitz estimates for $\psi_k$, summed over the
+convergent series. On the whole component $T_\eps(r,s,D)-Q_D$
+is nonnegative. Taking the infimum gives
+\[
+ A_j(r,\eps,D)-Q_{D-D_b}(r,s_j(\eps))=O_\eps(r^k),
+\]
+contradicting the second use of \eqref{eq:fixedratio}.
+
+Thus the orders are unbounded. The intersection argument in
+Lemma~\ref{lem:accum} now gives compatible truncations through
+every finite order. A Puiseux germ agreeing with all of them
+would be upper or lower and retain that classification under
+all changes of sufficiently high order by Lemma~\ref{lem:marked}.
+A pair of sufficiently high contact contradicts this.
+\end{proof}
+
+\subsection{Separation from the formal series}
+We use the finite truncations and bands of
+Section~\ref{sub:contact-step}. A preparation center or a
+boundary of a cell can agree with $H$ only to bounded order.
+
+\begin{proof}[Proof of Lemma~\ref{lem:band}]
+Consider a boundary or center $\gamma(r,\eta)$ from preparation
+in $z$. We can extend it by zero off its base. Its order of
+agreement with $H$ is bounded for all sufficiently small fixed
+$\eta$. Indeed, otherwise along a sequence $\eta\downarrow0$ it
+agrees through arbitrarily high orders. By
+Lemma~\ref{lem:parameters} all exponents of $H$ must then be on
+one denominator lattice. Every coefficient of $\gamma$ agrees
+with the corresponding coefficient of $H$ on a sequence tending
+to zero. This equality is definable, by extracting finitely many
+coefficients by limits, so holds on an interval ending at zero.
+Analyticity extends it to the common parameter interval in that
+lemma. At any one parameter in this interval $\gamma$ would be
+a Puiseux germ with all the truncations of $H$.
+
+Choose $N'$ strictly beyond all these orders of separation.
+For fixed small $\eta$, the band at $N'$ eventually lies in
+a single open fiber cell. This follows from definability on
+its central curve and separation from every boundary. In
+\eqref{eq:prep}, the factor $|z-\gamma|$ there is asymptotic
+to $|P_{N'}-\gamma|$ uniformly, and every bounded argument of
+the unit differs by $o(1)$ from its value on the central curve.
+The asserted leading term or identical vanishing follows from
+the same assertion at $P_{N'}$, with the nonzero orders uniformly
+bounded above by Lemma~\ref{lem:parameters}. Increasing $N_0$
+as necessary, every later band lies inside this one for small
+$r$. For the last assertion each power in \eqref{eq:prep}
+is a power of $t$ times an analytic unit, since the displacement
+$r^N w$ has strictly higher order than the distance from the
+center. Bounded inputs to $U$ have no negative powers after
+this substitution. This gives the required expression.
+\end{proof}
+
+\subsection{A scalar equation with a singularity at zero}
+Both the equation near the formal series and the choice of
+a source in Appendix~\ref{sec:sources} require a convergent
+solution on a narrowing strip. We prove the following lemma
+directly from preparation and the stated strip bounds.
+
+\begin{lemma}\label{lem:singular}
+Let $k(t,z)$ be bounded and definable on
+$0<t<t_0,\ |z|\le C t$, with $|k|\le K<C$ and
+$\Lip_z k\le\delta/t$, $0\le\delta<1$.
+Then $H'=k(t,H)$, $H(0)=0$, has a unique absolutely continuous
+solution in this strip, and it is a Puiseux germ.
+\end{lemma}
+
+\begin{proof}
+Extend by constant values outside the height interval for each
+$t$. Put $a(t,v)=k(t,tv)$. For $v=H/t$ the equation is
+$tv'=-v+a(t,v)$, and on bounded measurable functions
+\[
+ v(t)\longmapsto\int_0^1 a(tu,v(tu))\dd u
+\]
+is a contraction in the supremum norm. Its fixed point has modulus
+at most $K$. Multiplying by $t$ gives existence and uniqueness.
+
+Suppose $v$ is not a Puiseux germ. We claim that for every
+bounded Puiseux germ $\beta(t)$ the difference $v-\beta$ has
+a nonzero first term with rational exponent. In fact
+\[
+ h(t)=a(t,\beta)-\beta-t\beta'
+\]
+is bounded and definable. It cannot be the zero germ by uniqueness.
+Write $h(t)\sim c t^\alpha$, $c\ne0$, $\alpha\ge0$. With
+$D=v-\beta$ we have $tD'=(-1+w)D+h$, $|w|\le\delta$.
+Integrating from zero gives
+\[
+ |D(t)|\le\int_0^t (u/t)^{1-\delta}|h(u)|\dd u/u=O(t^\alpha).
+\]
+Put $D=t^\alpha y$. Then
+\begin{equation}\label{eq:regy}
+ ty'=-(1+\alpha)y+F(t,y),\qquad
+ F(t,y)=t^{-\alpha}\{a(t,\beta+t^\alpha y)-\beta-t\beta'\}.
+\end{equation}
+The functions $F(t,\cdot)$ are $\delta$-Lipschitz with
+$F(t,0)\to c$. For every fixed $y$ they have a finite limit
+$F_0(y)$ by definability, uniformly on compact $y$-intervals
+by equicontinuity. There is a unique solution $y_0$ of
+$(1+\alpha)y_0=F_0(y_0)$, and $y_0\ne0$. The bounded solution
+in \eqref{eq:regy} satisfies
+$y(t)=\int_0^1 u^\alpha F(tu,y(tu))\dd u$.
+Subtracting the corresponding identity for $y_0$ and taking a
+supremum on $(0,t]$ gives $y(t)\to y_0$ by contraction.
+This proves the claim, including existence of $v(0^+)$ by
+taking $\beta=0$.
+
+Prepare $a(t,v)$ in $v$ by \eqref{eq:prep}. Among the finitely
+many bounded boundary and center germs, together with the constant
+$v(0^+)$, choose $\beta$ maximizing the order $\alpha$ of
+$v-\beta$. Then $\alpha>0$. Substituting $v=\beta+t^\alpha y$,
+each difference from a boundary or center is a power of $t$
+times an analytic unit near $y_0$ after $t=s^d$ for a common $d$.
+Indeed a cancellation at $y_0$ would give higher contact with
+that germ. Thus a single open cell suffices. In \eqref{eq:prep}
+each bounded argument of the unit has a nonnegative power of $s$,
+so $F(s^d,y)$ has at most a finite polar part in $s$.
+Its boundedness for real $y$ near $y_0$ annihilates every
+coefficient of that part by analytic uniqueness. Its derivative in
+$y$ has modulus at most $\delta$ at the center. On a small
+complex neighborhood its Lipschitz constant is less than
+$1+\alpha$. The integral operator for \eqref{eq:regy}, now
+with $y(s^d)=Y(s)$ and integrand
+$u^\alpha F(s^d u,Y(su^{1/d}))$, is a contraction on a small
+closed ball of holomorphic functions about the constant $y_0$,
+continuous up to a sufficiently small closed disk. It maps
+the ball into itself by the equation for $y_0$.
+By real uniqueness the solution agrees with $y(s^d)$.
+Hence $v$ is a Puiseux germ, a contradiction.
+\end{proof}
+
+\subsection{The common equation on the band}
+We prove the obstruction to high-order approximants by
+constructing a convergent solution and recovering its coefficients.
+
+\begin{proof}[Proof of Lemma~\ref{lem:regODE}]
+Let $N$ exceed both the order defining the given band and
+$2C+2$. With $t=r^N$ and $z=P_N(r)+v(t)$, the equation $z'=A(r,z)$
+becomes
+\[
+ \frac{dv}{dt}=k(t,v)=
+ \frac{r^{1-N}}N\big(A(r,P_N(r)+v)-P_N'(r)\big).
+\]
+The strip $|v|\le t$ lies inside the band for small $t$.
+Take one approximant $P$ through $N$ with error $o(r^{N-1})$
+in \eqref{eq:regerr}. Then
+\[
+ N|k(t,0)|\le r^{1-N}\left(
+ \frac C r |P-P_N|+|P'-P_N'|+|P'-A(r,P)|\right)=o(1)
+\]
+by \eqref{eq:euler}. Since $\Lip_v k\le C/(Nt)$,
+$|k|\le C/N+o(1)$ on the strip. Lemma~\ref{lem:singular}
+with strip constant one gives a Puiseux solution
+$z_*=P_N+v(r^N)$ with $z_*-P_N=O(r^N)$.
+
+For each $j>N$, take arbitrarily precise $P$ with error
+$O_P(r^{j-1})$ in \eqref{eq:regerr}. Between $s$ and $r$, $0<s<r$,
+Gronwall's inequality gives
+\[
+ |P(r)-z_*(r)|\le(r/s)^C |P(s)-z_*(s)|
+       +C_P\int_s^r (r/v)^C v^{j-1}\dd v .
+\]
+The first term is $O_P(r^C s^{N-C})$ and tends to zero as
+$s\downarrow0$. The second
+is $O_P(r^j)$. Hence $z_*$ has all the truncations of $H$,
+contradicting Proposition~\ref{prop:cut}.
+\end{proof}

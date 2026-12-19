@@ -1,0 +1,193 @@
+\section{Two geometric consequences of controllability}\label{app:cone}
+We prove the two assertions about $\mathcal C$ used in
+Section~\ref{sec:directions}. The order of contact argument
+is needed only in rank one. The second argument supplies
+a transverse displacement by varying positive durations.
+
+\subsection{Opposite displacements modulo the initial line}\label{sub:rankone}
+The orbit calculations give finitely many candidates. The
+restriction for measurable trajectories comes from separating
+them by a single functional.
+
+\begin{proof}[Proof of Lemma~\ref{lem:plane}]
+Take linear coordinates $(x,w)\in\R\times\R^2$ in which $H$ is
+the $x$-axis. Write $V_i(0)=(a_i,0)$ and denote the three sets of
+labels by $I_+,I_-,I_0$ according to the sign of $a_i$. Both
+$I_+$ and $I_-$ are nonempty.
+We construct finitely many transverse directions, then show
+that a functional strictly separating them from zero would
+restrict all sufficiently short trajectories.
+
+\smallskip
+\noindent\textbf{Step 1. Transverse displacements.}
+For $a_i\ne0$ the orbit through zero is an analytic graph
+$w=\pi_i(x)$ with $\pi_i(0)=\pi_i'(0)=0$. For $i\in I_+$,
+$j\in I_-$ write
+\[
+ \pi_i-\pi_j=c_{ij}x^{d_{ij}}+O(x^{d_{ij}+1}),\qquad c_{ij}\ne0 ,
+\]
+setting $d_{ij}=\infty$ when the graphs agree. For every finite
+order we obtain two vectors in $\mathcal C$, identified by their
+transverse components,
+\begin{equation}\label{eq:pairterm}
+ c_{ij},\qquad (-1)^{d_{ij}+1}c_{ij}.
+\end{equation}
+For the first, we follow $i$ to $x=b>0$ and $j$ back to $x=0$.
+The return map in $w$, with $x$ as independent variable, takes
+$\pi_j(b)$ to zero and has derivative $I+O(b)$. For the second we
+follow $j$ to $-b$ and $i$ back. The hitting times are analytic
+by transversality.
+
+Let $D=\max_{i\in I_+,j\in I_-}d_{ij}$, and fix a pair $P,M$
+realizing $D$. Temporarily replace $w$ by $w-\pi_P(x)$ and
+write $V_i=(A_i,B_i)$ in these coordinates. For $i\in I_0$
+with
+\[
+ B_i(x,0)=b_i x^{e_i}+O(x^{e_i+1}),\qquad b_i\ne0,\quad e_i<D ,
+\]
+we obtain two more vectors
+\begin{equation}\label{eq:slowterm}
+ b_i,\qquad (-1)^{e_i}b_i .
+\end{equation}
+We travel to $x=b$ along $P$ or to $x=-b$ along $M$, use $i$ for
+time $\sqrt b$, and return to $x=0$ along $M$ or $P$, respectively.
+At the start of the middle piece $w=O(b^D)$, with this term zero
+for $D=\infty$. On that piece
+\[
+ x=\pm b+O(b^{3/2}),\qquad w=O(b^{e_i+1/2}),
+\]
+by $V_i(0)=0$ and $|B_i(x,w)|\le C(|x|^{e_i}+|w|)$.
+Thus the change in $w$ is
+\[
+ (\pm1)^{e_i} b_i b^{e_i+1/2}+O(b^{e_i+1}).
+\]
+The graph of the return orbit has size $O(b^D)$ there and the
+derivative of the return map is $I+O(b)$. Taking $b=s^2$ gives
+\eqref{eq:slowterm}. These changes of coordinates preserve $w$
+on $x=0$.
+
+\smallskip
+\noindent\textbf{Step 2. A separating functional.}
+Suppose the finite list \eqref{eq:pairterm}--\eqref{eq:slowterm}
+does not generate a cone containing a line. An empty list would
+give $D=\infty$ and all fields tangent to the graph $w=0$,
+contrary to STLC. Otherwise zero is outside the convex hull of
+the list. There is a linear functional $\ell$ strictly positive
+on every listed vector. Thus every finite $d_{ij}$ is odd and
+every $e_i$ used in \eqref{eq:slowterm} is even.
+
+For a nonzero initial velocity let $\rho_i$ be its orbit graph in
+the current coordinates. If $\rho_i=c_i x^d+O(x^{d+1})$,
+tangency gives
+\begin{equation}\label{eq:orbit}
+ B_i(x,0)=a_i d c_i x^{d-1}+O(x^d).
+\end{equation}
+For $d<D$, comparison with $M$ for positive velocities and with
+$P$ for negative velocities gives $\ell(a_i c_i)>0$ and $d$ odd.
+When $D=\infty$, this deals with all nonzero graphs. Each
+identically zero graph gives $B_i(x,0)=0$.
+
+For $D<\infty$, consider the labels with $\rho_i=O(x^D)$ and
+$a_i\ne0$, and let $c_i$ now denote the coefficient of $x^D$.
+Both signs occur. Each pair of opposite signs in this set has
+contact exactly $D$. Consequently
+\[
+ \max_{j\in I_-,\,\rho_j=O(x^D)}\ell c_j
+      <\min_{i\in I_+,\,\rho_i=O(x^D)}\ell c_i .
+\]
+Choose $c$ with $\ell c$ strictly between these bounds, and
+replace $w$ by $w-cx^D$. Formula \eqref{eq:orbit} applies with
+$c_i-c$ in place of $c_i$. For $i\in I_0$ the change in $B_i(x,0)$
+is $O(x^D)$ since $A_i(x,0)=O(x)$.
+
+In both cases there is a constant $\gamma>0$ such that
+\begin{equation}\label{eq:sepfield}
+ \ell B_i(x,0)\ge \gamma |B_i(x,0)|\qquad (i\in J),
+\end{equation}
+where $J$ comprises all labels if $D=\infty$ and otherwise
+all nonzero initial velocities and all labels used in
+\eqref{eq:slowterm}. In the finite case we also have
+\[
+ |B_i(x,0)|\ge\gamma |x|^{D-1}\quad(a_i\ne0),\qquad
+ |B_i(x,0)|\le C|x|^D\quad(i\notin J).
+\]
+
+\smallskip
+\noindent\textbf{Step 3. A restriction for measurable controls.}
+Let $\theta_i$ be any measurable convex weights on $[0,\tau]$.
+For the trajectory from zero put
+\[
+ r=\max|x|,\qquad
+ S=\int_0^\tau \sum_{i\in J}\theta_i(t)|B_i(x(t),0)|\dd t .
+\]
+By Gronwall's inequality and \eqref{eq:sepfield},
+\begin{equation}\label{eq:sepint}
+ \|w\|_\infty\le C(S+\tau r^D),\qquad
+ \ell w(\tau)\ge\gamma S-C\tau(S+r^D),
+\end{equation}
+where terms with $r^D$ are omitted for $D=\infty$.
+For finite $D$ we have
+\begin{align*}
+ r^D/D
+ &\le \int_0^\tau |x|^{D-1}|\dot x|\dd t\\
+ &\le C S+C\tau(r^D+r^{D-1}\|w\|_\infty)
+ \le C' S+C'\tau r^D .
+\end{align*}
+Here we used the lower bound on $|B_i(x,0)|$ for $a_i\ne0$,
+and $|A_i|\le C(|x|+|w|)$ otherwise. For small $\tau$ this gives
+$r^D\lesssim S$. Thus in either case $\ell w(\tau)\ge0$ for every
+sufficiently short trajectory. On $x=0$ the same restriction holds
+in the original coordinates, a contradiction.
+\end{proof}
+
+\subsection{A transverse displacement with positive durations}\label{sub:fullrank}
+We use a maximum rank argument on analytic flow maps and
+the horizontal correction \eqref{eq:corr}.
+
+\begin{proof}[Proof of Lemma~\ref{lem:transverse}]
+We first find a word whose endpoint $W(t)$
+from zero has rank three as a function of the durations somewhere
+in every open box of positive durations sufficiently near zero.
+Let $r$ be the largest size of a minor of the duration derivative
+of some endpoint map with nonzero analytic germ at zero durations.
+Choose a word realizing $r$ and write $\Phi_t$ for its flow,
+$W(t)=\Phi_t(0)$. Consider also the maps
+\[
+ (t,t',v)\longmapsto
+       \exp(vV_i)\,\Phi_{t'}^{-1}(W(t))
+\]
+for all vertex fields. They are endpoint maps of longer words
+with some durations negated, using the analytic extensions
+to signed times. Thus all their ranks are at most $r$ on
+a common neighborhood of zero parameters.
+
+Take $t_*$ arbitrarily small with the chosen minor nonzero.
+Near $t_*$ the map $t\mapsto\Phi_{t_*}^{-1}(W(t))$ has
+constant rank $r$, so its local image is a submanifold
+through zero. Differentiation in $v$ at zero with $t'=t_*$
+shows that each $V_i$ is tangent to this submanifold.
+Every sufficiently short measurable trajectory from zero
+then stays on it. In coordinates flattening the submanifold,
+the norm of the normal velocity is bounded by a fixed multiple
+of the norm of the normal coordinate for every convex
+combination. Hence $r=3$ by STLC. A nonzero analytic minor
+cannot vanish throughout any open box near zero.
+
+We use $W$ to find a transverse vector in $\mathcal C$.
+For $t$ in a box about a fixed strictly positive vector, the
+expression
+\[
+ s^{-\Khor}\pr_P F_{s,\theta}(W(s^{\Khor+1}t))
+\]
+extends analytically across $s=0$ with value $\theta$ there,
+by \eqref{eq:corr}. The implicit function theorem gives
+an analytic choice $\theta(s,t)$ near zero making the
+expression zero.
+The resulting height is not identically zero. Otherwise, at fixed
+small $s>0$, differentiating the endpoint with respect to $t$ at
+a point of rank three gives zero as the sum of a rank-three map
+and one of rank at most two. The former rank follows from
+invertibility of the initial-state derivative of $F_{s,\theta}$.
+Fixing a suitable $t$, orienting $z$ and rescaling $s$ now yields
+$e_z\in\mathcal C$.
+\end{proof}

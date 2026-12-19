@@ -1,0 +1,222 @@
+\section{Decreasing radius and ordering on transverse intervals}\label{sec:inward}
+
+For $\varepsilon=-1$ we first order the $C_j$ within each
+$V$ interval. To continue this order across an $H$ interval
+we will have to allow an arbitrarily large decrease of radius.
+
+\subsection{Orders of the radii}
+By \eqref{eq:movement} the radius $r$ is nonincreasing
+and $Y$ is nondecreasing up to factors $1+o(1)$, even
+across groups, after omitting the first and last groups.
+By \eqref{eq:rates} successive group prices increase by
+ratios tending to infinity. Consequently for
+each fixed $p>0$ there is at most one group containing a
+point with $\lambda_*\asymp r^p$, where $\lambda_*$ denotes
+the scale of that group. Indeed two such points in different
+groups would give a bounded ratio of the later to the
+earlier price. Discard these groups for every positive entry $p$ of
+the finite list
+\begin{equation}\label{eq:ptable}
+ a+h_j,\quad a_j+h_j\qquad (j\in V).
+\end{equation}
+Use all possible leading pairs $(a_j,b_j)$ for the
+individual series $l_j g_j(r,Y,0)$ in the further charts of
+Section~\ref{sec:unbalanced}, with $l_j$ as in \eqref{eq:dHV}.
+The list may be formed before the word is chosen.
+In particular,
+\begin{equation}\label{eq:notcomp}
+ b=1\ \Longrightarrow\ L_j\not\asymp G,\qquad
+ b_j=1\ \Longrightarrow\ L_j\not\asymp r^{a_j}Y^{b_j}.
+\end{equation}
+If the required $p$ is nonpositive then comparability
+is already impossible as $\lambda_*\to0$.
+
+Work in a remaining group, with $\alpha,\beta$ denoting
+the orders relative to $\lambda_*$ as in \eqref{eq:abturn}
+also at interior points. Thus $\alpha$ is nondecreasing.
+If any $j\in V$ has $h_j\ge1$, we may suppose $\alpha\le1$
+in the interior cycles since there is a later designated
+use of this letter with $\lambda_*=O(r^{h_j})$ by
+\eqref{eq:movement}.
+A lower bound is needed only at points where
+\begin{equation}\label{eq:pressure}
+ L_j\gg R,\qquad L_j\gtrsim G ,
+\end{equation}
+or with $G$ replaced in this condition by a nonzero
+individual monomial $r^{a_j}Y^{b_j}$. Such a $j$ is slow
+and $h_j\ge1$. Since $l_j\gg r$,
+\[
+ \beta\le(h_j+1)\alpha,\qquad
+ 1\le(a+h_j)\alpha+(b-1)\beta
+\]
+with the corresponding replacement for an individual
+monomial. Thus $\alpha\ge c_*>0$ in either case. We can take $1/c_*$
+to be the maximum of $1$ and
+$|a+h_j|+(b-1)(h_j+1)$ over the common and individual
+exponents under consideration. If all $h_j=0$, none of
+these cases occurs.
+
+For an $H$ interval let the subscripts $l,s$ mark the
+large and small ends in time order. They refer to the ends
+of the interval even when $r_s/r_l\to1$. Use
+$j,k$ for its preceding and following $V$ letters. Thus
+$\alpha_s\ge\alpha_l$. Make a fixed finite subdivision
+of $(0,1]$ for $\alpha$ with one interval below $c_*/2$
+and with endpoint ratios on the other intervals strictly
+less than all the numbers
+\begin{equation}\label{eq:grid}
+ 2,\qquad h_j/h_k\ (h_j>h_k>0),\qquad
+ |a|/|a_k|\ (a<a_k<0).
+\end{equation}
+By monotonicity of $\alpha$, each division costs at most two
+cycles. Within a remaining run, if either end has
+$\alpha\ge c_*$, then $\alpha_s/\alpha_l$ is smaller
+than all the ratios in \eqref{eq:grid}
+(Appendix~\ref{sub:gridverify}). No subdivision is needed
+when all $h_j=0$.
+
+Write $D=L_j$ at $l$ and $E_*=L_k$ at $s$.
+When the lower bound applies at either end, we have
+\begin{equation}\label{eq:Ddrop}
+ h_k<h_j\quad\Longrightarrow\quad E_*=o(D)
+\end{equation}
+since $h_k\alpha_s<h_j\alpha_l$ and the two $Y$ values
+are asymptotic. For $h_k=0$ this is automatic.
+Independently of the subdivision, the price increase gives
+\begin{equation}\label{eq:Dgrow}
+ h_k\ge h_j\quad\Longrightarrow\quad
+ E_*/D\ge (1+o(1))K_0(r_l/r_s)^{h_j}.
+\end{equation}
+This also holds with exponent $h_k$ since the additional
+factor in the quotient is then $r_l^{h_j-h_k}\ge1$.
+
+\subsection{The radial price at turns}
+We use both orders in Lemma~\ref{lem:turn}. For
+$\varepsilon=-1$, \eqref{eq:signedturn} and \eqref{eq:turn} give
+\begin{equation}\label{eq:inturn}
+\begin{array}{ll}
+ a C_jG\le(h_j+1/\alpha)L_j-R_i/\beta+o(N)
+                   & (V\text{ to }H),\\
+ a C_jG\ge(h_j-1/\alpha)L_j+R_i/\beta-o(N)
+                   & (H\text{ to }V),\\
+ \mathcal B=O(N)&\text{at both turns}.
+\end{array}
+\end{equation}
+We show that, on retaining arbitrarily many consecutive
+complete cycles, we can assume
+\begin{equation}\label{eq:Rsmall}
+ R=o(G+L_j)\qquad\text{at every turn}.
+\end{equation}
+
+Indeed if $R$ is comparable to $N$, then $L_j=o(R)$
+since $l_j/r$ tends to zero or infinity. The strictly
+positive $R_i/\beta$ in \eqref{eq:inturn} requires
+$G\asymp R$. At any two turns of this kind the radii
+have the same order. Otherwise the elapsed time between
+them is at least a fixed multiple of the earlier radius
+by bounded speed, whereas $\mathcal B$ at the later turn
+is $O(\lambda_* r)$ with its own smaller radius. This
+contradicts the lower bound on the contribution of the
+intervening durations in \eqref{eq:mathB}. We may use
+the actual $H$ ends of the turns here, since an $S$
+connection changes the sums by $o(\lambda_*)$ and, if
+present, would require $\lambda_*=o(D_0)=O(N)$ by
+\eqref{eq:Sconn}, impossible for $N\asymp R$.
+
+The $Y$ values at all these turns also have the same order
+since $G\asymp R$ and $b\ge1$. Therefore $r$ and $Y$
+are respectively comparable on the entire interval
+between the first and last, by their directions of motion.
+Throughout it $G\asymp R$. Suppose it contains sufficiently
+many complete cycles to take successive complete $V$
+intervals in the interior. On each $V$ segment either
+$L_j\gg G$ or $L_j=o(G)$. In the first case the segment
+occupies the whole of its $V$ interval apart from possible
+$S$ segments, by \eqref{eq:joinL}. At the turn after it
+$Q\sim L_j$ by \eqref{eq:Nturn}. Across the next $H$
+interval, \eqref{eq:dQlog} with \eqref{eq:Azero} and
+\eqref{eq:Sconn} give $\Delta Q=o(G+|Q_l|)$, since
+$R\asymp G$ and the radii are comparable. The following
+$V$ letter $k$ must then have $L_k\sim L_j$ at entry.
+Unequal orders $h_j,h_k$ exclude this by comparable radii
+and equal orders exclude it by \eqref{eq:Dgrow}.
+
+Thus on a complete interior $V$ interval with a following
+one all the amounts are $o(G)$. By \eqref{eq:portion}
+and \eqref{eq:sharper} the coefficients $C_j$ agree
+at successive joints. But \eqref{eq:inturn} requires
+$a C_j>0$ at its start and $a C_j<0$ at its end. Ten complete cycles between the first and last
+exceptional turns would already suffice for this contradiction. Indeed
+each cycle contains a change of class, so even after omitting
+the two outer cycles on each side we would have two successive
+complete $V$ intervals. Removing this single run together
+with its boundary cycles costs at most twenty cycles.
+Keeping the longer remaining subword proves \eqref{eq:Rsmall}.
+
+\subsection{Two successive transverse letters}
+For an active $j$ point in a complete $V$ interval we
+have, by \eqref{eq:Rsmall} at its initial turn and
+\eqref{eq:Nportion}--\eqref{eq:sharper},
+\begin{equation}\label{eq:inV}
+ R=o(G+L_j),\qquad D_0=O(G+L_j),\qquad
+ Q=C_jG+L_j+o(G+L_j).
+\end{equation}
+Indeed $R=o(M_*)$ since the portion contains the initial
+turn and $G$ there is $O(G_*)$. At any joint of successive
+$V$ letters $j,k$ we have $L_j+L_k=O(G)$ by \eqref{eq:joinL}
+and \eqref{eq:inV}. We claim
+\begin{equation}\label{eq:inorder}
+ C_k\le C_j,\qquad
+ C_k=C_j\ \Longrightarrow\ L_j+L_k=o(G).
+\end{equation}
+For the second assertion use \eqref{eq:inV} and
+\eqref{eq:Sconn}. If either amount is comparable to $G$
+then $L_j\sim L_k$, impossible by the two order or price
+comparisons after \eqref{eq:joinL}. For $b=1$ both amounts
+are $o(G)$ by \eqref{eq:notcomp}, so the two coefficients
+already agree.
+
+Suppose $b>1$. Scale by $r,Y,G$ with a height translation
+as for \eqref{eq:turnM}, now using time units $l_j,l_k$.
+The last row of \eqref{eq:switchunits} applies and both
+plane velocities tend to $(0,1)$. Their derivatives in the
+second scaled coordinate tend to zero. Those of their
+height components tend to $(b-1)C_j,(b-1)C_k$ respectively,
+since the power of $Y$ before multiplication by the frozen
+time unit is $b-1$. The derivatives in height tend to
+zero. Hence
+\begin{equation}\label{eq:transbr}
+ l_j l_k p[V_j,V_k]=(b-1)(C_k-C_j)G+o(G).
+\end{equation}
+If there is an intervening $S$ connection, its scaled
+flow is again the identity up to $o(1)$ through two
+derivatives, since $\lambda_*=o(G)$ there by \eqref{eq:Sconn}.
+
+We use exact terminal cancellation as in \eqref{eq:exactkill}.
+Here $\mathcal B=O(Y)$, by \eqref{eq:prefY} at the initial
+turn and the fact that each $V$ segment up to the joint
+has cost $O(\lambda_* l_m)=O(Y)$ using its own larger $Y$
+end. This follows from $f_m\sim c_m^+ r^{h_m}$ and
+\eqref{eq:movement}. Each $S$ contribution is also $O(Y)$.
+Take the two duration coefficients to be $l_j,w l_k$ and
+the prefix coefficient $\sigma$. In the scaled plane
+$\partial r/r\to\alpha>0$, and the corrections from the
+terminal vertical vector have $o(1)$ coefficients as before.
+Thus $w=-1+o(1)$ and $\sigma=o(1)$.
+
+In the diagonal of \eqref{eq:Hpair}, the contributions
+other than the direct bracket term are bounded above by
+\[
+ -\widehat{\mathcal B}\sigma^2+o(\mathcal B\sigma^2)
+                         +O(G)|\sigma|+o(G).
+\]
+Indeed the amount $U$ in \eqref{eq:UC} is
+$O(\mathcal B|\sigma|+G)$, and the last row factor is
+$o(1)|\sigma|+O(l_j+l_k)$ in norm. Use
+$\mathcal B(l_j+l_k)=O(G)$ by \eqref{eq:mathB}
+and the bounds on $L_j,L_k$. The intervening sum in
+\eqref{eq:hinge} is $o(G)$ as for \eqref{eq:turn}.
+This upper bound is at most $o(G)$ since
+$\widehat{\mathcal B}\asymp\mathcal B$. Nonnegativity
+on the terminal kernel and \eqref{eq:transbr} now give
+$C_k\le C_j$, proving \eqref{eq:inorder}.

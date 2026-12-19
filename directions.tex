@@ -1,0 +1,238 @@
+\section{A plane of leading displacements}\label{sec:directions}
+
+We construct a one-sided region of reachable points. It will
+serve both to prove \eqref{eq:persistence} and to restrict the
+possible returns to zero if \eqref{eq:power} fails.
+
+Write $V_i$ for the fields $X_0+\sum \sigma_j X_j$ at the vertices
+$\sigma\in\{-1,1\}^m$, keeping their labels even in case of equality.
+At almost every time
+\[
+ X_0+\sum_j u_jX_j=\sum_\sigma\theta_\sigma V_\sigma,\qquad
+ \theta_\sigma=2^{-m}\prod_j(1+\sigma_j u_j).
+\]
+The weights are measurable, nonnegative and sum to one.
+Conversely, any measurable convex weights give an admissible
+control $u=\sum_\sigma\theta_\sigma\sigma$. A \emph{word} is
+a finite list of labels. Its flow applies the corresponding
+fields successively for nonnegative durations.
+
+A fixed measurable control of duration
+$\tau$ has local flow $\Phi$ satisfying, uniformly in the control,
+\begin{equation}\label{eq:flow}
+ \begin{split}
+ \Phi(q+h)&=\Phi(q)+h+O(\tau |h|),\\
+ \Phi^{-1}(\Phi(q)+h)&=q+h+O(\tau |h|).
+ \end{split}
+\end{equation}
+Both maps have first derivative $I+O(\tau)$ and second derivative
+$O(\tau)$ on a fixed smaller neighborhood. These estimates follow
+from the integral equations for the flow and its first two
+derivatives, also in reverse time.
+
+\subsection{The cone from analytic times}
+We record the first nonzero displacements of words with
+analytic durations.
+
+\begin{definition}\label{def:cone}
+Let $\mathcal C$ consist of zero and all nonzero vectors $v$ for
+which a fixed word from zero has endpoint
+\begin{equation}\label{eq:leading}
+ s^k v+O(s^{k+1}),\qquad k\in\N,\quad k\ge1 ,
+\end{equation}
+with all durations analytic at $s=0$, zero there and nonnegative for
+small $s>0$.
+\end{definition}
+
+This set is a convex cone. Indeed, for finitely many such words
+take a common multiple $k_*$ of the orders $k_i$ and substitute
+$\theta_i^{1/k_i}s^{k_*/k_i}$ for the $i$-th parameter, with
+$\theta_i>0$. The initial-state derivatives of the flows are
+$I+O(s)$, so the concatenation has leading expression
+$s^{k_*}\sum_i\theta_i v_i+O(s^{k_*+1})$. This calculation is analytic
+also in $\theta$ near any fixed positive vector. A word with
+zero coefficient can be omitted. The space
+\[
+ H=\operatorname{span}\{X_j(0):1\le j\le m\}
+\]
+lies in $\mathcal C$ since the initial vertex velocities
+come in opposite pairs and span $H$. In rank zero every field
+vanishes at zero. In rank three we already have all directions,
+and in rank two we have a plane. In rank one we seek a line
+in the quotient by $H$.
+
+\begin{lemma}\label{lem:plane}
+If $X$ is STLC and $\dim H=1$, there is a plane $H'$ with
+$H\subset H'\subset\mathcal C$.
+\end{lemma}
+
+Write $(x,w)\in\R\times\R^2$ with $H$ the $x$-axis.
+We describe the finite list of transverse displacements from
+Appendix~\ref{sub:rankone}.
+When opposite initial velocities give orbit graphs differing
+first by $c x^d$, the two orders of the outward and return
+legs give $c,(-1)^{d+1}c$ by \eqref{eq:pairterm}.
+Let $D$ be the maximum contact order, possibly infinite.
+Along a pair attaining $D$, insert a field vanishing at zero
+for time $\sqrt{|x|}$. A first transverse term $b x^e$ with
+$e<D$ gives $b,(-1)^e b$ by \eqref{eq:slowterm}.
+
+An empty list gives a common invariant curve. Otherwise, if
+the list generates no line, a linear functional $\ell$ is
+strictly positive on it. For finite $D$ subtracting a multiple
+of $x^D$ from the straightened transverse coordinate separates
+the two sets of order-$D$ coefficients. Write $S$ for the
+integral of the sizes of the separated velocities with their
+control weights, and $r=\max|x|$. By \eqref{eq:sepint},
+\[
+ r^D/D\le\int_0^\tau |x|^{D-1}|\dot x|\dd t
+       \le C S+C\tau r^D,\qquad
+ \ell w(\tau)\ge\gamma S-C\tau(S+r^D).
+\]
+Absorbing $C\tau r^D$ gives $\ell w(\tau)\ge0$ for every short
+measurable control. For $D=\infty$ the second bound holds
+without its $r^D$ term. On $x=0$ all changes of $w$ are trivial,
+contradicting STLC in both cases.
+
+\subsection{A one-sided ball}
+In coordinates $(P,z)\in\R^2\times\R$ we can correct the
+horizontal component alone or, with one more direction, cover
+a whole region.
+
+\begin{proposition}\label{prop:half}
+Suppose $\{z=0\}\subset\mathcal C$. There are integers $\Khor,\Lcov\ge1$
+depending only on $X$ and the coordinates such that for each
+fixed $A>0$ and all sufficiently small $d>0$ the following hold.
+\begin{enumerate}
+\item From each $|q|\le Ad$ the horizontal projection can be
+moved to any prescribed $|P|\le Ad$ by a word of duration
+$O(d^{1/\Khor})$ with change of height $O(d^{1+1/\Khor})$.
+\item If also $e_z\in\mathcal C$, every point in the region
+\begin{equation}\label{eq:slab}
+ |P|\le Ad,\qquad d/2\le z\le 3d/2
+\end{equation}
+is the endpoint of a word from zero of duration $O(d^{1/\Lcov})$.
+For every system $Y$ with $j^{\Lcov}_0Y=j^{\Lcov}_0X$, the same assertion
+holds for its vertex fields with the same exponent.
+\end{enumerate}
+The lengths of the words are bounded independently of $d$.
+The threshold in (2) may depend on $Y$.
+\end{proposition}
+
+\begin{proof}
+\noindent\textbf{(1)} Use \eqref{eq:leading} for the four directions
+$\pm e_1,\pm e_2$ in the plane, with common order $\Khor$. Take
+coefficients $B+\theta_j,B$ for each pair, where $B>2A+3$,
+$|\theta_j|\le 2A+1$. The flow $F_{s,\theta}$ has
+\begin{equation}\label{eq:corr}
+ F_{s,\theta}(q)=q+s^{\Khor}(\theta,0)+O(s^{\Khor+1}+s|q|).
+\end{equation}
+With $d=s^{\Khor}$ the horizontal increment divided by $d$ is
+$\theta+O(s)$ uniformly. For a target increment $d\zeta$ with $|\zeta|\le2A$, write
+$e_s(\theta)$ for the error in the normalized increment.
+The continuous map $\theta\mapsto\zeta-e_s(\theta)$ takes the
+parameter box into itself for small $s$. A fixed point exists
+by Brouwer's theorem and gives exactly the required increment.
+The height estimate follows from \eqref{eq:corr}.
+The same estimate holds for the inverse flows with leading
+increment $-\theta$.
+
+\smallskip
+\noindent\textbf{(2)} Combine the four horizontal directions and $e_z$ at common order
+$\Lcov$, with coefficients as in (1) and an additional coefficient
+$\theta_3\in[1/4,2]$. The endpoint divided by $s^{\Lcov}$ is
+$(\theta_1,\theta_2,\theta_3)+O(s)$. Run the same durations on $Y$ with matching $\Lcov$-jets.
+Both trajectories stay in $|q|=O_Y(s)$ for time $O(s)$.
+The fields differ there by $O_Y(s^{\Lcov+1})$, so Gronwall's
+inequality gives an endpoint error $O_Y(s^{\Lcov+2})$.
+For each $Y$ the normalized maps thus converge to the identity
+uniformly on the parameter box. The normalized targets in \eqref{eq:slab} have distance at
+least $1/4$ from the boundary of the parameter box. The same
+fixed point argument therefore gives \eqref{eq:slab} with
+$d=s^{\Lcov}$. All durations were fixed as functions
+of the parameters before changing the fields.
+\end{proof}
+
+We next justify the extra hypothesis in (2).
+If $X$ is STLC, uniqueness excludes $H=0$. By
+Lemma~\ref{lem:plane} and $H\subset\mathcal C$, we may choose
+the horizontal plane in $\mathcal C$ to contain $H$ when
+$\dim H\le2$. When $H=\R^3$ any plane will do.
+
+\begin{lemma}\label{lem:transverse}
+If $X$ is STLC and $\{z=0\}\subset\mathcal C$, we may choose
+the sign of $z$ so that $e_z\in\mathcal C$.
+\end{lemma}
+
+Indeed the endpoint map of some word has rank three in
+the durations. Otherwise all fields are tangent to a common
+lower-dimensional manifold through zero. Inverse flows enter
+only in this rank argument. A nonzero analytic minor remains
+nonzero somewhere in every small positive duration box.
+After horizontal correction by \eqref{eq:corr}, the height
+cannot vanish identically since the two correction parameters
+contribute rank at most two. See Appendix~\ref{sub:fullrank}
+for the orders of the durations.
+
+The linear horizontal coordinates may be changed by an invertible
+linear map and a shear $P\mapsto P+v z$. Indeed,
+\eqref{eq:slab} then requires only a change in $A$, and
+\eqref{eq:corr} retains its form after a linear change in $\theta$.
+
+\subsection{From a centered ball to finite jets}
+Suppose a control of duration $\tau=o(1)$ has flow $\Phi$ with
+$\Phi(0)=-(w,d)+e$, $|w|\le Cd$ and $|e|=o(d)$ as $d\downarrow0$.
+In \eqref{eq:flow} put $h=q-\Phi(0)$. Uniformly for $|q|\le d/4$,
+\begin{equation}\label{eq:preimage}
+ \Phi^{-1}(q)=(w,d)+q+O(|e|+\tau d).
+\end{equation}
+The horizontal norm is at most $(C+1/4)d+o(d)$ and the height
+lies between $3d/4-o(d)$ and $5d/4+o(d)$. Thus all preimages
+lie in \eqref{eq:slab} for $A=C+1$. In any system admitting
+the coverage in Proposition~\ref{prop:half}\textup{(2)}, we may
+reach each preimage first and then use the same control for
+every target.
+
+\begin{proposition}\label{prop:transfer}
+If \eqref{eq:power} holds for $X$, choose a plane in
+$\mathcal C$ and orient $z$ as in Lemma~\ref{lem:transverse}. Then any integer
+$N>\max\{p_0,\Lcov\}$ suffices in \eqref{eq:persistence},
+where $\Lcov$ is the covering order in Proposition~\ref{prop:half}.
+\end{proposition}
+
+\begin{proof}
+The estimate \eqref{eq:power} implies STLC, so by
+Lemmas~\ref{lem:plane} and~\ref{lem:transverse} we can apply
+Proposition~\ref{prop:half}(2). Work in its coordinates,
+adjusting $c_0$ if necessary. Fix $N$ as stated, and let
+$Y$ satisfy \eqref{eq:jets}. For each small $T>0$ put $d=T^N$.
+Since $d<c_0(T/2)^{p_0}$, there is a measurable control
+of duration $\tau\le T/2$ ending at $-d e_z$ for $X$.
+Fix this control and write $\Phi$ for its flow for $Y$.
+Both paths from zero stay in $|q|\le C_Y T$.
+By \eqref{eq:jets} the difference of the controlled velocities
+at the same state is $O_Y(|q|^{N+1})$, uniformly in the control.
+Hence $\Phi(0)=-d e_z+O_Y(T^{N+2})$ by Gronwall's inequality.
+With $w=0$, \eqref{eq:preimage} gives
+\begin{equation}\label{eq:inverse-ball}
+ \sup_{|q|\le d/4}|\Phi^{-1}(q)-d e_z-q|
+ \le C_Y(T^{N+2}+Td)=o_Y(d).
+\end{equation}
+Since $N>\Lcov$, the covering in
+Proposition~\ref{prop:half}\textup{(2)} holds for $Y$ itself.
+Taking $A=1$ in the preimage argument gives
+\[
+ C_Y T^{N/\Lcov}+\tau\le T,\qquad B(0,T^N/4)\subset R_Y(T)
+\]
+for all sufficiently small $T$, since $N/\Lcov>1$.
+Returning to the original linear coordinates costs only a
+fixed factor in the radius.
+\end{proof}
+
+If $\mathcal C=\R^3$, we may use all six signed coordinate
+directions at one common order $k$. The construction of
+\eqref{eq:corr} in three coordinates gives a ball of radius
+$d$ from zero in time at most $C d^{1/k}$ for every small $d$.
+Taking $d=(T/C)^k$ gives \eqref{eq:power}. In the remaining
+case $\dim H\le2$ and all vertex fields have zero vertical
+component at zero.

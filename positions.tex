@@ -1,0 +1,207 @@
+\section{Lists forcing repeated use of several fields}\label{sec:positions}
+
+Under \eqref{eq:allfail} we can prescribe lists that test
+every competing field at many of the same states where
+\eqref{eq:pairing} is an equality. Fix $B\ge2$ an integer and
+$K>1$ a real number. Write $\lbase=\lambda$ for the graph
+parameter. A group of positions will have its own price scale
+$\lambda_*$, possibly much larger than $\lbase$.
+
+The vertex indices form an alphabet of $n_0$ letters, even
+if some fields coincide. Zero duration means an empty position.
+We choose prices increasing along each list with successive
+ratios greater than $K$.
+
+We construct the lists recursively, starting
+with the full alphabet in each direction. For the empty alphabet
+the list is empty. A node with nonempty alphabet $I$ has $B$
+successive \emph{groups}, each containing $B$ successive
+\emph{cycles}. A cycle uses a fixed order of the elements of
+$I$. For each $i$ in that order it contains in succession
+\begin{equation}\label{eq:child}
+ \text{a new child list on }I\setminus\{i\},
+       \qquad \text{one position of letter }i .
+\end{equation}
+The last position in \eqref{eq:child} is \emph{designated}
+at this node. Each cycle includes the entire child lists.
+We will force positive durations at designated positions
+without requiring those positions to be consecutive in the
+actual motion.
+
+\begin{proposition}\label{prop:repeat}
+Assume \eqref{eq:allfail}. For every $K>1$ and integer $B\ge2$
+there are fixed data $\mathcal T$, a violating direction and a
+family of minimizing words defined for small $s>0$ and an open
+box of independent factors $\rho=(\rho_k)$ with these properties.
+\begin{enumerate}
+\item Both words satisfy \eqref{eq:smallcost} at $\lambda=\lbase=s^L$.
+In the violating direction \eqref{eq:failure}, \eqref{eq:pairing}
+and the restriction of Section~\ref{sub:restart} hold.
+The prices satisfy $\max_k\Lambda_k=o(d)$,
+$\Lambda_{k+1}>K\Lambda_k$ and
+\begin{equation}\label{eq:rates}
+ \begin{split}
+ &\Lambda_k=\rho_k s^{L-\varpi_k},\qquad
+ \rho_k\ge1,\qquad 0\le \varpi_k<L/2,\\
+ &\partial=\frac{s}{L}\frac{d}{ds},\qquad
+ \partial\Lambda_k=\kappa_k\Lambda_k,\qquad
+ \kappa_k=1-\varpi_k/L .
+ \end{split}
+\end{equation}
+Here $L$ is a positive integer and the $\varpi_k$ are
+nondecreasing integers along each word. The selected initial points, endpoints,
+durations and terminal covectors have locally convergent Puiseux
+expansions in $s$ with coefficients analytic in $\rho$.
+At fixed $s$ we may vary the factors independently, with
+\begin{equation}\label{eq:tder}
+ |\partial_{\rho_j}t_k|\le C t_k,\qquad
+ \partial t_k\asymp t_k\quad(t_k>0).
+\end{equation}
+The first estimate includes the empty positions.
+\item In the violating word one node on an alphabet $I$,
+$2\le |I|\le n_0$, supplies $B$ consecutive groups of $B$
+consecutive cycles each. Every designated position of this
+node has positive duration. At its start, if it has letter $i$
+and price $\Lambda$, an empty position of each other letter
+$j\in I$ with price $\Lambda_j^*$ gives
+\begin{equation}\label{eq:design}
+ p V_i=-\Lambda,\qquad p V_j\ge-\Lambda_j^*>-\Lambda/K
+                      \quad(j\in I\setminus\{i\}).
+\end{equation}
+\item Within group $g$ of this node the price is $\lambda_*\rho_k$
+with $\lambda_*=s^{L-\varpi_*}$ for a single exponent $\varpi_*$
+common to the group. The next group's price scale divided by
+this one tends to infinity.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\textup{(1)} Fix the lists \eqref{eq:child} and their comparison
+data as in Section~\ref{sec:prices}. Take positive parameters $h_1,\ldots,h_{n_0}<1$ for successive
+depths, starting at depth one. In the order of limits
+\begin{equation}\label{eq:hier}
+ \lbase\downarrow0\ \text{first},\qquad
+ h_1\downarrow0,\quad h_2\downarrow0,\quad\ldots,\quad
+ h_{n_0}\downarrow0 ,
+\end{equation}
+we can take each variable sufficiently small depending on all
+later ones. At depth $\ell$ group $g$, numbered from zero, has
+factor $h_\ell^{-g}$. Additional factors depending on deeper
+levels separate prices within a group. Each position also has
+its own factor $\theta_k\in(1,2)$. Appendix~\ref{app:prices}
+specifies the products and verifies the price ratios.
+
+For fixed $h$ and $\theta$ the multipliers
+$\rho_k^0=\Lambda_k/\lbase$ are now fixed as well. Apply
+\eqref{eq:allfail} with these multipliers and use the definable
+choice following it, including both minimizing words.
+For each $\theta$, the violating direction, the violating
+letter and all empty positions have eventual values in
+\eqref{eq:hier}, by one-variable definability at each step.
+These values give a definable map to a finite set, so they
+are constant on a nonempty open box of the independent
+$\theta_k$. In the first limit we have
+$\max_k\Lambda_k/d\to0$ for each fixed $h,\theta$ by
+\eqref{eq:failure}. We may therefore include the condition
+$\max_k\Lambda_k<d/2$ among the eventual conditions.
+
+For \emph{any} depth $\ell$ we can realize these choices with
+$h_\ell=s$ by freezing the deeper parameters, taking successive
+ancestors to sufficiently high integer powers of $s$, then
+taking $\lbase=s^L$. Indeed the bounds for each parameter have
+positive Puiseux leading terms on a smaller open box.
+Appendix~\ref{app:prices} proves that we can retain independent
+coordinates $\rho_k=c_k\theta_k$, $c_k\ge1$, and arrange
+\[
+ |P|+e_{\lbase}(P)/\lbase+\max_k\Lambda_k/d<s .
+\]
+This gives \eqref{eq:failure}--\eqref{eq:smallcost} and
+\eqref{eq:rates}. At a positive duration,
+$t_k=s^{\nu_k}u_k(s^{1/q},\rho)$ with $\nu_k>0$ and
+$u_k(0,\rho)>0$ analytic, giving \eqref{eq:tder}.
+
+\textup{(2)} After a string of empty positions the next
+positive segment cannot use any letter in the string. Moving
+it to the earlier position would preserve the endpoint and
+reduce the charge. The same argument combines successive
+positive segments of the same letter. Thus in the violating
+word an empty string containing all letters could occur only
+at the end. There $p_f V_j=-d+o(\lbase)<-d/2$ for the violating
+letter, contradicting \eqref{eq:pairing}.
+
+Starting at the root, descend to a nonempty child that has no
+empty string containing its entire alphabet, until none exists.
+At the stopping node each nonempty child has such a string,
+necessarily extending to its end by the same cheaper move.
+If the following designated position were empty,
+\eqref{eq:child} would supply an empty string containing the
+whole parent alphabet $I$. Thus every designated duration is
+positive. This also holds for a singleton node with empty
+children, where the resulting $B^2$ positive segments of the
+same letter could be combined. Hence $2\le |I|\le n_0$.
+
+At each designated start the empty child suffix has the same
+state and transported covector as that start. Thus
+\eqref{eq:pairing} and the price ratios give \eqref{eq:design}.
+
+\textup{(3)} Use the curve of (1) at this stopping depth.
+The ancestors contribute a common exponent, the frozen
+descendants contribute zero, and group $g$ contributes $g$.
+\end{proof}
+
+\subsection{What must be uniform}\label{sub:budget}
+The factors in \eqref{eq:failureinf} along the curve are
+$\rho_k^0(s)=s^{-\varpi_k}\rho_k$. We differentiate in the open
+box, then fix an interior $\rho$ and take $s\downarrow0$ for
+each finite word. To contradict Proposition~\ref{prop:repeat}
+it suffices to fix $K$ and bound the required numbers of groups
+and cycles using only the right column below.
+
+\begin{center}
+\begin{tabular}{@{}*{2}{>{\raggedright\arraybackslash}p{.46\linewidth}}@{}}
+\hline
+\textbf{May depend on the word} &
+\textbf{Uniform over all words}\\
+\hline
+Initial sets, cut heights, duration bounds and the constant
+in \eqref{eq:gapprice}. &
+The alphabet size $n_0$, the shear, the projections and
+the finite lists of charts and exponents.\\
+Puiseux orders and coefficients, the price exponent $L$,
+the factors within a group and the smallness threshold for $s$. &
+Bracket order in \eqref{eq:noeth}, crossing count in
+Proposition~\ref{prop:cross} and the exceptions in
+Corollary~\ref{cor:exc}.\\
+The strict fractions in \eqref{eq:h}, the lower bound
+coefficient in \eqref{eq:subh} and the constants in
+\eqref{eq:twoorders}. &
+Block bounds in Propositions~\ref{prop:ordered},
+\ref{prop:marked} and~\ref{prop:unmarked} and the division
+count in Lemma~\ref{lem:modes}.\\
+Rates of the small errors and the admissible variation
+neighborhood in Lemma~\ref{lem:radial-second}. &
+Price separation, the counts in Lemmas~\ref{lem:outcount}
+and~\ref{lem:no-rise}, and the remaining cuts in Section~\ref{sub:fixed-return}.\\
+\hline
+\end{tabular}
+\end{center}
+
+If at most $d$ cuts each remove at most
+$k$ consecutive units, a sufficient original length to retain
+$m$ consecutive units is
+\begin{equation}\label{eq:cuts}
+ (d+1)m+kd .
+\end{equation}
+Indeed the remaining units form at most $d+1$ runs. Any
+required boundary units can be added to $m$ before applying
+\eqref{eq:cuts}.
+
+Once the two length bounds hold, taking $B$ larger than both
+contradicts
+\eqref{eq:allfail}. Its negation gives \emph{one} $\mathcal T$
+and a \emph{constant} $\rho^0$ for which the nonnegative definable
+function in \eqref{eq:failureinf} has positive lower limit.
+By Lemma~\ref{lem:fixed-test} the very same graphs would
+satisfy \eqref{eq:reslow} at every small $\lambda$.
+We next derive two restrictions on repetitions, one from
+crossings and the other from variations of the durations.

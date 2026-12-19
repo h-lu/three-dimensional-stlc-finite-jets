@@ -1,0 +1,306 @@
+\section{First variations and overlapping projections}\label{sec:overlap}
+
+Near a closed path as in Appendix~\ref{sec:precision}, a negative
+first variation of terminal height would yield a positive
+increment larger than the closing error. We use the resulting
+first-order estimates twice. They give a lower bound on the
+relative steps of the two tests and prevent two different fast
+axes from generating overlapping regions in the plane.
+
+\subsection{First variations at the accuracy of the return}
+For estimates involving actual return paths, $\high$ on the
+sequence \eqref{eq:scales} means that for every $j>0$, for all
+sufficiently large fixed $N$, the bound $O_N(r_n^j)$ holds as
+$n\to\infty$. We may reparametrize the finite paths before
+passing to the sequence, by \eqref{eq:comppowers}.
+
+Consider a family of returns to zero, with positive-power
+upper bounds on time and mass at fixed $N$, and errors $\high$.
+Suppose a part starts at
+\[
+ Q_{\rm in}=(0,s,U_N(s)),\qquad s\text{ satisfying \eqref{eq:comppowers}},
+\]
+reached by Lemma~\ref{lem:marked}, and follows a word of bounded
+length from the enlarged family. Its durations $t_i$ tend to
+zero. The remaining parameters $\xi_i$ lie in compact sets with
+room for two-sided variations. We include all the free coefficients
+of Appendix~\ref{sec:precision} among these parameters. Paths may
+have fixed added increments and errors. On a finite part,
+increments of arbitrarily high order may equivalently be deleted
+and the resulting errors retained at the end.
+
+For each point of the word let $p$ be the derivative of the final
+height of the return with respect to the state there. On enlarged
+pieces we keep the parameters fixed and differentiate their
+analytic flow maps, including any state dependence in the chosen
+fields. On supplementary paths we keep the measurable control and
+all added displacements fixed. For the latter paths the estimates
+in \eqref{eq:flow} still hold with countably many increments of
+summable variation. Indeed, in the integral equation the cumulative
+added displacement is independent of the initial state, so the
+first and second variational equations are unchanged. Thus $p$ is
+a row covector, $p=dz+o(1)$, pulled back by each piece. For the
+$i$-th endpoint map $\Phi_i$ write $p_i$ for the covector just
+after it.
+
+\begin{lemma}\label{lem:variation}
+Under these conditions on the sequence \eqref{eq:scales},
+\begin{equation}\label{eq:variation}
+ p_{\rm in}(0,1,U_N'(s))=\high,\qquad
+ t_i p_i\,\partial_{t_i}\Phi_i=\high,\qquad
+ p_i\,\partial_{\xi_i}\Phi_i=\high .
+\end{equation}
+At any point of insertion of a new ordinary piece with field $V$
+we have $pV\ge-\high$, meaning that the negative part is $\high$.
+\end{lemma}
+
+\begin{proof}
+Vary $s$ by $v$, using the actual path to the new starting point.
+Alternatively, replace $t_i$ by $(1+v)t_i$ or add $v$ to one
+free parameter. The coefficients of $v$ in the final height
+variation are precisely those in \eqref{eq:variation}. The
+remainders are $O_N(v^2/s)$ for the starting point and
+$O_N(v^2)$ otherwise. Here $U_N''=O_N(1/s)$ on a comparable
+range and the flow derivatives are bounded. The change in
+the terminal state is $O_N(|v|)$. For insertion we take $v\ge0$
+as the new duration.
+
+If a claimed estimate fails at order $j$, for arbitrarily large
+$N$ there is a subsequence on which the relevant absolute value
+or negative part is at least $r_n^j$. Fix
+\[
+ l>A+j+2,\qquad l/\Khor>j+1,
+\]
+with $A$ from \eqref{eq:comppowers} and $\Khor$ from
+Proposition~\ref{prop:half}. Choose $|v|=r_n^l$ with the sign
+decreasing height. For large enough fixed $N$ all preexisting
+errors are $o(r_n^{j+l})$. We correct the final horizontal
+position exactly using Proposition~\ref{prop:half}(1) at scale
+$r_n^l$, at height cost $O_N(r_n^{l+l/\Khor})$. The final height
+is then at most $-r_n^{j+l}/2$. A positive jump to zero gives
+a return forbidden by Lemma~\ref{lem:prohibit}. The additional
+duration has a positive-power upper bound, including any new
+path to the modified entrance. The argument applies to arbitrary
+selections of points or parameters with the stated uniform
+bounds, by taking a violating subsequence.
+\end{proof}
+
+For an ordinary piece $pV$ is constant along the piece. If its
+duration has a lower bound $c_N r^B$ with fixed $B$, then $pV=\high$
+throughout. At a definably chosen point $Q(r)$ of this piece,
+after deleting negligible increments on the finite part, we obtain
+\begin{equation}\label{eq:orth}
+ p\,Q'(r)=\high\qquad\text{at }r=r_n .
+\end{equation}
+Indeed, let $v$ be elapsed time on this last piece. Applying
+the transported rows to the chain rule gives
+\[
+ \begin{split}
+ pQ'={}&s'\,p_{\rm in}(0,1,U_N'(s))+v'\,pV\\
+       &+\sum_{i\ {\rm earlier}}
+        p_i\big(\partial_{t_i}\Phi_i\, t_i'
+                      +\partial_{\xi_i}\Phi_i\,\xi_i'\big).
+ \end{split}
+\]
+Here the entrance radius, durations and free parameters of
+the finite part are definably chosen. By \eqref{eq:euler},
+$|t_i'|\lesssim_N t_i/r$ and
+$|\xi_i'|+|s'|+|v'|\lesssim_N1/r$. Now use
+\eqref{eq:variation} and $pV=\high$. Reinstating definable
+jumps of size $\high$ changes the derivative by $\high$.
+This computation never differentiates the covector in $r$.
+
+\subsection{Size of the radial steps}
+A one-sided variation suffices to bound the displacement in
+each of the tests \eqref{eq:twopaths}.
+
+\begin{lemma}\label{lem:step}
+For some fixed $B>0$ each of the two relative steps in
+\eqref{eq:twopaths} satisfies $\Delta\ge c_N r^B$ for all
+sufficiently large $N$ and all sufficiently small $r$ at that $N$.
+\end{lemma}
+
+\begin{proof}
+Otherwise on a subsequence of $N$ the order of one $\Delta$
+tends to infinity. Then $\Delta=\high$ and $\tau=o(\Delta)$.
+Join the path to $Q=(0,r,U_N(r))$ with the path from
+$(0,r,D_N(r))$ back to zero, using their height difference as
+error. Applying Lemma~\ref{lem:variation} at $Q$ and normalizing
+the last component to one gives, on \eqref{eq:scales},
+\[
+ p_y=-U_N'(r)+\high,\qquad p V_i(Q)\ge-\high
+ \quad\text{for all vertex fields}.
+\]
+Normalize fast $x$-speeds to $\pm1$. By
+Lemma~\ref{lem:pairgap} the sum of the pairings for each
+opposite pair of signs is at least $c_N r^d$. The sum of
+the two minima, one over each sign, therefore has this lower
+bound. For at least one sign every fast pairing is at least
+$c_N r^d/2$. We can return to the original speeds by
+adjusting constants.
+
+The actual test with the small $\Delta$, including its final
+positive increments, stays within $\high$ of $Q$. Indeed its
+total increments are $O_N(\tau+\Delta r)$ by bounded velocity
+and the endpoint height difference. All the pairing inequalities
+therefore hold throughout it up to $\high$. Its slow velocities
+contribute at most $O_N(r\tau)=o(\Delta r)$ to displacement.
+If the total jump norm is at least a sufficiently small fixed
+multiple of $\Delta r$, its pairing with $p$ is at least another
+positive multiple, since $p=dz+o(1)$. Otherwise the horizontal
+displacement requires total fast time at least $c\Delta r$,
+and both signs of $x$-velocity must have time at least
+$c'\Delta r$, since the net $x$-change is zero. Here time is
+counted with the actual convex weights, including any fast terms
+of \eqref{eq:profiles}. Hence, writing $\Delta Q$ for the
+displacement in original time, in both cases
+\[
+ p\,\Delta Q\ge c_N'' r^d\Delta r-\high\,\tau .
+\]
+On the other hand the endpoints are on the same graph $U_N$ or
+$D_N$. Their derivatives differ by $\high$ at $r$, and their
+second derivatives are $O_N(1/r)$ on the short interval. Thus
+$p\,\Delta Q=\high\,\Delta r$. Since $\tau=o(\Delta)$ this is
+a contradiction. The lower bound on $\Delta$ follows from the
+one-variable leading orders.
+\end{proof}
+
+\subsection{A restriction on overlap}
+We next use the variations on a whole interval of an ordinary
+fast piece. For \eqref{eq:twopaths} the hypotheses on $Q_{\rm in}$
+hold also on the second path, by starting at $U_N(r)$ with an
+error of size $U_N(r)-D_N(r)$. In this subsection all powers
+bounding times from below and all powers in
+\eqref{eq:comppowers} are independent of $N$.
+
+\begin{lemma}\label{lem:overlap}
+Suppose a fast piece with field $E$ in one of the finite paths
+has a definable subinterval of length at least $c_N r^B$. Suppose
+at every point of this subinterval the horizontal position is
+also attained on a fast piece with field $W$ on a possibly
+different such path, up to a uniform error $\high$. The second
+piece has at least $c_N r^B$ time before and after the matching
+point. Its parameter may depend on the point but must satisfy
+\eqref{eq:comppowers} uniformly relative to $r$.
+If the axes of $E,W$ differ, these conditions cannot hold for
+a sequence of $N$ tending to infinity.
+\end{lemma}
+
+\begin{proof}
+A common projected interval would give a common normal
+covector along one of the two pieces. In three steps we use
+it to identify an analytic surface and recover the initial
+height from finitely many critical values.
+
+\smallskip
+\noindent\textbf{Step 1. A common covector.}
+On the sequence \eqref{eq:scales}, the matching heights agree
+up to $\high$ by the exchange of prefixes in
+Appendix~\ref{sec:precision}. For each point keep the first
+suffix and use the second prefix. Varying the time in $W$
+before the point as in Lemma~\ref{lem:variation} gives
+$pW=\high$ for the covector of the first suffix. Indeed
+the translation by the fixed matching error has derivative
+the identity, and the shortened $W$ piece still has the
+stated time lower bound. Replacing its final point by
+the matched point on $E$ changes $W$ by $\high$.
+The height estimate and the variation are uniform on
+the interval. Indeed if either bound failed, we could use
+a sequence of violating points and their matching prefixes.
+Both returns have power upper bounds on time and mass, and the
+errors are $\high$ in the same parameter by
+\eqref{eq:comppowers}. We also have $pE=\high$.
+We can work on the actual $E$-flow without increments, since
+any changes of size $\high$ may be kept as matching errors.
+
+In a flow box of $E$ centered at zero write $E=\partial_X$,
+$W=(a,f,g)$, with transverse coordinates $Y,Z$ satisfying
+$dZ(0)=dz$. Since the axes differ, at least one transverse
+component of $W$ on $Y=Z=0$ is not identically zero. By adding
+a multiple of $Z$ to $Y$, we can ensure
+$\partial_X^d f(0,0,0)\ne0$ for some finite $d\ge0$. Use one
+fixed choice for each pair. The components of $p$ in this box
+are constant on the $E$-piece. Normalizing its last component
+to one, write $p=(\high,-\mu,1)$ with $\mu=o(1)$. On an
+$X$-interval $[\alpha,\beta]$ of length at least $c_N r^B$
+we have
+\begin{equation}\label{eq:ann}
+ \sup_{\alpha\le X\le\beta}|g(X,Y,Z)-\mu f(X,Y,Z)|=\high .
+\end{equation}
+
+\smallskip
+\noindent\textbf{Step 2. Identification of an analytic surface.}
+The left side of \eqref{eq:ann} is a continuous definable
+function of $(Y,Z,\mu,\alpha,\beta)$ on a small compact box
+with $\alpha\le\beta$. When it vanishes, analyticity implies
+\[
+ (\beta-\alpha)\,\partial_X^d(g-\mu f)(0,Y,Z)=0.
+\]
+This is also true on the diagonal $\alpha=\beta$.
+By \eqref{eq:loj} and the length lower bound we obtain, with
+a fixed analytic function $k$,
+\begin{equation}\label{eq:identify}
+ \mu=k(Y,Z)+\high,\qquad
+ k(Y,Z)=\frac{\partial_X^d g(0,Y,Z)}{\partial_X^d f(0,Y,Z)} .
+\end{equation}
+In particular $k(0,0)=0$. Choose a definable point inside this
+interval, for instance its midpoint. By \eqref{eq:orth} and
+\eqref{eq:identify} we have on $r=r_n$
+\[
+ Z'(r)-k(Y(r),Z(r))Y'(r)=\high .
+\]
+The expression on the left, unlike the actual suffix covector,
+is a definable one-variable function at each $N$. It follows
+that this estimate holds on the full germ. Let $G$ be the
+analytic solution of $G'(Y)=k(Y,G(Y))$, $G(0)=0$.
+Gronwall's inequality gives $Z-G(Y)=\high$, using integrability
+of $|Y'|$ and $Y,Z\to0$. On the sequence the normalized $p$
+thus differs from $d(Z-G(Y))$ by $\high$.
+
+\smallskip
+\noindent\textbf{Step 3. Critical values at the entrance.}
+Pass to a subsequence fixing the finite word up to the chosen
+point, cutting the last ordinary piece there. Let $\Phi_{t,\xi}$
+be its flow, with durations $t$ and all other free parameters
+$\xi$. We discard the negligible jumps. For entrance radius $s$,
+the equation
+\begin{equation}\label{eq:chi}
+ (Z-G(Y))\big(\Phi_{t,\xi}(0,s,z)\big)=0
+\end{equation}
+has a unique analytic solution $z=\chi(s,t,\xi)$ near zero
+durations and $s=z=0$. The derivative on the left with respect
+to $z$ is one there, and compact parameter boxes suffice.
+On \eqref{eq:scales} we obtain
+\begin{equation}\label{eq:critical}
+ U_N(s)-\chi(s,t,\xi)=\high,\qquad
+ t_i\chi_{t_i}=\high,\qquad \chi_{\xi_j}=\high .
+\end{equation}
+The first estimate uses the value on the surface up to $\high$.
+For the others, differentiate \eqref{eq:chi}, transporting the
+normal back along the word. By Step 2 it is the suffix covector
+up to a bounded positive normalization and errors $\high$.
+The change of the entrance height likewise changes the
+derivatives only by $\high$. Thus \eqref{eq:variation} applies,
+using $pE=\high$ for the shortened last piece.
+
+Let $\mathcal K$ in the compact parameter domain be given by
+$t_i\chi_{t_i}=0$ for every $i$ and $\chi_{\xi_j}=0$ for every
+$j$. By \eqref{eq:loj}, applied to distance from this set,
+$(s,t,\xi)$ is within $\high$ of some $(s',t',\xi')\in\mathcal K$.
+For each fixed $s'$ there are only uniformly finitely many values
+of $\chi$ on this fiber of $\mathcal K$. Indeed partition by
+which $t'_i$ vanish and use a cell decomposition over $s'$.
+The derivative of $\chi$ on each fiber cell is zero, and these
+cells are connected. The possible values for small positive $s'$
+therefore lie on a fixed finite list of Puiseux germs $L_i(s')$.
+By \eqref{eq:comppowers} we have $s'>0$, and replacing $s'$ by
+$s$ in any such value costs only $\high$, by the power bounds on
+the derivatives.
+
+It follows that $U_N(s)$ is within $\high$ of this finite list
+on the sequence. Every member differs at a fixed finite order
+from $H$, and hence from $U_N$ for all sufficiently large $N$.
+This contradicts \eqref{eq:comppowers}. Only finitely many words
+and parameter boxes were involved, as required for a bound
+independent of $N$.
+\end{proof}

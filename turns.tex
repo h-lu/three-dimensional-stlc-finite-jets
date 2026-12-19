@@ -1,0 +1,382 @@
+\section{The covector along intervals and at turns}\label{sec:turns}
+
+We eliminate the $H$ terms at height scale $G$, integrate
+along $V$ intervals and compute the second variation at each
+turn, retaining the contributions from all earlier durations.
+
+\subsection{A lower bound on \texorpdfstring{$Q$}{Q} along a radial interval}
+To compare two radial fields we first need a bound on the
+negative part of $Q$ throughout a complete $H$ interval. We claim
+\begin{equation}\label{eq:qlower}
+ Q\ge-CG-o(R),\qquad |P|\le C(G+R)+o(1)|Q|.
+\end{equation}
+The second bound follows from \eqref{eq:PV} on $H$ and
+extends by \eqref{eq:Sconn} to the connections.
+On an $H$ segment \eqref{eq:PQdot} gives
+\begin{equation}\label{eq:dQlog}
+ \left|\frac{dQ}{d\log r}\right|
+       \le C G+o(1)|Q|+O(RY) .
+\end{equation}
+When $A_i=0$ we can replace $C G$ by $o(G)$, in
+particular if $a=0$. We integrate from the turn with smaller
+$G$, using \eqref{eq:Qturn} for the initial negative part of
+$Q$. For $a\ne0$ the integral of $G$ is controlled by its
+larger value, while for $a=0$ the positive-power error
+absorbs the logarithmic length. Even at the smaller radius
+the integral of $O(RY)$ is $O(\lambda_*Y\max r)=o(R)$
+since $Y=o(r)$ there. Appendix~\ref{sub:radialintegral}
+gives the estimates including the $S$ connections.
+
+\subsection{Comparing two radial fields}
+We use the empty positions of \eqref{eq:design} only at the
+start of a designated segment. We claim that
+\begin{equation}\label{eq:Azero}
+ A_i=0\qquad(i\in H).
+\end{equation}
+Consider such a start for $i\in H$, at price $\Lambda$.
+Test a different $k\in H$ and any $j\in V$. Write the
+empty prices as $\Lambda_k^*,\Lambda_j^*$. The latter test
+and \eqref{eq:qlower} give
+\[
+ -C G-o(R)\le Q\le C G+\Lambda_j^* l_j+
+                  o(\lambda_* l_j)+O(\psi_j |P|).
+\]
+Substitution of the bound on $P$ shows that
+\[
+ |Q|\le C G+o(R)+(1+o(1))\Lambda_j^* l_j
+                    +o(\lambda_* l_j)+O(\psi_j R).
+\]
+Here and in this comparison an unspecified $C$ may depend
+on the chosen family. We spell out the coefficients that
+must be independent of it. For $m=i,k$, the coefficient
+of $|Q|$ in the first line of \eqref{eq:PV} can be taken
+to be
+\[
+ (|c_m|/U_m+o(1))\,r^{h_m+1}/Y+O(r)
+\]
+with the first term omitted for infinite order. Indeed
+only the axis component of $f_m$ can contribute to it,
+by the proof of \eqref{eq:PV}. We have
+\[
+ \chi_m l_j=O(r),\quad
+ \chi_m l_j=o(r)\ \text{if }h_m>h_j,\qquad
+ \chi_m\psi_j=o(1).
+\]
+Only for $h_m=h_j$ can the $\Lambda_j^*$ term be of order
+$R$. Its bound then is
+$(|c_m|/(U_m c_j^+)+o(1))\Lambda_j^* r$
+by \eqref{eq:dHV}. Comparing the equality for $i$ with
+the upper bound for $k$ gives
+\begin{equation}\label{eq:testA}
+ (A_i-A_k)G+\Lambda r/U_i
+      \le C_0\Lambda r/K+o(G+R)
+\end{equation}
+where $C_0$ depends only on the finite field data, including
+$1/U_k$ from the $k$ test. Take
+$C_0/K<\min_{i\in H}1/(2U_i)$. Any strict inequality
+$A_i>A_k$ is impossible. Every letter has a designated
+use, and $A_E=0$, proving \eqref{eq:Azero}. In particular,
+if $G\ne0$, then
+\begin{equation}\label{eq:Csome}
+ b\ge1,\qquad C_j\ne0\ \text{for some }j\in V .
+\end{equation}
+
+\subsection{Variation of \texorpdfstring{$P$}{P} along a transverse segment}
+For an active $j\in V$, the first equation in
+\eqref{eq:PQdot} in either time orientation gives
+\begin{equation}\label{eq:dPlog}
+ \frac{dP}{d\log Y}
+   =-a C_jG+h_j L_j+o(G+L_j)+o(1)|P| .
+\end{equation}
+Indeed $Y/f_j\sim-\varepsilon l_j$ and
+$r\partial_r f_j/f_j=h_j+o(1)$ by \eqref{eq:movement}
+and $Y+|z|=o(r^{h_j})$ on the active segment. Also
+\[
+ l_j r\partial_r g_j=(a+h_j)C_j G+o(G)+O(l_j|z|).
+\]
+The term with $u_j$ in \eqref{eq:PQdot} contributes
+$O(\psi_j)|P|$. Thus the main terms are
+$h_j Q-(a+h_j) C_j G$, which reduce to
+$-a C_j G+h_j L_j$ by \eqref{eq:PV}. The remaining height
+error is controlled by \eqref{eq:zeuler}.
+
+We record an estimate valid from the smaller $Y$ end of a
+$V$ interval to any active point $*$ on that interval. The
+smaller end means the initial end for $\varepsilon=-1$
+and the final end for $\varepsilon=1$, allowing the relative
+errors on $S$ connections. Define, for this portion only,
+\begin{equation}\label{eq:Nportion}
+ M_*=G_*+R_*+\max L
+\end{equation}
+where the maximum includes the amounts $L_m$ at all
+active $V$ points of the portion. On the portion,
+\begin{equation}\label{eq:portion}
+ \begin{split}
+ D_0&=O(M_*),\qquad Q=C_mG+L_m+o(M_*)\quad(m\in V
+                              \text{ active}),\\
+ P_*-P_{\rm small}
+   &=\sum_m\int (-a C_mG+h_m L_m)\,|d\log Y|+o(M_*).
+ \end{split}
+\end{equation}
+The integrals are over the $V$ segments or parts of segments
+traversed. In fact $r/r_*=1+o(1)$ throughout. The integral
+of $G$ is $O(G_*)$ by \eqref{eq:Csome} if $G\ne0$,
+and on each segment the integral of $L_m$ is bounded by
+a constant times its maximum since its $Y$ degree is one.
+At the starting turn use \eqref{eq:Nturn}. On each $S$
+connection \eqref{eq:Sconn} and \eqref{eq:PV} give changes
+$o(M_*+|P|)$. Thus integration of \eqref{eq:dPlog} gives
+$P=O(M_*)$ and the asserted formula. The other bounds
+follow from \eqref{eq:PV}.
+
+In fact at any active $j\in V$ point $*$,
+\begin{equation}\label{eq:sharper}
+ M_*\asymp G_*+R_*+L_j(*) .
+\end{equation}
+Otherwise all three terms on the right are $o(M_*)$.
+Travel back towards smaller $Y$. On the current segment
+$L_j$ stays $o(M_*)$. At its joint with the next segment
+in this traversal \eqref{eq:portion} and \eqref{eq:Sconn}
+give the same smallness for that segment's amount since
+$G\lesssim G_*$. Continuing over the fixed finite word
+contradicts the definition of the maximum.
+
+One useful consequence concerns successive $V$ segments
+$j,k$ with at most $S$ segments between them. At their
+facing ends
+\begin{equation}\label{eq:joinL}
+ L_j+L_k=O(G+R).
+\end{equation}
+Otherwise \eqref{eq:portion}--\eqref{eq:sharper} and
+\eqref{eq:Sconn} imply $L_j\sim L_k$. Their ratio has
+limit zero or infinity for unequal $h_j,h_k$. For equal
+orders the later amount is at least $(1+o(1))K_0$ times
+the earlier, where
+\begin{equation}\label{eq:K0}
+ K_0=K\,\frac{\min_{m\in V} c_m^+}{\max_{m\in V} c_m^+} .
+\end{equation}
+We take $K_0>2$.
+
+\subsection{The price of the prefix}
+At a turn the earlier durations contribute a first-order
+term. We bound the \emph{whole} prefix by
+\begin{equation}\label{eq:prefY}
+ \mathcal B+\widehat{\mathcal B}\lesssim Y
+                  \qquad\text{at active }H\text{ points}.
+\end{equation}
+Apply the lift \eqref{eq:lift} in the original coordinates
+and the flow box of the active field $i$. The transverse
+first integral of the lift has size comparable to $Y$
+by \eqref{eq:axisdet} and its proof. The vertical first
+integral is $O(Y)$ by \eqref{eq:fastangle}. Hence the
+point on the axis with the same first coordinate differs
+from the lift by $O(Y)$ in space. Compared to the actual
+point its original horizontal displacement is $O(Y)$ and
+its height change is $h+O(Y)$, with $h$ as in
+\eqref{eq:lift}. If that axis point is a forward source,
+the comparison in the proof of \eqref{eq:bothsrc} gives
+\[
+ \Gamma\le h+C Y+o(1) h .
+\]
+If it is a return source, the comparison with the actual
+uncharged prefix gives $h\le C Y$. Since $h\asymp\Gamma$
+for a nonempty prefix by the positive fractions in
+\eqref{eq:lift}, and $h\le(1-\delta)\Gamma$ by
+\eqref{eq:h}, both estimates imply \eqref{eq:prefY}.
+At a turn this applies at either end, since any $S$
+connection costs $o(\lambda_*)$ with $\lambda_*=O(Y)$.
+
+\subsection{A second variation at a turn}
+Let $\eta=1$ for the order $i\in H$ followed by $j\in V$
+and $\eta=-1$ for the opposite order. Put
+\begin{equation}\label{eq:abturn}
+ \alpha=\lim\partial r/r,\qquad \beta=\lim\partial Y/Y,\qquad
+ T_{ij}=d_i l_j\,p[V_i,V_j] .
+\end{equation}
+Both orders $\alpha,\beta$ are positive. We always take the
+$H$ field first in the bracket and evaluate the prefix sums
+at the end of the earlier segment. We will cancel the two
+terminal plane components at this particular turn.
+
+\begin{lemma}\label{lem:turn}
+Consider any turn in one group in the setting of
+\eqref{eq:HVS}, \eqref{eq:movement} and \eqref{eq:Sconn}.
+In the calibrated chart of Section~\ref{sub:monomials},
+assume \eqref{eq:Azero} and let $N$ be as in \eqref{eq:Nturn}.
+Then for either order of the two active letters,
+\begin{align}
+ T_{ij}&=\varepsilon(a C_jG-h_j L_j)+o(N),
+                                      \label{eq:Tij}\\
+ \widehat{\mathcal B}+\varepsilon(\beta L_j-\alpha R_i)
+        &\le-\eta\alpha\beta T_{ij}+o(N),
+ \qquad \mathcal B=O(N).              \label{eq:turn}
+\end{align}
+One can evaluate the estimates at either end of an
+intervening $S$ connection.
+
+The inequality and prefix bound \eqref{eq:turn} also hold
+with $N$ replaced by any local scale $M>0$ satisfying
+\begin{equation}\label{eq:turnM}
+ D_0+R+L_j=O(M),\qquad M=O(Y)
+\end{equation}
+at the turn. This last assertion applies in the further charts
+of Section~\ref{sub:monomials} if $Y$ is asymptotic to the
+original second coordinate, \eqref{eq:movement},
+\eqref{eq:Sconn} and \eqref{eq:turnM} hold there, and the
+plane velocities in units $r,Y$ with times $d_i,l_j$
+tend to $(\varepsilon,0),(0,-\varepsilon)$ respectively.
+The plane differentials at zero must annihilate the original
+vertical vector.
+\end{lemma}
+
+\begin{proof}
+We prove \eqref{eq:turn} at scale $M$ first. The choice
+$M=N$ satisfies \eqref{eq:turnM} by \eqref{eq:movement}
+and \eqref{eq:Nturn}. The prefix bound \eqref{eq:prefY}
+persists in the further charts since the two values of $Y$
+are asymptotic.
+
+Freeze $r,Y,M$ as spatial units at the turn, translating
+height to its value at the earlier end. Use $d_i,l_j$ as
+time units and divide the scaled covector by $M$.
+The second row of \eqref{eq:switchunits} applies.
+In particular $\tau|z|=o(M)$ for each neighbor with time
+unit $\tau=d_i,l_j$, and the pairing bounds its individual
+$\tau|g(r,Y,0)|$ by $O(M)$. Thus $T_{ij}=O(M)$.
+An intervening $S$ flow is $I+o_{C^2}(1)$ on the scaled
+box. It changes the scaled state and covector by $o(1)$,
+and $T_{ij}$ by $o(M)$.
+
+Use \eqref{eq:pairvariation} with prefix coefficient one
+and denote the two duration coefficients by $s_i,s_j$
+according to class. Pull the later field back to the
+earlier end as in that equation. Write $W_i,W_j$ for
+the fields there, with the earlier one unchanged.
+Let $k$ be the pullback to this point of the original
+terminal vertical unit vector by the fixed suffix
+differential. Then $p k=1$, $k_r,k_Y=o(1)$ by the
+differentials at zero and the vanishing duration of the
+suffix. We require
+\begin{equation}\label{eq:exactkill}
+ \partial q+s_i W_i+s_j W_j
+          =-(\mathcal B+\Lambda_i s_i+\Lambda_j s_j) k .
+\end{equation}
+It suffices to solve the first two equations, since pairing
+with $p$ gives an identity and $p_z\to1$. In units $r,Y$
+and unknowns $s_i/d_i,s_j/l_j$, the fields give columns
+$(\varepsilon,0)+o(1)$ and $(0,-\varepsilon)+o(1)$.
+All terms involving $k$ on the right in these two equations
+have $o(1)$ coefficients including the constant term, by
+\eqref{eq:prefY} and \eqref{eq:turnM}. Therefore
+\[
+ s_i=(-\varepsilon\alpha+o(1))d_i,\qquad
+ s_j=(\varepsilon\beta+o(1))l_j .
+\]
+By \eqref{eq:exactkill} the terminal horizontal derivative
+in the original coordinates is exactly zero. Hence
+\eqref{eq:kernel} applies to this single variation without
+any exceptional pairs. The diagonal in \eqref{eq:Hpair} is
+nonnegative and equals
+\[
+ -\eta\alpha\beta T_{ij}
+       -\widehat{\mathcal B}-\Lambda_i s_i-\Lambda_j s_j
+       +o(\mathcal B+M).
+\]
+Indeed the two direct price rates equal one. The terms
+$Z_m^*,L_m^*$ in \eqref{eq:hinge} are $o(1)$ since the
+duration coefficients tend to zero. In $Q_m$ the pullback
+of the later scaled field changes the bracket contribution
+by $o(M)$. The sum $E_m$ over the $S$ segments is
+$O(M\sum_{\rm between}t_n)=o(M)$ by the scaled bounds
+and \eqref{eq:tder}. We obtain first $\mathcal B=O(M)$
+using \eqref{eq:mathB}, and then \eqref{eq:turn} with $M$.
+Across an $S$ connection the prefix sums change by
+$o(\lambda_*)=o(M)$.
+
+Finally take $M=N$. In the scaled variables the first
+plane velocity has zero limiting derivative. Its scaled
+height component and derivatives tend to zero by
+\eqref{eq:Azero}, \eqref{eq:AC} and $d_i|z|=o(N)$.
+For the second field the derivative in the first scaled
+coordinate of the plane velocity tends to
+$(0,-\varepsilon h_j)$. That of its height component is
+$(a+h_j) C_j G/N+o(1)$. All derivatives of the scaled
+fields with respect to height tend to zero. Pairing with
+the covector gives
+\[
+ T_{ij}=\varepsilon\big((a+h_j) C_jG-h_j Q\big)+o(N).
+\]
+Now \eqref{eq:Nturn} proves \eqref{eq:Tij}.
+\end{proof}
+
+At the common scale we can drop $\widehat{\mathcal B}\ge0$
+and divide \eqref{eq:turn} by $\alpha\beta$. Substituting
+\eqref{eq:Tij} gives the same test in both directions,
+\begin{equation}\label{eq:signedturn}
+ \varepsilon\big[\eta(a C_jG-h_jL_j)+L_j/\alpha-R_i/\beta\big]
+ \le o(N).
+\end{equation}
+Here $\alpha,\beta$ are fixed positive numbers for the chosen
+word. Uniform lower bounds will be derived only where needed.
+At a scale $M$ smaller than $N$ we use the undivided
+inequality \eqref{eq:turn} and recompute $T_{ij}$.
+
+\subsection{When the height terms all vanish}
+When every series in \eqref{eq:monom} vanishes, one can
+compare prices directly at successive turns.
+
+\begin{lemma}\label{lem:zeroheight}
+In the setting of \eqref{eq:HVS}, suppose $G=0$ and
+$K>\max_{i\in H}U_i$, $K_0>2$ as in \eqref{eq:K0}.
+Within a group satisfying \eqref{eq:movement} and
+\eqref{eq:Sconn}, the number of consecutive complete cycles
+is bounded in terms of the fixed alphabet, for either sign
+of $\varepsilon$.
+\end{lemma}
+
+\begin{proof}
+We use complete intervals in the interior of the run,
+omitting boundary cycles as in Section~\ref{sec:unbalanced}.
+Equation~\eqref{eq:joinL} gives $L_j+L_k=O(R)$ at each internal
+joint of a $V$ interval. For any $j\in V$ the ratio $l_j/r$
+tends either to zero or to infinity throughout by the
+choice of exponents.
+
+\noindent\textbf{Case 1. Increasing radius.}
+For $\varepsilon=1$, at the smaller $Y$ end of
+a $V$ interval, $\eta=-1$, so \eqref{eq:signedturn} gives
+\[
+ (h_j+1/\alpha)L_j\le R_i/\beta+o(R+L_j).
+\]
+Hence $l_j=o(r)$. Together with \eqref{eq:joinL} this
+gives $L_m=o(R)$ on every segment of the interval.
+By \eqref{eq:portion} and \eqref{eq:Nturn}, $P=R_i+o(R)$
+throughout, where $i$ is the following $H$ occurrence.
+At a designated $V$ start we also have $P\le\Lambda_E^* r$
+by \eqref{eq:design} since $E=\partial_r$. This contradicts
+the price increase for $K>\max_i U_i$.
+
+\noindent\textbf{Case 2. Decreasing radius.}
+For $\varepsilon=-1$, at the larger $Y$ end
+of a $V$ interval, $\eta=-1$ gives
+\[
+ R_i/\beta\le (h_j+1/\alpha)L_j+o(R+L_j).
+\]
+Thus $R=o(L_j)$ and this interval has only one $V$ segment
+by \eqref{eq:joinL}. At its end $Q=L_j+o(L_j)$. On the
+following $H$ interval \eqref{eq:dQlog}, \eqref{eq:qlower}
+and \eqref{eq:Sconn} give $\Delta Q=o(L_j)$ since
+$G=0$ and $R$ can increase only by a factor $1+o(1)$.
+At the next $V$ start with letter $k$, \eqref{eq:Nturn}
+therefore gives $L_k\sim L_j$. Since $Y$ changes by a
+factor $1+o(1)$ and $r$ decreases up to such factors,
+$h_k\ge h_j$ would give $L_k/L_j\ge(1+o(1))K_0$.
+Thus $h_k<h_j$. The number of successive complete $V$
+intervals is at most the number of orders $h_j$ in $V$.
+Every interior cycle contains a $V$ segment, and a $V$
+interval meets at most two cycle interiors.
+\end{proof}
+
+By Lemma~\ref{lem:zeroheight} only $G>0$ remains. Thus
+\eqref{eq:Csome} holds. We treat increasing radius first
+and then decreasing radius.

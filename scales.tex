@@ -1,0 +1,183 @@
+\section{Comparison on intermediate scales}\label{sec:scales}
+
+To prove Proposition~\ref{prop:graphs} we restrict returns
+to zero. Since invertible linear changes preserve the power
+estimate, we first make the fixed shear of
+Section~\ref{sec:prices}.
+Since \eqref{eq:power} fails, for each $n$ we can choose an
+arbitrarily small time violating the inclusion with exponent $n$
+and constant one. Thus there are $T_n\downarrow0$ such that
+\begin{equation}\label{eq:badtime}
+ B(0,T_n^n)\not\subset R_X(T_n).
+\end{equation}
+
+\subsection{Returns with additional increments}
+Write $r_n=T_n^{\sqrt n}$. For all fixed $a,b>0$,
+\begin{equation}\label{eq:scales}
+ r_n^a=o(T_n),\qquad T_n^n=o(r_n^b).
+\end{equation}
+Both estimates persist on subsequences and after replacing $r_n$
+by any $s_n$ with $c r_n^A\le s_n\le C r_n^{1/A}$ for fixed
+$A\ge1$ and $c,C>0$.
+
+\begin{definition}\label{def:comp}
+A positive increment is an additional displacement $(w,d)$ with
+$d\ge0$ and $|w|\le C d$ for a fixed $C$. We allow jumps or
+integrable added velocities with values in the same cone. Their
+mass is the total added height. A compensated path follows
+\eqref{eq:sys} with such increments, and may also have specified
+errors measured in total variation. Countably many successive
+pieces of finite total duration and variation can be joined at
+their limiting points.
+\end{definition}
+
+We will always measure the increments in the fixed linear coordinates.
+Any fixed horizontal shear is allowed by increasing $C$. We may also
+describe a path in reverse time with height negated. The fields then
+become $-D\iota\, V_i\circ\iota$ with $\iota(P,z)=(P,-z)$.
+Returning to the original convention preserves positivity of the
+increments.
+
+We record how to remove increments in any fixed coordinates.
+Write $q$ for the path with cumulative added displacement
+$A(t)$, including errors, and $q^0$ for the path with the same
+initial state and the same control coefficients but no increments.
+Let $F_t$ be the common time-dependent field and
+$L=\int\Lip(F_t)\dd t\le1$ on the neighborhood in use. Then
+\begin{equation}\label{eq:strip}
+ q^0(t)-q(t)=-A(t)+O\big(L\operatorname{Var} A\big).
+\end{equation}
+Indeed, adding $A(t)$ to the left side gives
+$\int_0^t(F_v(q^0(v))-F_v(q(v)))\dd v$.
+Gronwall's inequality gives $\sup|q^0-q|\le e^L\operatorname{Var} A$
+and substitution gives \eqref{eq:strip}. We count an initial jump
+in the variation. The formula holds on every prefix, including
+limits of countably many pieces with summable variation.
+
+\begin{lemma}\label{lem:prohibit}
+On no subsequence in \eqref{eq:scales} is there a compensated
+return from zero to zero with duration $O(r_n^a)$, mass
+$r_n^b\lesssim M_n\lesssim r_n^a$ and error $o(M_n)$, for any
+fixed $a,b>0$ and $C$.
+\end{lemma}
+
+\begin{proof}
+Let $(w_n,M_n)$ be the sum of the positive increments. Their
+total variation is $O(M_n)$ and $|w_n|\le CM_n$.
+Since $L=O(r_n^a)$, the original control has flow $\Phi_n$
+satisfying $\Phi_n(0)=-(w_n,M_n)+o(M_n)$ by \eqref{eq:strip}.
+Thus \eqref{eq:preimage} places all preimages of
+$B(0,M_n/8)$ in \eqref{eq:slab} for $d=M_n$, $A=C+1$.
+By Proposition~\ref{prop:half}(2) we can reach each in time
+$O(M_n^{1/\Lcov})$ and then apply the original control. The total
+time is $o(T_n)$ and $M_n/8>T_n^n$ for large $n$, contradicting
+\eqref{eq:badtime}.
+\end{proof}
+
+In particular, if the time and mass have positive-power upper
+bounds and the errors have size $O(r_n^k)$ for any fixed $k>0$,
+the mass is $O(r_n^k)$. Otherwise the lemma applies to a
+subsequence. If the path stays near zero, with endpoints zero,
+an upper bound on its mass also follows from the duration and
+total error by integrating the height equation. This reasoning
+does not require the controls to depend regularly on $r_n$.
+
+\subsection{Finite-dimensional choices}
+Only finite families of tests will require definability.
+We work in $\Ran$, the real field with restricted analytic
+functions, allowing real parameters. Its definable sets and
+maps are the globally subanalytic ones.
+
+The expansion by restricted analytic functions and powers in
+a subfield $K\subset\R$ is o-minimal and admits analytic cell
+decomposition \cite[\S1 and Facts 3.1(1)]{DM}. We take $K=\Q$,
+since rational powers on the positive half-line are semialgebraic.
+Thus a definable family of subsets of the line has uniformly
+bounded numbers of components. We take decompositions compatible
+with finitely many sets and maps, analytic on each cell.
+Quantification, suprema and differentiation where defined
+preserve definability. Successive selections from graphs
+and intervals give a definable point in each nonempty fiber.
+In particular, a failure arbitrarily close to a limit can be
+witnessed on a definable arc by imposing a variable upper bound
+on the distance.
+
+Here is the form of preparation we use
+\cite[Definitions 3.4, 3.6, 3.8, Proposition 3.10 and Remarks
+3.5, 3.12]{CCMRS}.
+For finitely many definable functions of $(x,y)$, $y$ scalar,
+one can use a finite cell decomposition with a center
+$\gamma(x)$ outside each open fiber. On such a cell each
+function is zero or has the form
+\begin{equation}\label{eq:prep}
+ A(x)|y-\gamma(x)|^\alpha
+ U\big((c_j(x))_j,(b_i(x)|y-\gamma(x)|^{\alpha_i})_i\big)
+\end{equation}
+with rational powers, analytic definable base functions on the
+base cell, bounded arguments of the unit $U$, and $U$ analytic
+and bounded away from zero on a neighborhood of their compact
+closure. We use the multiplicative subanalytic assertion of
+Remark 3.12. On the last interval of a fiber unbounded above,
+the center is zero by Definition 3.4(3), since otherwise
+$|y/\gamma(x)|$ would be bounded. The arguments depending
+on $y$ are then expressed using $(a(x)/y)^{1/d}$ with a positive
+integer $d$. Graph cells are handled on the base.
+
+In particular a definable function of $r>0$ has a convergent
+Laurent--Puiseux expansion at zero. We call a convergent series
+in $r^{1/d}$ with at most finitely many negative powers a
+Puiseux germ. Conversely every such germ is definable on a small
+interval. For a nonzero germ $f$ the order $\ord f$ is the
+leading exponent. Termwise differentiation gives
+\begin{equation}\label{eq:euler}
+ r f'(r)=(\ord f+o(1)) f(r),\qquad
+ r^j f^{(j)}(r)=O_j(|f(r)|).
+\end{equation}
+An identically zero germ has order $+\infty$.
+
+We will need uniform information about the exponents even when
+the radius of convergence depends on parameters.
+\begin{lemma}\label{lem:parameters}
+For a finite list of definable functions $f(r,x)$ there is a
+common denominator for all the Puiseux expansions as
+$r\downarrow0$ at fixed $x$. On an open box of parameters one
+can pass to a smaller open box on which the expansions have
+analytic coefficients and, after multiplication by a fixed
+power of $r$, are analytic in $r^{1/d}$ and $x$ locally up
+to $r=0$. In the case of a single parameter $x>0$ tending to zero
+all coefficients are analytic on one common interval
+$0<x<x_0$. For a nonzero germ the order takes only finitely many
+values as $x$ varies.
+\end{lemma}
+
+\begin{proof}
+Extend the functions by zero outside their domains. Apply
+\eqref{eq:prep} with last variable $y=1/r$. For fixed $x$ the
+final unbounded cell gives a power of $r$ times an analytic
+function of base arguments and $(a(x)r)^{1/d}$. Take a common
+multiple of the finitely many denominators. On open parameter
+cells the arguments independent of $r$ are analytic and the
+expansion is locally convergent also in the parameters. In one
+parameter the same final cell applies on an interval ending at
+zero. The order of each nonzero germ is a definable function
+of the parameters by the limit of $rf_r/f$. Its values are
+rational, so its image is finite.
+\end{proof}
+
+For a definable $f$, including a definable supremum, a bound
+$f(r_n)=O(r_n^k)$ on a subsequence holds on a whole small
+interval by the leading term. For a fixed finite family of
+flows we may therefore select a violating arc and test it at
+$r_n$ in Lemma~\ref{lem:prohibit}. Strictly positive gains have
+power lower bounds. Supplementary paths used to close a return
+need only exist at each parameter with the required power bounds.
+We never assume the full reachable set definable.
+
+Also, on a compact definable set, if $f,g$ are continuous and
+definable and $g=0$ wherever $f=0$, then
+\begin{equation}\label{eq:loj}
+ |g|\le C |f|^\delta
+\end{equation}
+for some $\delta>0$. Indeed $\max_{|f|\le t}|g|$, taken as zero
+for the empty set, tends to zero and is definable. This proves
+the assertion by the one-variable expansion.

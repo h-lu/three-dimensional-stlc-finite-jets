@@ -1,0 +1,337 @@
+\section{A bound on repetitions with small transverse velocities}\label{app:count}
+
+We give the interval estimate used in Proposition~\ref{prop:marked}.
+Its proof uses the two estimates of Appendix~\ref{sec:ordered}
+and the finite path argument \eqref{eq:walk}. Only the number
+of letters and the number of levels enter the bound.
+
+\subsection{Hypotheses on the interval}
+Let an interval of length $T=o(1)$ be divided into a fixed
+finite sequence of segments with letters in a set of size
+$n\ge2$, consecutive letters different. All data may depend
+on a parameter tending to zero. Fix a reference letter $E$,
+a nonempty subset of \emph{marked} letters, and scales
+$0<\sigma\le1$, $\xi>0$. On the interval let $a_i$ be bounded
+continuous real functions, one per letter, with $a_E=1$.
+Write $a=a_i$ on an actual segment of letter $i$.
+Suppose $a>0$, marked letters have $a=O(\sigma)$ when in use,
+and unmarked letters have $a$ bounded below by a positive
+constant when in use. For a subinterval $I$ put
+$A(I)=\int_I a$. Assume
+\begin{equation}\label{eq:amp}
+ \begin{split}
+ &A([0,T])=O(\sigma),\\
+ &\sup_I|a_i-a_i(t_0)|
+      \le C(T |a_i(t_0)|+A(I))\qquad(t_0\in I),
+ \end{split}
+\end{equation}
+and that $a$ on each single segment varies by a factor
+$1+o(1)$. We allow a measurable $a_*$ with $a/2\le a_*\le2a$.
+
+There is a scalar $S$, absolutely continuous on each closed
+segment, with possibly different one-sided values $S_i,S_j$
+at a switch $i\to j$. It is zero on $E$. We assume at switches that
+\begin{equation}\label{eq:order}
+ \begin{cases}
+ S_i-S_j\gg \xi/\min(a_i,a_j)^2
+       &\text{if either letter is marked},\\
+ S_j-S_i\le C\xi &\text{otherwise}.
+ \end{cases}
+\end{equation}
+The first inequality means a positive difference with ratio
+tending to infinity. Finally there are absolutely continuous
+scalars $P,Z_{i,k}$, $1\le k\le d$, with $d\ge2$ fixed,
+$Z_{E,k}=0$ and $|P|\le C\xi$ on $E$. On an actual segment
+of letter $i$ suppose
+\begin{equation}\label{eq:orderflow}
+ \begin{split}
+ \dot P&=-Z_{i,1},\qquad |Z_{i,1}-aS|\le C(|P|+\xi),\\
+ \left|\dot S-Z_{i,2}/\sigma\right|
+       &\le C\big(|S|+(\xi/a+|P|)/\sigma\big).
+ \end{split}
+\end{equation}
+For every letter $j$, active or not, suppose
+\begin{equation}\label{eq:orderchain}
+ \left|\dot Z_{j,k}-\frac{a_*}{\sigma} Z_{j,k+1}\right|
+ \le C\left(\sum_{\ell=k_0}^k|Z_{j,\ell}|+
+        a|S|+\frac{\xi+a|P|}{\sigma}\right)
+       \qquad(k_0\le k\le d),
+\end{equation}
+where $Z_{j,d+1}=0$. We require this for $k_0=1$ and
+$k_0=2$. In the applications $Z_{j,k}$ will be
+$\sigma^{k-1}$ times a bracket pairing.
+
+\begin{proposition}\label{prop:ordered}
+Under these hypotheses the number of successive disjoint
+blocks each containing all letters is bounded in terms of
+$n,d$ only.
+\end{proposition}
+
+\subsection{Selecting blocks on which a maximum is attained}
+Suppose arbitrarily many such blocks are possible. By taking
+an interior point of an $E$ segment in every third block we
+obtain arbitrarily many intervals between successive selected
+points. Call these the blocks from now on. Each contains
+an entire segment and a switch for every letter. We argue
+for a sufficiently large fixed finite number of blocks, then
+pass to subsequences of the small parameter, keeping their
+indices fixed. All comparisons of finitely many sizes can
+be made with limiting ratios in $[0,\infty]$.
+
+We will use two finite selection facts. In either the forward
+or the reverse order one can retain arbitrarily many terms
+of a sufficiently long list of nonnegative numbers so that
+each retained term is a maximum from the first retained
+index up to itself, including intervening terms. Indeed choose
+a maximum, keep the longer side and repeat. This gives as many
+steps as desired. Retain the steps for which the discarded
+maximum was on the same side, and read those maxima in reverse
+order of selection. The second fact is the finite Ramsey
+property for pairs of indices. Given finitely many colors on
+pairs, we can retain arbitrarily many indices with all pairs
+of the same color if the original list is long enough. To
+see this, choose the first index and keep the largest class
+of remaining indices according to their color with that index.
+Repeat, then select first indices with the same class color.
+
+Apply the first fact to the block maxima of $|S|$, counting
+both one-sided values. Each maximum is positive by
+\eqref{eq:order}. We call a retained block a record block.
+If we reverse time, change $S$ to $-S$ and $Z_{i,k}$ to
+$(-1)^k Z_{i,k}$, leaving $P$ unchanged apart from the
+time reversal. All the hypotheses persist. For two record
+blocks take as their span $I$ the interval from the start
+of the first to the end of the second. Color the pair by
+the set of letters $i$ for which $a_i$ at one prescribed
+switch of $i$ in the first block is much larger than $A(I)$.
+Pass to a sequence with this set, denoted $\mathcal D$,
+common to every pair. The finite choices can be fixed on a
+subsequence of parameters. Let $I_0$ be the total span and
+$A_0=A(I_0)$. By \eqref{eq:amp} we have
+\begin{equation}\label{eq:Dsplit}
+ \begin{array}{ll}
+ i\in\mathcal D: & a_i=(1+o(1))c_i\ \text{on }I_0,\qquad
+                    A_0=o(c_i),\\
+ j\notin\mathcal D: & |a_j|\le C A(I)\ \text{on each pair span } I .
+ \end{array}
+\end{equation}
+Here $c_i$ is the prescribed value in the first retained
+block, with $c_E=1$. Since $A_0=o(1)$, $E$ and all unmarked
+letters belong to $\mathcal D$. Moreover for $j\notin\mathcal D$
+the bound $|a_j|\le C A(I)$ holds on \emph{any} interval
+$I\subset I_0$ containing two complete retained blocks.
+First apply it on their span and then use \eqref{eq:amp}
+from a point of that span to the whole interval.
+
+Starting at the left endpoint of $I_0$ put
+$Q(t)=\max_{u\le t}|S(u)|$, always including the intervening
+unselected blocks. Thus each retained block attains the value
+of $Q$ at its end. At a jump consider its two sides in order,
+using the running maximum up to the indicated side.
+On any interval $I$ meeting an $E$ segment,
+\eqref{eq:orderflow} and Gronwall's inequality give
+\begin{equation}\label{eq:Porder}
+ \sup_I |P|\le C\big(\xi+A(I)\sup_I|S|\big).
+\end{equation}
+Write $c_*=\min_{i\in\mathcal D} c_i$.
+After the first retained block,
+\begin{equation}\label{eq:tinyxi}
+ \xi=o(\sigma^2 Q),\qquad \xi=o(c_*^2 Q).
+\end{equation}
+The first assertion uses a switch involving a marked letter
+in that block and the bound $a=O(\sigma)$ there. For the
+second, if a minimizing letter is marked use its switch and
+\eqref{eq:Dsplit}. Otherwise $c_*$ is bounded below.
+
+\subsection{Letters outside the selected set}
+We show that on an interval still containing arbitrarily many
+retained blocks and all segments between them we have
+\begin{equation}\label{eq:secondsmall}
+ |Z_{j,2}(t)|\le C\sigma Q(t)
+     \quad\text{whenever }j\notin\mathcal D\text{ is active}.
+\end{equation}
+The running maximum continues to be taken from the same
+starting point. In particular we may work after the first
+block, where $Q>0$.
+
+Take the intervals between starts of consecutive retained
+blocks. On each and for each such $j$ take the supremum of
+$|Z_{j,2}|/(\sigma Q)$ on the active portions, counting
+one-sided values. By taking a subsequence we may classify
+each supremum as bounded or tending to infinity. If there
+is no arbitrarily long consecutive string with all bounded,
+there are arbitrarily many exceptional intervals for one
+letter $j$, which can be chosen at least five indices apart.
+Discard the first four intervals. In each exceptional one
+choose a point $t$ interior to a segment of $j$ such that
+$|Z_{j,2}(t)|\gg \sigma Q(t)$. This is possible by
+one-sided continuity on the segment. In the third preceding retained
+block choose a switch $t_0$ involving $j$. The intervals
+$I=[t_0,t]$ are disjoint and each contains two complete
+retained blocks. Put $A=A(I)$ and $Q_f=Q(t)$.
+
+By \eqref{eq:Dsplit} and its extension to $I$, $|a_j|\le C A$
+throughout $I$. At $t_0$ the strict inequality
+\eqref{eq:order} gives $\xi=o(A^2 Q_f)$. Hence
+\eqref{eq:Porder} and \eqref{eq:orderflow} imply
+\[
+ \sup_I |P|\le C A Q_f,\qquad
+ |Z_{j,1}(t_0)|+|Z_{j,1}(t)|\le C A Q_f .
+\]
+We integrate \eqref{eq:orderchain} over $I$ with $k_0=1$.
+The terms involving $Z_{j,\ell}$ in the error have integral
+bounded by $C T\sum_{\ell\le k}\sup_I|Z_{j,\ell}|$.
+The remaining terms give at most
+\[
+ C\big(A Q_f+T\xi/\sigma+A(\xi+A Q_f)/\sigma\big)
+              \le C' A Q_f
+\]
+because $A=O(\sigma)$. Apply Lemma~\ref{lem:polylim}(2)
+with shift integral comparable to $A/\sigma$ and
+$Q_*=\sigma Q_f$. In $I$ the function $Z_{j,2}$ must have
+both signs with absolute values much larger than $\sigma Q_f$.
+
+On the other hand, throughout $I_0$ after the first block,
+\eqref{eq:Porder} gives $|P|\le C(\xi+A_0 Q)=O(\sigma Q)$.
+For $k_0=2$ in \eqref{eq:orderchain} we can therefore use
+Lemma~\ref{lem:dir} with threshold function $\sigma Q$ and
+\[
+ \alpha=a_*/\sigma,\qquad \beta=C,\qquad
+ \gamma=C\big(a/\sigma+\xi/(\sigma^2 Q)\big).
+\]
+Here $\int\gamma=O(1)$ by \eqref{eq:tinyxi}. Choose the
+diverging multiplier of the threshold so slowly that both
+signed values in each of the finitely many intervals just
+obtained still exceed the raised threshold in modulus.
+With $\delta=1$, $\epsilon=1$ each interval must contain an
+interior division point. This contradicts the uniform bound
+on their number and proves \eqref{eq:secondsmall}.
+
+\subsection{Comparing successive occurrences of the other letters}
+In the interval just obtained consider two consecutive
+occurrences of letters in $\mathcal D$, i.e., two segments
+with such letters and no such intervening segment. Call the
+interval from the end of the first occurrence to the start
+of the second a gap $[u,v]$, allowing a single switch as a
+gap. Use at $u,v$ the one-sided values belonging to those
+two letters. We have
+\begin{equation}\label{eq:skipgap}
+ \begin{split}
+ S(v)&\le S(u)+o(Q(v)),\\
+ \sup_{[u,v]}|S|&\le\max(|S(u)|,|S(v)|)+o(Q(v)).
+ \end{split}
+\end{equation}
+Indeed in a gap of positive length all intervening segments
+have marked letters and every jump is a decrease. On each
+of these segments $\xi/(a\sigma)=o(Q(v))$ by the strict
+inequality at one end, $a=O(\sigma)$ and relative stability
+of $a$ on that segment. Also $|P|=O(\sigma Q(v))$ and
+\eqref{eq:secondsmall} applies. Hence the total continuous
+variation of $S$ in this gap is $O(T Q(v))$ by
+\eqref{eq:orderflow}. For a single switch the possible
+increase is $O(\xi)=o(Q(v))$.
+
+Use the vectors and their first norm
+\begin{equation}\label{eq:zd}
+ W_k=(Z_{i,k}/c_i)_{i\in\mathcal D},\qquad M=|W_1|.
+\end{equation}
+At every point of an active segment with $i\in\mathcal D$,
+\begin{equation}\label{eq:seen}
+ S(t)=(1+o(1))(W_1)_i(t)+o(Q(t)).
+\end{equation}
+Indeed $|P|\le C(\xi+A_0 Q)=o(c_* Q)$ by
+\eqref{eq:Dsplit}, \eqref{eq:tinyxi} and \eqref{eq:Porder}.
+In each retained block in the interval there is therefore
+a point of a segment with letter in $\mathcal D$ such that
+\begin{equation}\label{eq:Mrecord}
+ M(t)\ge Q(\text{end of block})/2 .
+\end{equation}
+If the maximum of $|S|$ was attained inside a gap, use
+\eqref{eq:skipgap} and the fact that both ends of the block
+are inside $E$ segments. In particular $\mathcal D$ cannot
+consist of $E$ alone.
+
+Apply Lemma~\ref{lem:dir} to $W_1,\ldots,W_d$ with $Q$.
+By \eqref{eq:orderchain} with $k_0=1$, using
+$|P|\le C\sigma Q$, we may take
+\begin{equation}\label{eq:dcoeff}
+ \alpha=a_*/\sigma,\qquad \beta=C,\qquad
+ \gamma=C\big(a/c_*+\xi/(\sigma c_* Q)\big).
+\end{equation}
+Thus $\int\alpha=O(1)$ and $\int(\beta+\gamma)=o(1)$
+by $A_0=o(c_*)$ and \eqref{eq:tinyxi}.
+Choose $\epsilon=1/100$, $\delta<1/(20 n^{3/2})$.
+One partition interval still contains arbitrarily many
+whole retained blocks, including all the segments between
+them. For each fixed word we can fix their indices along a
+subsequence, regardless of how the partition was made.
+
+Between the end of the first of these blocks and the start
+of the last, at every point of a segment with letter in
+$\mathcal D$ we have
+\begin{equation}\label{eq:Mlower}
+ M(t)\ge Q(t)/10 .
+\end{equation}
+If the second estimate of \eqref{eq:quasi} holds, use
+\eqref{eq:Mrecord} in the last block, whose final running
+maximum is at least $Q(t)$. If the first estimate holds,
+apply \eqref{eq:Mrecord} in the first block to bound the
+running maximum at its end by $4M(t)+o(Q(t))$. Between
+that end and $t$, every active $\mathcal D$ value of $|S|$
+is bounded by $3M(t)+o(Q(t))$ by \eqref{eq:seen} and
+\eqref{eq:quasi}. The intervening values satisfy the same
+bound up to $o(Q(t))$ by \eqref{eq:skipgap}. This proves
+\eqref{eq:Mlower} also in this case.
+
+At a jump the bound in \eqref{eq:Mlower} for the earlier
+side uses $Q(t-)$ when appropriate. Indeed \eqref{eq:quasi}
+with this right endpoint follows by taking a left limit.
+The direction conclusion with threshold $Q/100$ also holds
+there if $M(t)\ge Q(t-)/10$, by continuity from the left.
+We use only points interior to the selected partition interval.
+
+\subsection{The variation across a gap}
+Discard three more complete retained blocks at either end.
+For every gap $[u,v]$ in the remaining interval we claim
+\begin{equation}\label{eq:across}
+ \sup_{t\in[u,v]}|W_1(t)-W_1(u)|=o\big(M(u)+M(v)\big).
+\end{equation}
+This is immediate at a single switch. Otherwise if the first
+estimate of \eqref{eq:quasi} holds, take a longer interval $I$
+ending at $v$ and starting at the beginning of a retained
+block so there are two complete retained blocks before the
+gap in $I$. In the other case start $I$ at $u$ and end it
+at the end of a retained block so that it contains two
+complete retained blocks after the gap. With $A=A(I)$ and
+$K=M(u)+M(v)$ we have
+\begin{equation}\label{eq:gapshort}
+ \int_u^v a_* \le C T A=o(A),\qquad
+ \sup_I M+\sup_I Q\le C K .
+\end{equation}
+The first bound follows from the extension of \eqref{eq:Dsplit}
+to $I$, since all intervening letters lie outside $\mathcal D$.
+In the first case the second bound follows from
+\eqref{eq:Mlower} at $v$ and \eqref{eq:quasi}. In the second
+use \eqref{eq:Mrecord} in the final block of $I$ together
+with \eqref{eq:quasi} from $u$ to that point. This bounds
+$\sup_I Q$ by $C M(u)$ and then gives the bound on $M$.
+
+On $I$ the errors of \eqref{eq:interr} for the $W_k$ have
+$B=o(K)$ by \eqref{eq:dcoeff} and \eqref{eq:gapshort}.
+Lemma~\ref{lem:polylim}(1) gives
+$\sup_I |W_2|\le C\sigma K/A$. Integrating the first equation
+only over the gap, \eqref{eq:gapshort} gives
+\eqref{eq:across}. In particular $M(v)/M(u)\to1$.
+
+Take a unit vector $w=W_1/|W_1|$ at one active $\mathcal D$
+point in this range, so $w_E=0$. By \eqref{eq:Mlower} all
+the required directions lie within $\delta$ of $w$.
+For any two successive occurrences $i,j$ in $\mathcal D$,
+divide the first inequality in \eqref{eq:skipgap} by $M(u)$.
+Using \eqref{eq:seen}, \eqref{eq:Mlower} and
+\eqref{eq:across} gives
+\[
+ w_j\le w_i+2\delta+o(1).
+\]
+Two whole retained blocks now give \eqref{eq:walk}, a contradiction.
+This proves Proposition~\ref{prop:ordered}.

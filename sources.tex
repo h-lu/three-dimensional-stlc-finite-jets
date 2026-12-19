@@ -1,0 +1,141 @@
+\section{A finite choice of paths from the origin}\label{sec:sources}
+
+We construct the source curves used in
+Appendices~\ref{sec:fastpair} and~\ref{sec:fastslow}.
+The list of curves must be fixed before we know the arc
+with which they will be compared. We use the scalar
+equation of Lemma~\ref{lem:singular} to choose their
+positions and then solve the actual height equation.
+Here $t$ is a coordinate along a curve and need not be
+physical time.
+
+\subsection{Choosing a position by critical values}
+Consider a height equation $dz=k(t,a,z)\dd t$, where $a$ is
+a second coordinate. For fixed $t,z$ we move $a$ in a direction
+in which $k$ does not increase. The endpoint of this movement
+can depend on the height. We need a finite list of positions
+depending only on $t$.
+
+\begin{lemma}\label{lem:position}
+Let $l,u$ be bounded Puiseux germs with $0\le l(t)<u(t)$.
+Let $k(t,a,z)$ be definable and analytic for $t>0$ on
+\[
+ l(t)\le a\le u(t),\qquad |z|\le C t
+\]
+with local analytic extension across the boundaries at positive
+$t$. Assume $|k|\le K<C$ and $|k_z|\le\delta/t$ with
+$0\le\delta<1/10$. There are finitely many Puiseux functions
+$B(t)\in[l(t),u(t)]$ with the following property. For every
+Puiseux arc $(t,A(t),H(t))$ in this region with
+\begin{equation}\label{eq:above}
+ H'(t)> k(t,A(t),H(t)),
+\end{equation}
+one of the functions $B$ satisfies, for all sufficiently small $t$,
+\begin{equation}\label{eq:between}
+ k(t,a,H(t))<H'(t)\qquad
+   \text{for all $a$ between $A(t)$ and $B(t)$}.
+\end{equation}
+For this $B$ there is a Puiseux germ $H_c$ satisfying
+\[
+ H_c<H,\qquad H_c'=k(t,B(t),z_c(t)),\qquad H_c\le z_c\le H .
+\]
+At each $t$
+the interval from $A$ to $B$ is covered by an initial interval
+from $A$ along which $k(t,\cdot,H)$ is nonincreasing, followed
+by positions critical for some height between $H_c$ and $H$.
+Either interval may degenerate.
+\end{lemma}
+
+\begin{proof}
+At fixed $t$ and height $H(t)$ choose a direction from $A(t)$
+on which $k$ does not increase and go to the first stationary
+point or endpoint. A stationary position or endpoint may be
+retained. For a constant function take an endpoint. Use cell
+decomposition in the order $t,z,a$ for $k_a=0$. At each fixed
+$(t,z)$ there are finitely many roots unless the entire interval
+is critical, by analyticity. Thus the choices can be listed on
+open height bands by differentiable definable graphs
+$a=\chi(t,z)$ and by the two endpoints. On a boundary graph
+$z=\gamma(t)$ the nonconstant case yields finitely many
+positions depending only on $t$, which we add separately.
+After restricting to small $t>0$ we can keep a single choice
+index along the given arc.
+
+On an open height band set $k_c(t,z)=k(t,\chi(t,z),z)$.
+Its height derivative is just $k_z$ at the critical position.
+Extend $\chi$ to the closed height interval by its one-sided
+limits at fixed $t$, which exist by definability and boundedness.
+Outside it clip the height to that interval in both $\chi$ and
+$k_c$. Call the extensions $\bar\chi,\bar k$. For endpoints
+and for positions depending only on $t$ use the fixed position
+for all heights and the actual value there, without clipping.
+In each case $\bar\chi$ is continuous in height at fixed $t$,
+and $\bar k$ has height Lipschitz constant at most $\delta/t$.
+By Lemma~\ref{lem:singular} solve
+$H_c'=\bar k(t,H_c)$ from zero. Our finite list consists of
+$B(t)=\bar\chi(t,H_c(t))$.
+
+For the chosen index let $d(t)=H'-\bar k(t,H)>0$.
+The difference satisfies
+\begin{equation}\label{eq:critdiff}
+ 0<H-H_c\le\int_0^t(t/u)^\delta d(u)\dd u
+              \le 2 t d(t)
+\end{equation}
+for small $t$. The first bound follows by an integrating factor,
+using $H-H_c=O(t)$ at zero. The second follows from the leading
+term of the bounded positive Puiseux germ $d$. The clipped
+height used at $H_c$ is between $H_c$ and $H$, since $H$ is
+in the chosen band. Every position between $\bar\chi(t,H)$
+and $B(t)$ is taken by $\bar\chi$ at an intermediate height.
+For a moving graph it is critical there or at the corresponding
+clipped height. At any such position the two Lipschitz estimates
+for $k$ and $\bar k$ give
+\[
+ k(t,a,H)\le\bar k(t,H)+2\delta(H-H_c)/t<H'.
+\]
+The interval from $A$ to $\bar\chi(t,H)$ already has
+\eqref{eq:between} by its choice. This proves the lemma.
+\end{proof}
+
+\subsection{Motion in two nondecreasing coordinates}
+Suppose that two fields increase $a$ and $t$ separately and the
+height obeys $dz=k(t,a,z)\dd t$. Take $l=0,\ u=2t$ in
+Lemma~\ref{lem:position}. All the selected positions $B$ are
+nonnegative, hence eventually nondecreasing, with bounded
+derivatives since $B=O(t)$. Along each of them solve the
+\emph{actual} equation
+\begin{equation}\label{eq:actual}
+ z_B'=k(t,B(t),z_B),\qquad z_B(0)=0 .
+\end{equation}
+By Lemma~\ref{lem:singular} the solution is a Puiseux germ.
+The auxiliary $H_c$ served only to choose $B$.
+
+For any $A,H$ in the lemma and $t=T$ sufficiently small,
+we can reach $(T,A(T))$ with height strictly below $H(T)$
+by following one such graph and at most one coordinate segment.
+If $B(T)\le A(T)$ follow it to $T$ and increase $a$.
+If $B(T)>A(T)$ leave the graph where $B(t_*)=A(T)$ and
+increase $t$ at fixed $a$. On this last part
+$A(t)\le A(T)\le B(t)$. When $A\equiv0$ we can use the axis
+directly. The strict height comparison follows throughout from
+\eqref{eq:between} and the integrating factor bound in
+\eqref{eq:critdiff}. The height stays in the strip by
+$|k|\le K<C$.
+
+This construction gives sources in the sense of
+Definition~\ref{def:tests} whenever the two coordinate velocities
+are positive and their reciprocals are bounded by $C't^{-p}$
+for some $0\le p<1$ in this region. In fact the required time
+along a graph is at most
+$C'\int_0^T(1+B'(t))t^{-p}\dd t=O(T^{1-p})$.
+We use the two nonnegative time densities to realize the motion
+by a convex combination. A last coordinate segment uses time
+$O(T^{1-p})$ as well. The source sets can be formed by taking
+points on the finitely many closed graph arcs, followed by
+ordinary flows of small nonnegative durations. The bound $h$
+of Definition~\ref{def:tests} can be a constant times a fixed
+positive rational power of the graph parameter plus the sum
+of appended durations. The resulting sets are compact and
+definable. In particular every fixed small bound on $h$ retains
+the needed comparisons for all sufficiently small $T$, with
+the threshold allowed to depend on the tested arc.

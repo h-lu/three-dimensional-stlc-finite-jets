@@ -1,0 +1,168 @@
+\section{Thresholds and gains on the ray}\label{app:classes}
+We prove the assertions of Section~\ref{sec:heights} about
+upper, lower and neutral germs for a fixed test family.
+We use the horizontal corrections of Proposition~\ref{prop:half},
+the return restriction of Lemma~\ref{lem:prohibit} and the
+finite-dimensional properties of Section~\ref{sec:scales}.
+
+\subsection{A threshold depending on one height}
+The division by $1-s$ is harmless because \eqref{eq:rapid}
+bounds the duration relative to the separation of the radii.
+
+\begin{proof}[Proof of Lemma~\ref{lem:thresholds}]
+Fix all parameters of one test except the values of $F$.
+Subtract $(1-s)Q_F$ from the outward gain or add it to the
+inward gain. What remains depends on at most one of $F(sr),F(r)$,
+the height used at the start of the calculation, with the sign
+included in the formula. The Lipschitz constant in that argument
+is $O(\tau)$ by \eqref{eq:flow} and \eqref{eq:mixedbounds}, since
+the initial height enters linearly with coefficient one in the
+identity map. The remaining expression has modulus at most
+$C(\tau+(1-s)r)$. The feasible parameter set does not depend on
+the heights. These assertions include source substitutions since
+they are allowed only at $s=0$ and their positions are $O(\tau)$.
+
+After division by $1-s$ the outward condition is of the form
+$Q_F>A(z_*)$ and the inward one $Q_F<A(z_*)$ with
+$\Lip A\le C\eps$. If $z_*=F(sr)$ we extend $A$ by constant values
+outside a fixed small height interval and solve
+\begin{equation}\label{eq:qcontract}
+ v=A(z-(1-s)v),\qquad z=F(r).
+\end{equation}
+The right side is a contraction. The solution is definable and
+has Lipschitz constant in $z$ at most $C\eps/(1-C\eps)$.
+Since $v$ minus the right side is strictly increasing, the test
+becomes $Q_F>v$ or $Q_F<v$, respectively. For $z_*=F(r)$ the
+threshold is already of the required form.
+
+Taking the infimum of all outward thresholds and the supremum
+of all inward thresholds gives the functions in the lemma.
+The empty word is allowed. The sets of choices are nested in
+$\eps$, and strict inequalities suffice even for unattained
+extrema. At fixed $\eps$ the set of $r$ for which a test exists
+is definable. If it accumulates at zero it contains a full small
+interval, giving the last assertions.
+\end{proof}
+
+\subsection{Repetition towards the origin}
+A gain with a large relative step can be used down to radius
+zero at finite cost in time.
+
+\begin{proof}[Proof of Lemma~\ref{lem:marked}]
+Definable choice along a witnessing arc, reparametrized by $r$,
+gives tests for which, with $\Delta=1-s$,
+\[
+ \Delta\asymp r^\alpha,\qquad
+ \tau=O(r^\gamma),\qquad \gamma>\alpha\ge0,\qquad J\ge c r^b .
+\]
+Indeed $\tau/\Delta\to0$ and positive definable germs have
+leading powers. If $\tau$ vanishes identically, any
+$\gamma>\alpha$ suffices. Use the smaller radius as the next larger radius,
+repeating until zero is reached or the radii tend to zero.
+The lower bound on $\Delta$ ensures this alternative. The sum
+of the times is bounded by
+\[
+ C\int_0^r v^{\gamma-\alpha-1}\dd v=O(r^{\gamma-\alpha}),
+\]
+since the integral on each individual step dominates its time
+up to a constant. We traverse the steps toward the large radius
+for an upper germ, toward zero for a lower one. The first test
+chosen gives a power lower bound on the mass. Its total over any
+finite chain is bounded by the height difference in absolute
+value plus a constant times the duration, since all added heights are
+nonnegative. This gives a power upper bound also for the
+infinite chain, with tails tending to zero. The mass controls
+the total variation of the added jumps. Assigning successive
+time intervals of the stated lengths, with their limit at
+zero in the outward case, therefore gives a compensated path
+in the sense of Definition~\ref{def:comp}.
+
+Membership in both classes would give a return forbidden by
+Lemma~\ref{lem:prohibit}. If $G-F$ has positive leading term
+$c r^k$, the increase of $Q_F$ is at least
+$c\min(1,k)r^k/2$ for small $r$. By
+Lemma~\ref{lem:thresholds} this dominates the threshold change
+at sufficiently small $\eps$. This proves both order assertions.
+On a fixed witnessing arc any sufficiently high order change
+preserves the strict margin by \eqref{eq:qlead}. Finally the
+horizontal corrections from zero reach $P_r$ with height
+$O(r^{1+1/\Khor})$ in both directions of computation, by
+\eqref{eq:corr} and the inverse estimate there. Take
+$1<\beta<1+1/\Khor$ rational and $s=0$.
+\end{proof}
+
+\subsection{Positive gain at nearby radii}
+The two radii can be so close that the test takes too long
+relative to their difference. We now estimate gain per unit
+time directly.
+
+\begin{proof}[Proof of Lemma~\ref{lem:neutral}]
+Fix a neutral $F$. It is $O(r^\beta)$ by Lemma~\ref{lem:marked}.
+There is $\eps_0>0$ such that no positive gain with distinct
+radii satisfies \eqref{eq:rapid} at $\eps_0$. By \eqref{eq:two-sources} a
+positive gain at two zero radii is also excluded. Thus for
+all sufficiently small $R,\tau$, with $\tau<\eps_0/3$,
+\begin{equation}\label{eq:slowmove}
+ J>0\quad\Longrightarrow\quad
+ p,q>0,\qquad |p-q|\le \tau R/\eps_0,\qquad p/2\le q\le2p .
+\end{equation}
+
+For fixed small $\eps$ define
+\begin{equation}\label{eq:rate}
+ M_\eps(r)=\sup\{J_+/\tau: p=r,\ r/2\le q\le2r,\ 0<\tau\le\eps\}.
+\end{equation}
+This is bounded by \eqref{eq:slowmove} and the velocity bound.
+In fact $M_\eps(r)\to0$. For sequences with $\tau\to0$ the
+vertical velocities tend to zero, jumps can only reduce the
+gain, and $F'=o(1)$ controls the height difference. For $\tau$
+bounded below a positive limiting gain would give a test between
+two zero radii with positive gain by compactness. By
+Lemma~\ref{lem:parameters} and monotonicity in $\eps$, either
+$M_\eps$ is the zero germ for all small $\eps$, or there is a
+fixed positive rational order $h$ for all small $\eps$. In the
+first case we have alternative (1) of Proposition~\ref{prop:ray}.
+A zero-time test at equal positive radii has zero gain.
+
+Suppose the order is $h$. If $F+\theta r^h$ is neutral for some
+$\theta\ne0$, so are all intermediate germs by the order assertions.
+In particular $h\ge\beta$. On this whole interval
+\eqref{eq:slowmove} holds uniformly. Indeed in
+\eqref{eq:Tout}--\eqref{eq:Sin} the change in $Q_F$ with increasing
+coefficient dominates the threshold change, so it suffices to
+check the two endpoints. On tests satisfying \eqref{eq:slowmove}
+the change of $J$ is $O(\tau R^h)$, by the initial-height
+Lipschitz estimate in Lemma~\ref{lem:thresholds} before division
+and $|p^h-q^h|\lesssim\tau R^h$. Using \eqref{eq:rate} at the
+original germ gives alternative (2), with the lower endpoint
+taken as the new $F$.
+
+There remains the case where $F+c r^h$ is upper and $F-c r^h$
+is lower for every $c>0$. We claim that for some rational
+$\delta>0$, $F+r^{h+\delta}$ is upper and $F-r^{h+\delta}$ lower.
+In the upper test take $c,\eps,r$ tending to zero by definable
+choice. Write the resulting positive germ as $c(r)$. Compare the
+two secants computed with the same coefficient $c(r)$ at both
+radii and with the additional term $r^{h+\delta}$, respectively.
+For $0<\delta<\ord c$ the second secant exceeds the first by at
+least $\frac12\min(1,h)r^{h+\delta}$, whereas the change in the
+threshold is $O(\eps r^{h+\delta})$. The lower test has the
+opposite change. Taking $\delta$ small enough for both proves
+the claim.
+
+Fix $0<\gamma<\delta/4$ rational. For every sufficiently small
+fixed $\eps$, all sufficiently small $r$ admit a test in
+\eqref{eq:rate} with $J>\tau r^{h+\gamma}$. We may thus select
+such tests along a definable arc with $\eps\to0$, parametrizing
+by $r$ so that $\tau\asymp r^b$, $b>0$. They start at radius
+$r$ in original time and end at $r(1+O(r^b))$ by
+\eqref{eq:slowmove}. Repeat with the new starting radius, for
+$\lfloor r^{-b+l}\rfloor$ steps in total, where
+$0<l<\min(b,\delta/4)$. All radii remain $r(1+O(r^l))$ by
+summing the relative changes while the radii are within a factor
+two of $r$. The total duration is $O(r^l)$ and the mass is at
+least $c r^{h+\gamma+l}$. Join the two ends to zero using the
+upper and lower germs in the claim. The two required errors
+total $O(r^{h+\delta})$. The upper power bound on mass follows
+from the durations and these errors. At $r=r_n$ this contradicts
+Lemma~\ref{lem:prohibit}.
+\end{proof}

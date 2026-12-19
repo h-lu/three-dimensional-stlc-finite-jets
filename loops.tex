@@ -1,0 +1,173 @@
+\section{Exact loops and a differential equation on the ray}\label{sec:loops}
+
+We pass from Proposition~\ref{prop:nearloop} to exact loops
+on a band by using two horizontal penalties. Varying the
+loops then gives the same slope at every precision.
+
+\subsection{An open band of closed paths}
+Fix $0<a_0<a_1$. For initial point $(0,r,z)$ and endpoint
+$(P,Z)$ let
+\[
+ \begin{split}
+ C_\eta(r,z)&=\min\big\{Z-z+a_0|P-P_r|\big\},\\
+ E_\eta(r,z)&=\min\big\{Z-z+a_1|P-P_r|\big\}.
+ \end{split}
+\]
+Use only ordinary vertex flows and the enlarged profiles obtained
+by restricting, reversing and freeing the coefficients in
+\eqref{eq:profiles}. In particular, the only ordinary fast fields
+are the original vertices transverse to $x=0$. These lists suffice
+in Proposition~\ref{prop:nearloop}, since its two arcs are cut out
+of the original tests. For $C_\eta$ use at most $2L_0+2$ pieces
+with total duration parameters at most $3\eta$, without jumps.
+For $E_\eta$ use at most $L_0$ pieces with total at most $\eta$,
+requiring \eqref{eq:slowcenter} and a visit to $x=0,y\le0$.
+An empty class gives $E_\eta=1$. Take the compact parameter
+boxes in Proposition~\ref{prop:nearloop} for $E_\eta$ and
+slightly larger ones for $C_\eta$. This permits two-sided
+variation of free parameters even after a cut, by varying
+the profile endpoints within the interval of analyticity.
+Durations remain nonnegative. Both extrema are definable,
+with $C_\eta\le0$ by the empty word and $C_\eta\le E_\eta$.
+
+By Lemma~\ref{lem:band} there is one sufficiently narrow band
+\eqref{eq:band} on which for every sufficiently small fixed
+$\eta$, eventually in $r$,
+\begin{equation}\label{eq:zeroloops}
+ C_\eta=E_\eta=0 .
+\end{equation}
+Indeed, fix a pair of approximants $D_N,U_N$ from
+Proposition~\ref{prop:nearloop}, so precise that their difference
+and the return error are of order strictly above the uniform
+order bound in Lemma~\ref{lem:band}, and $U_N$ is inside the band.
+Then \eqref{eq:compare} gives
+$C_\eta(r,U_N(r))\ge D_N(r)-U_N(r)$ for all sufficiently small
+fixed $\eta$. Proposition~\ref{prop:nearloop} bounds
+$E_\eta(r,U_N(r))$ above by the return error times a constant
+for each such $\eta$ upon shrinking $r$. Neither function can
+have a nonzero first term on the band. For any minimizer
+of $E_\eta$ there, its admissibility for $C_\eta$ gives
+\[
+ 0\le Z-z+a_0|P-P_r|=-(a_1-a_0)|P-P_r|.
+\]
+Since $a_1>a_0$ we have $P=P_r$, and then $Z=z$ exactly.
+
+Fix a small $\eta_0$ with \eqref{eq:zeroloops}, and work inside
+an open band
+\[
+ \mathcal B=\{0<r<r_0,\ |z-P_n(r)|<r^n\},\qquad n>3 ,
+\]
+shrunk to lie in that band. Among the exact closed paths for
+$E_{\eta_0}$ take one of smallest total duration parameter, by
+definable choice. Its duration $\tau$ tends to zero uniformly
+in the band, by \eqref{eq:zeroloops} for every smaller fixed
+$\eta$. These words contain a positive-time ordinary fast piece.
+Otherwise \eqref{eq:slowcenter} and the slow velocity bound imply
+a total displacement $O(\tau r)=o(r)$, preventing the required
+visit. In particular there is a duration variation with $x$
+derivative bounded away from zero.
+
+\subsection{Two independent variations}
+Let $T$ denote the terminal horizontal displacement from $P_r$
+and $Z_0$ the terminal height minus the starting height. At a
+selected word, $T=0,\ Z_0=0$. By $C_{\eta_0}=0$, for every
+two-sided variation of positive durations, free parameters
+and the initial $(r,z)$,
+\begin{equation}\label{eq:loopfirst}
+ |dZ_0|\le a_0 |dT|.
+\end{equation}
+Only the central path needs to meet the opposite half of the
+section and satisfy \eqref{eq:slowcenter}. This freedom gives
+two quantitative variations.
+
+\begin{lemma}\label{lem:twopar}
+Along any Puiseux arc $z=F(r)$ in $\mathcal B$ consider
+the selected exact loops. Allow a cut in one piece.
+At each sufficiently small $r$ there are two parameters in
+the positive durations and free coefficients for which the
+terminal horizontal derivative has bounded inverse. At
+the center, the first derivatives of the endpoint with
+respect to these parameters and the independent initial
+coordinates $(r',z')$ are bounded, and the second derivatives
+are $O(1/r)$. The bounds may depend on the arc.
+\end{lemma}
+
+In Appendix~\ref{app:loopdiff} we split the loop at a visit to
+$(0,-s(r),w(r))$ on the opposite half of the section.
+Varying the first half gives a horizontal derivative with
+second component $-1-s'$ to leading order, by
+\eqref{eq:largevariation}. Since $1+s'\ge1$, dividing by
+this factor gives one column tending to $(0,-1)$. A fast
+duration provides the other column. In the second derivative
+\eqref{eq:loopsecond} we divide by $(1+s')^2$ to obtain
+the required $O(1/r)$ bound.
+
+\subsection{The common slope}
+We now transfer this estimate to the band and compare paths
+from nearby heights. At a point $(r,z)\in\mathcal B$ use the
+selected central word, allowing a cut in one piece. Consider
+variations by two variables in the positive durations and free
+parameters with invertible horizontal derivative. Starting at $(0,r',z')$, impose the final position
+$(0,r'+h)$ by the implicit function theorem.
+Write $G(r',z',h)$ for the resulting terminal height minus $z'$.
+At $(r,z,0)$, \eqref{eq:zeroloops} and \eqref{eq:loopfirst} give
+\begin{equation}\label{eq:centerloop}
+ G=G_{r'}=G_{z'}=0,\qquad G_h=k,\qquad |k|\le a_0 .
+\end{equation}
+
+By Appendix~\ref{sub:uniform-loop} there is a definable choice
+with $\|D^2G(r,z,0)\|\le C/r$ on a smaller band. The
+argument takes the infimum of $r\|D^2G\|$ before selecting
+a possible arc of failure, so the arc-dependent constants in
+Lemma~\ref{lem:twopar} suffice.
+
+All admissible variations at the same center give the same $k$.
+Start with one at displacement $h$ and follow with the other
+at displacement $-h$, adjusting the initial state of the second.
+By \eqref{eq:centerloop} the resulting height increment has
+linear term $(k_1-k_2)h$. This increment is nonnegative by
+$C_{\eta_0}=0$ for both signs of $h$, using at most $2L_0+2$
+pieces and duration bound $3\eta_0$. We used that the two
+central durations tend to zero. Thus $k=k(r,z)$ is well
+defined and definable.
+
+There is a definably chosen positive radius at each center
+on which
+\begin{equation}\label{eq:looptaylor}
+ |G(r',z',h)-k(r,z)h|
+ \le \frac{C'}r\big(|r'-r|+|z'-z|+|h|\big)^2 .
+\end{equation}
+We can require the varied duration sum to be at most the
+central sum plus $r$. On a narrower closed band the radius
+is still at least $r^K$ for one $K$
+(Appendix~\ref{sub:uniform-loop}). At fixed $r$
+take nearby heights $z_1,z_2$. Compose the variation at the
+first center with the one at the second, with displacements
+$h,-h$ for $h=\pm|z_1-z_2|$. The intermediate height differs
+from $z_2$ by $O(|z_1-z_2|)$ using \eqref{eq:looptaylor} for
+sufficiently small differences. The final horizontal displacement
+is zero, so $C_{\eta_0}=0$ implies
+\[
+ 0\le (k(r,z_1)-k(r,z_2))h+O(|z_1-z_2|^2/r).
+\]
+This gives a Lipschitz constant $C''/r$ for $k$ in height,
+first locally and then on the whole vertical interval by
+subdivision. 
+
+\begin{proof}[Conclusion of the proof of Proposition~\ref{prop:ray}]
+Take any sufficiently large integer $j>K$ and a pair $D_N,U_N$
+of precision $N>2j+2$ in the narrower band. At $z=U_N(r)$
+use \eqref{eq:looptaylor} with $h=\pm r^j$. The times tend to
+zero, so \eqref{eq:compare} gives
+\[
+ \begin{split}
+ U_N(r)+k(r,U_N(r))h+O(h^2/r)
+ &\ge D_N(r+h)\\
+ &= U_N(r)+U_N'(r)h+O_N(h^2/r).
+ \end{split}
+\]
+Thus $U_N'-k(r,U_N)=O_N(r^{j-1})$. We may take $j$ arbitrarily
+large after fixing $k$ and its Lipschitz bound. This contradicts
+Lemma~\ref{lem:regODE}. Some Puiseux germ is therefore neutral,
+and Lemma~\ref{lem:neutral} proves the proposition.
+\end{proof}

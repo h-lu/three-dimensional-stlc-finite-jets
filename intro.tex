@@ -1,0 +1,161 @@
+\begin{abstract}
+We prove that if a real analytic control-affine system in
+dimension three is small-time locally controllable at a drift
+equilibrium, then the points reachable in time at most $T$
+contain a ball of radius $cT^p$ about that equilibrium for
+all sufficiently small $T>0$, with fixed $c,p>0$. Controls
+are measurable with values in a fixed finite-dimensional
+cube. Consequently, local controllability in small time
+persists under analytic perturbations preserving the Taylor
+polynomials of all fields through a system-dependent order.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Does small-time local controllability imply a power bound
+on the size of a reachable neighborhood? Does it persist when
+a finite Taylor jet is fixed? We address these questions
+\cite[Conjectures 1.1 and 1.2]{Jaf} for real analytic fields
+$X=(X_0,\ldots,X_m)$ near $0\in\R^3$, with $m$ finite, in
+\begin{equation}\label{eq:sys}
+ \dot q=X_0(q)+\sum_{j=1}^m u_j X_j(q),\qquad
+ X_0(0)=0,\qquad q(0)=0 .
+\end{equation}
+Controls on $[0,\tau]$ are arbitrary measurable maps to
+$[-1,1]^m$. Solutions are absolutely continuous and satisfy
+\eqref{eq:sys} almost everywhere. Uniform local bounds on
+the fields and their first derivatives give existence and
+uniqueness for a common short time, so we work with germs.
+
+\begin{definition}\label{def:stlc}
+Write $R_X(T)$ for the set of endpoints $q(\tau)$ with
+$0\le\tau\le T$. We say that $X$ is \emph{small-time locally
+controllable} (STLC) at zero if
+$0\in\operatorname{int}_{\R^3}R_X(T)$ for every sufficiently
+small $T>0$.
+\end{definition}
+
+We may wait at zero with $u=0$. For two such systems with
+the same input dimension write
+\begin{equation}\label{eq:jets}
+ j^N_0Y=j^N_0X
+ \quad\Longleftrightarrow\quad
+ D^\alpha Y_j(0)=D^\alpha X_j(0)
+ \quad(0\le j\le m,\ |\alpha|\le N).
+\end{equation}
+We prove the power bound under STLC and deduce persistence.
+
+\begin{theorem}\label{thm:main}
+Let $X$ be a system as in \eqref{eq:sys} which is STLC at zero.
+\begin{enumerate}
+\item There exist $c_0,p_0,T_0>0$ depending on $X$ such that
+\begin{equation}\label{eq:power}
+ B(0,c_0 T^{p_0})\subset R_X(T)\qquad(0<T<T_0).
+\end{equation}
+\item Consequently there exists a positive integer $N=N(X)$
+such that for every real analytic control-affine germ $Y$ on
+$\R^3$ with the same input dimension and control cube,
+\begin{equation}\label{eq:persistence}
+ j^N_0Y=j^N_0X\quad\Longrightarrow\quad
+ \exists\, T_Y>0\quad\forall\,0<T<T_Y,\quad
+ 0\in\operatorname{int} R_Y(T).
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+The control reaching a point in \eqref{eq:power} may depend
+on the point and on $T$. In \eqref{eq:persistence}, $N$ is
+chosen before $Y$, whereas $T_Y$ may depend on $Y$.
+In particular the Taylor polynomial system itself is STLC.
+The theorem gives no finite test for failure of STLC.
+
+\subsection*{The two questions}
+Bianchini and Stefani \cite[pp.~15, 17]{BS} formulated the
+finite-order question for finite families of fields with a
+prescribed travel time. Agrachev \cite[\S\S1.1--1.2]{Agr}
+asked both questions for finite concatenations in time less
+than $T$, distinguishing them from the problem of bounding the
+number of switches independently of $T$. Petrov's planar
+criterion \cite[Definition 2 and p.~963]{Pet} concerns steering
+\emph{to} the origin with finitely many control values.
+In the measurable model of \eqref{eq:sys}, two preprints of
+Jin \cite[Theorem 1]{JinBall}, \cite[Theorem 1]{JinJet}
+give negative answers to both questions in dimension five,
+for the same polynomial system with two inputs.
+
+Jafarpour \cite[Assumption 1 and Theorem 7.1]{Jaf}
+proved that a power bound of integer order transfers to systems
+with matching jets of that order, assuming both systems are
+complete for piecewise constant controls. We prove the implication
+for germs, allowing a larger order. For systems with matching
+jets a fixed family of flows still covers a ball on one
+side of a plane. A single subsequent control maps that region
+over a ball about zero (Proposition~\ref{prop:transfer}).
+
+\subsection*{Three difficulties in the ball estimate}
+The difficulty arises when analytic endpoint curves give both
+signs in a plane but only one sign transverse to it.
+If \eqref{eq:power} fails, we construct two ordered graphs
+over the plane by minimizing terminal heights with a time cost
+$\lambda$, in opposite time directions. Where their gap is small
+compared with $\lambda$, both graphs satisfy a differential
+inequality. Along a trajectory to the negative vertical axis
+the height would have to lie between the graphs up to an error
+$O(T\lambda)$. Decreasing $\lambda$ to zero for this very
+trajectory excludes the entire open half-axis.
+
+\paragraph{\textbf{A common initial height.}}
+To control winding, we allow a minimizing path to restart on
+a ray. The height prescribed there must keep the graphs ordered
+and make restarting cheaper even after an arbitrarily short return.
+If no such height existed, tests on the ray would give returns
+closing to every finite order. We obtain exact loops on a band
+and use their variations to recover a \emph{single} differential
+equation for the initial height. Its convergent solution
+contradicts the failure of the tests
+(Sections~\ref{sec:heights}--\ref{sec:loops}).
+
+\paragraph{\textbf{One finite choice for all small costs.}}
+Each minimum uses a finite list of fields. Failure for every
+fixed list and every fixed set of price factors would give
+minimizers repeating all the fields of a sublist arbitrarily
+often. Independent variation of the prices gives a lower
+bound for the second variation on a subspace of bounded
+codimension. Together with a bound on crossings of plane
+arcs this limits repetition even when transverse velocities
+tend to zero. Section~\ref{sub:budget} specifies which bounds
+must be independent of the list.
+
+\paragraph{\textbf{A vanishing leading coefficient.}}
+During a radial passage the radius can decrease by a factor
+tending to zero. An error smaller than the common leading
+term at entry can still exceed the whole comparison at exit.
+We recover the first term of each field separately and vary the
+path while restoring the radius at every intermediate step.
+A second variation restricts increases of the leading
+coefficient. A cheaper path using three earlier positions
+bounds how far apart these increases can occur
+(Lemmas~\ref{lem:radial-second} and~\ref{lem:replace}).
+
+\paragraph{\textbf{Organization.}}
+Part~\ref{part:directions} reduces Theorem~\ref{thm:main}
+to the two differential inequalities in Proposition~\ref{prop:graphs}.
+Part~\ref{part:ray} orders the graphs and constructs their initial
+data. Part~\ref{part:prices} derives the repetitions and their
+geometric and variational constraints.
+Part~\ref{part:ordered} bounds repetitions on short intervals.
+Part~\ref{part:sectors} treats motion near an axis and reduces
+the remaining case to two different power scales.
+Part~\ref{part:unbalanced} compares the two ends of each radial
+passage and returns to a fixed pair of graphs.
+
+\paragraph{\textbf{Conventions and notation.}}
+We use Euclidean norms, open balls, row covectors and
+$[V,W]=DW\,V-DV\,W$. Neighborhoods may be reduced.
+For eventually positive quantities, $a\lesssim b$ means
+$a=O(b)$, $a\ll b$ means $a=o(b)$ and $a\asymp b$ means
+$a\lesssim b$ and $b\lesssim a$. We use the same comparisons
+for nonnegative quantities against a positive scale.
+One-sided germs in a scalar parameter are taken at $0^+$
+unless otherwise specified.

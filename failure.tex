@@ -1,0 +1,134 @@
+\section{Testing the differential inequalities}\label{sec:failure}
+With the initial heights now constructed, Lemma~\ref{lem:gap}
+leaves only \eqref{eq:reslow} to prove. We turn its failure
+into conditions on the minimizers.
+
+\subsection{A test for one fixed pair of lists}\label{sub:fixed-test}
+Fix $\mathcal T,\rho^0$ and a small open disk about zero.
+For each $\lambda>0$ let $\Omega_\lambda$ be the open subset on
+which both graphs are locally $C^2$ in $P$. By analytic cell
+decomposition its complement in the disk has measure zero for
+each $\lambda$. Membership in $\Omega_\lambda$ is definable
+also with $\lambda$ and $\rho^0$ as parameters.
+
+For $P\in\Omega_\lambda$, $G\in\{U_\lambda,D_\lambda\}$ and a
+vertex index $j$, set $d=-R_j(G)(P)$. Use only triples with
+$d>0$ in the infimum
+\begin{equation}\label{eq:failureinf}
+ m_{\mathcal T,\rho^0}(\lambda)
+   =\inf_{P,G,j}\left(|P|+\frac{e_\lambda(P)}{\lambda}
+                              +\frac{\lambda}{d}\right),
+\end{equation}
+with value one if there is no such triple. All three terms
+are nonnegative.
+
+\begin{lemma}\label{lem:fixed-test}
+For fixed $\mathcal T,\rho^0$, the following conditions are equivalent.
+\begin{enumerate}
+\item $\liminf_{\lambda\downarrow0}m_{\mathcal T,\rho^0}(\lambda)>0$.
+\item Some $c,C>0$ give \eqref{eq:reslow} for these graphs
+for every $0<\lambda<c$, almost everywhere on
+$\{|P|<c,\ e_\lambda(P)<c\lambda\}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\textup{(1) $\Rightarrow$ (2).}
+For all small $\lambda$, take a common lower bound $\eta>0$
+in \eqref{eq:failureinf}. Choose $2c+1/C<\eta$, reducing $c$
+so the disk and parameter range are admissible. A violation
+$d>C\lambda$ in $\Omega_\lambda$ on the indicated set would
+give a sum less than $\eta$. The complement of $\Omega_\lambda$
+can be discarded for this $\lambda$.
+
+\textup{(2) $\Rightarrow$ (1).}
+If the lower limit is zero, then for any $c,C>0$ there are
+arbitrarily small $0<\lambda<c$ and smooth points with
+$|P|<c$, $e_\lambda(P)<c\lambda$ and $d>C\lambda$. Indeed
+we may take a sum less than $\min(1,c,1/C)$. All three strict
+inequalities persist in a neighborhood of that point at the
+same $\lambda$, contradicting the almost everywhere assertion.
+\end{proof}
+
+\subsection{Minimizers at a violation}\label{sub:violation}
+Suppose, towards a contradiction, that \emph{every} admissible
+choice of $\mathcal T$ and \emph{every fixed} $\rho^0$ fails
+condition~\textup{(2)} of Lemma~\ref{lem:fixed-test}. By the
+lemma and one-variable definability,
+\begin{equation}\label{eq:allfail}
+ \text{for each }\mathcal T\text{ and each fixed }\rho^0,\qquad
+ \lim_{\lambda\downarrow0}m_{\mathcal T,\rho^0}(\lambda)=0 .
+\end{equation}
+No rate uniform in $\rho^0$ is needed. We use definability
+only after fixing the two finite lists and the rest of
+$\mathcal T$. We can then choose a triple within $\lambda$ of the infimum and
+exact minimizers of both problems \eqref{eq:min} definably in
+$(\lambda,\rho^0)$ wherever the set of triples is nonempty.
+For each fixed $\rho^0$ it is nonempty for all sufficiently
+small $\lambda$. The choice of graph and letter is then
+eventually constant. If necessary we exchange the time
+directions and negate height, exchanging the initial arcs as
+well. The identity for $R_j^{\rm rev}$ and the order of the
+two heights give, in this convention,
+\begin{equation}\label{eq:failure}
+ P\longrightarrow0,\qquad e_\lambda(P)=o(\lambda),\qquad
+ R_j(U_\lambda)(P)=-d,\qquad d>0,\qquad\lambda=o(d).
+\end{equation}
+
+By \eqref{eq:gapprice}, since $\Lambda_i\ge\lambda$,
+\begin{equation}\label{eq:smallcost}
+ \sum_{\rm both}t_i=o(1),\qquad
+ l+w(r)+w(s)+\sum_{\rm both}\Lambda_i t_i=o(\lambda).
+\end{equation}
+The two actual endpoints differ from $(P,U_\lambda(P))$ by
+$o(\lambda)$ in forward coordinates, hence all points of both
+words tend to zero. The source paths themselves are subject
+only to their fixed small upper bounds.
+
+Denote by $\Phi(q_0,t)$ the forward endpoint as a function
+of the initial point and duration vector. Define the terminal
+covector
+\[
+ p_f=dz-dU_\lambda(P).
+\]
+Pull it back by the differential of the remaining flows to any
+point of the word. Denote the resulting row by $p$, without
+normalization. Thus
+\begin{equation}\label{eq:p0}
+ p=dz+O(b)+o(1),\qquad p_z=1+o(1),\qquad
+ \dot p=-p\,DV_i
+\end{equation}
+on a segment of field $V_i$, with $p$ continuous at the joins.
+For a position $k$ write $i(k)$ for its field index. Then
+\begin{equation}\label{eq:pairing}
+ \begin{cases}
+ p V_{i(k)}=-\Lambda_k &\text{on the whole segment if }t_k>0,\\
+ p V_{i(k)}\ge-\Lambda_k &\text{at the position if }t_k=0 .
+ \end{cases}
+\end{equation}
+Indeed, set $h=P-P_*$ for the chosen minimizer. At the same
+prices, every nearby admissible initial point and duration
+vector $(q'_0,t')$ satisfies
+\begin{equation}\label{eq:moving}
+ \Phi_z(q'_0,t')+b|h|+\sum_k\Lambda_k t'_k
+       -U_\lambda\big(\Phi_{\hor}(q'_0,t')+h\big)\ge0 ,
+\end{equation}
+with equality at $(q_0,t)$. The fixed $h$ removes the norm
+from the differentiation, even when $P=P_*$. The derivative
+in $t_k$ is $p_f\partial_{t_k}\Phi+\Lambda_k$. It vanishes
+at positive durations and is nonnegative from the right at
+zero, since the total duration constraint is slack. By
+\eqref{eq:p0} the pairing is constant on a segment of its
+own field. This proves \eqref{eq:pairing}. For any smooth
+two-sided variation of the initial point in its allowed set
+we similarly obtain
+\begin{equation}\label{eq:pstart}
+ p_{\rm initial}\,\delta q_0=0 .
+\end{equation}
+In particular at the true endpoint $p_f V_j=-d+o(\lambda)$.
+When $\max_i\Lambda_i=o(d)$, a final empty position for the
+violating field would contradict \eqref{eq:pairing}. All these
+deductions, including the exclusion of returns in
+Section~\ref{sub:restart}, apply also to varying factors
+provided \eqref{eq:failure}, $\Lambda_i\ge\lambda$ and
+$\max_i\Lambda_i=o(d)$ hold.

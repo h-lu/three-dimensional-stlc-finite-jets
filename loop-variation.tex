@@ -1,0 +1,105 @@
+\section{Variations of an exact loop}\label{app:loopdiff}
+We prove the arcwise estimates needed in
+Section~\ref{sec:loops}. The two parameters vary one half
+of the loop and one ordinary fast duration.
+
+\subsection{Derivatives on a selected arc}
+The intersection with the opposite half of the section gives
+a nonzero derivative even if the radius there tends to zero
+much faster than $r$.
+
+\begin{proof}[Proof of Lemma~\ref{lem:twopar}]
+We estimate the variation along an arbitrary Puiseux arc
+$z=F(r)$ in $\mathcal B$. Split the selected word at a definably
+chosen visit to $x=0,y\le0$. Write $A_r,B_r$ for the two
+flows so that
+\begin{equation}\label{eq:split}
+ \begin{split}
+ Q(r)&=(0,r,F(r)),\qquad Q_*(r)=(0,-s(r),w(r)),\\
+ A_r(Q(r))&=Q_*(r),\qquad B_r(Q_*(r))=Q(r).
+ \end{split}
+\end{equation}
+We have $s\ge0$ and $s,w\to0$. Along this arc all discrete
+choices stabilize and all parameters are Puiseux germs, with
+identically zero durations omitted.
+
+Vary just the parameters of $A_r$ by replacing them with those
+of $A_{r+u}$, keeping the starting state fixed. The derivative
+of the intermediate state at $u=0$ is
+$Q_*'-D A_r(Q)Q'$, by \eqref{eq:split}. After $B_r$ the
+endpoint derivative is
+\begin{equation}\label{eq:largevariation}
+ (0,-1-s',w'-F')+O\big(\tau(1+|s'|+|w'|)\big).
+\end{equation}
+Since $s'\ge0$ eventually by \eqref{eq:euler}, $b=1+s'\ge1$.
+By \eqref{eq:loopfirst} and $F'=o(1)$, $w'=O(b)$. Thus with
+parameter $l=bu$, holding $b$ at its central value, the
+horizontal derivative is $(o(1),-1+o(1))$. As second parameter
+$v$ use an additive change in the duration of a positive-time
+ordinary fast piece. Its horizontal derivative is bounded and
+its $x$ component is bounded away from zero. The two horizontal
+columns have a bounded inverse.
+
+We next bound second derivatives at the center. For the durations
+$t_i$ and bounded free parameters $\xi_i$ of $A_r$,
+\[
+ \sum |t_i'|=O(\tau/r),\qquad |\xi_i'|=O(1/r),\qquad
+ \|\partial_r D A_r\|=O(\tau/r).
+\]
+Here $\partial_r$ differentiates the parameters at fixed state.
+Each derivative of the flow or its state derivative with respect
+to $\xi_i$ is $O(t_i)$. Moreover $Q''=O(1/r)$ and
+$Q_*''=O(b/r)$ by \eqref{eq:euler} and the bound on $w'$.
+Differentiating the first flow identity of \eqref{eq:split}
+twice gives
+\begin{equation}\label{eq:loopsecond}
+ \partial_r^2 A_r(Q)=Q_*''-D A_r(Q)Q''
+ -D^2 A_r(Q)[Q',Q']-2(\partial_r D A_r)(Q) Q' .
+\end{equation}
+The right side is $O(b/r)$. Applying $B_r$ contributes at
+most $O(b^2)$ more. Division by $b^2$ gives a bound $O(1/r)$
+for the second derivative in $l$. Mixed derivatives with $v$
+or the initial coordinates are $O(1/r)$ by the first derivative
+bounds on $t_i,\xi_i$ and bounded derivatives of the finite
+flows. The other second derivatives are bounded.
+Consequently, on this arc the endpoint as a function of
+$(l,v,r',z')$, where $(0,r',z')$ is the independent initial
+state, has bounded first derivatives, second derivatives
+$O(1/r)$, and uniformly invertible horizontal derivative in
+$(l,v)$ at the center. Constants so far can depend on the arc.
+\end{proof}
+
+\subsection{Uniform estimates on a band}\label{sub:uniform-loop}
+We justify the choice used in \eqref{eq:looptaylor} for the
+variations defined in Section~\ref{sec:loops}. At a fixed center
+consider changes of the positive durations and free parameters
+by two variables with invertible horizontal derivative. For the
+variation we can use polynomials of degree at most two, since
+they can realize the same first and second derivatives at the
+center. 
+For all sufficiently small $r$ throughout $\mathcal B$, we can
+choose variations for which $\|D^2G(r,z,0)\|\le C/r$. Indeed,
+take the infimum of $r\|D^2G\|$ over the described variations,
+with value $+\infty$ for the empty set. This function is
+definable by implicit differentiation, using finitely many
+real derivatives of each parameter. A failure of boundedness
+as $r\to0$ would give a definable arc of failure. Lemma~\ref{lem:twopar}
+on that arc and the second derivative formula
+for an implicit function give a bound, a contradiction.
+Increasing the bound slightly permits a definable choice.
+
+For each such selection the second derivative bound at the
+center gives \eqref{eq:looptaylor} on a positive radius with
+$k(r,z)=G_h(r,z,0)$ and $C'>C$. For this choice one can require the implicit solution to be
+unique in a small parameter ball, all positive durations to
+remain positive and the duration sum to be at most the central
+sum plus $r$. These conditions and \eqref{eq:looptaylor} use
+only definable quantification. Existence follows from the
+central bound, continuity of the derivatives and the implicit
+function theorem.
+
+After reducing the band, the selected radius is continuous
+and positive there, by cell decomposition and separation of
+each boundary from $H$ as in Lemma~\ref{lem:band}. On a still narrower closed band the chosen radii
+are at least $r^K$ for some fixed $K$, by taking the positive
+definable fiber minimum.

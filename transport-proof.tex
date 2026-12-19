@@ -1,0 +1,223 @@
+\section{Differential estimates for the bracket pairings}\label{app:transport}
+We verify the transport assertions of Section~\ref{sec:transport}
+under \eqref{eq:scaletrans}, \eqref{eq:base0} and either
+\eqref{eq:firstscale} or \eqref{eq:secondscale}. We use the
+definitions \eqref{eq:decomp}, \eqref{eq:Sdef} and \eqref{eq:Zpair}.
+We first control the transverse coefficients, then differentiate
+the scalar $S$ and the bracket pairings on each segment.
+
+\subsection{Variation of transverse coefficients}
+First work with $J$ at fixed fraction. We claim for every
+letter $W$ that
+\begin{equation}\label{eq:aW}
+ |\dot a_W|\le C(a+|a_W|).
+\end{equation}
+In particular $|\dot a|\le C a$ on an actual segment.
+To account for changes of selection in \eqref{eq:Jdelta},
+put
+\[
+ U_W=\pi DW\,V-a_W\pi DE\,V .
+\]
+By differentiating \eqref{eq:decomp} in time and along the
+chosen parameter arc, respectively, we get
+\[
+ \dot a_W=U_W-b_W\pi\dot J,\qquad
+ \pi DW\,J=\delta a_W+a_W\pi DE\,J+b_W\pi\delta J-\Delta U_W .
+\]
+Substitute $V=a E+b J+c e$ in $U_W$ and the latter identity
+for both $W$ and $V$ in the terms containing $J$. This gives
+\begin{equation}\label{eq:dotaW}
+ \begin{split}
+ (1+\Delta b)\dot a_W={}&a\pi[E,W]+b\delta a_W-b_W\delta a
+       +c\pi DW\,e\\
+   &+(a c_W-a_W c)\pi DE\,e-\omega b_W a
+       +\Delta b_W\dot a .
+ \end{split}
+\end{equation}
+Indeed the terms in $\pi\delta J$ cancel and the terms
+containing $\Delta$ before rearrangement are
+$\Delta(-b U_W+b_W U_V)=\Delta(-b\dot a_W+b_W\dot a)$.
+With $W=V$ the identity reduces to
+$\dot a=a\pi[E,V]+c\pi DV\,e-\omega b a$.
+Now $|c|\lesssim\xi+a|P|$ by \eqref{eq:base0}, so
+$|c|\|\pi\|\lesssim a$ under either set of bounds. Hence
+$|\dot a|\lesssim a$. Also $\delta a_W=O(|a_W|)$ by
+\eqref{eq:frozen}, since the ratio of plane determinants
+at fixed fraction is an unscaled ratio times $d_W/d_E$.
+For the term in $DE$ use \eqref{eq:firstscale} or $DE=0$.
+This proves \eqref{eq:aW} by definable selection.
+
+Since all $a_W$ are continuous across switches, integration
+of \eqref{eq:aW} in either direction gives \eqref{eq:amp}.
+On an actual segment the relative change is $1+O(T)$.
+
+\subsection{Derivative on an actual segment}
+In the rest of this calculation write $J,\partial p$ for
+the versions from commuting derivatives, agreeing with
+$\delta q,\delta p$ at the chosen point. Use $K=[E,V]$ and
+$F=pK$. From \eqref{eq:decomp} and \eqref{eq:Sdef},
+\begin{equation}\label{eq:ell}
+ \begin{split}
+ \dot P&=-F,\qquad G=F+b\partial P+c\,p DE\,e-\theta\ell e,\\
+ \ell J&=\partial(pV)-a\partial P-c\,(\partial p)e .
+ \end{split}
+\end{equation}
+At a selected point $|\partial P|\lesssim |P|$
+by \eqref{eq:frozen}. Thus $|F-aS|\lesssim|P|+\xi$,
+$|\ell J|\lesssim\xi+a|P|$ and $|\ell|\lesssim1$.
+
+For a vector $W$ and a row $l$ along the segment use the
+derivatives
+\[
+ \nabla W=\dot W-DV\,W,\qquad
+ \nabla l=\dot l+l DV ,
+\]
+which satisfy the product rule for their pairing. Then
+$\nabla p=0$, $\nabla V=\nabla J=0$ and
+\begin{equation}\label{eq:nabU}
+ \nabla U=-K-\dot\theta e+\theta DV\,e,\qquad p\nabla U=0.
+\end{equation}
+For the row in \eqref{eq:Sdef} we have
+\begin{equation}\label{eq:nabell}
+ \nabla\ell=a\,p DK+c\,pD^2 V(e,\cdot)
+              +\dot b\,\partial p-\dot a\,p DE .
+\end{equation}
+In fact
+\begin{align*}
+ \nabla(p DV)&=p D^2 V(V,\cdot),&
+ \nabla(\partial p)&=-p D^2 V(J,\cdot),\\
+ \nabla(p DE)&=p D^2 E(V,\cdot)-p DV\,DE+p DE\,DV .
+\end{align*}
+Using $V-bJ=aE+c e$ gives \eqref{eq:nabell}.
+
+The first and second coordinates of $\nabla U$ in the
+basis $U,J,e$ are bounded by $C,C/\sigma$ respectively
+by \eqref{eq:nabU}, \eqref{eq:firstscale} and
+\eqref{eq:secondscale}. The third is $O(\xi/\sigma)$
+since $p U=p\nabla U=0$ and $pJ=O(\xi)$.
+Consequently
+\begin{equation}\label{eq:LNU}
+ |\ell\nabla U|\lesssim |G|+(\xi+a|P|)/\sigma .
+\end{equation}
+From $\nabla V=0$,
+\begin{equation}\label{eq:abdot}
+ \dot a U+\dot b J=-a\nabla U-\dot\gamma e+\gamma DV\,e .
+\end{equation}
+Taking the first two coordinates gives
+\[
+ |\dot a|\lesssim a,\qquad
+ |\dot b|\lesssim a/\sigma+\xi\|\psi\|,\qquad
+ |\dot b|\,|P|\lesssim(a|P|+\xi)/\sigma .
+\]
+The last estimate uses $\|\psi\|\,|P|\lesssim1/\sigma$.
+Under \eqref{eq:firstscale}, $|\dot b|\lesssim a$ and
+$|\dot\gamma|\lesssim\xi$, since $pV,pJ$ are constant
+for these commuting derivatives.
+
+Evaluate \eqref{eq:nabell} on $U$. The first two terms
+give $a p DK\,E+O(\xi+a|P|)$. The last two are
+\[
+ \dot b(\partial P-\theta\partial p_z)
+   +p DE\,(a\nabla U+\dot\gamma e-\gamma DV\,e)
+\]
+by \eqref{eq:abdot}. The first term here is
+$O((\xi+a|P|)/\sigma)$. The term involving $DE$ vanishes
+under \eqref{eq:secondscale}. Under \eqref{eq:firstscale}
+it equals $-a\,p DE\,K+O(|G|+\xi+a|P|)$, since
+\[
+ \dot\theta=-F/p_z+\theta p DV\,e/p_z,\qquad
+ a|\dot\theta|\lesssim |G|+\xi+a|P| .
+\]
+Together with \eqref{eq:LNU} this gives
+\[
+ \dot G=a p[E,K]+O\big(|G|+(\xi+a|P|)/\sigma\big).
+\]
+Dividing by $a$ and using $|\dot a|\lesssim a$ proves
+\eqref{eq:orderflow} for the variables \eqref{eq:Zpair}.
+In particular the error from $P$ in $\dot S$ has no factor
+$1/a$. We can return to fixed fraction in this conclusion,
+since $S$ is unchanged and the coefficient $a$ changes only
+by a factor $1+o(1)$.
+
+\subsection{All bracket pairings}
+For any letter $j$, the transport equation and
+\eqref{eq:decomp} yield
+\begin{equation}\label{eq:FK}
+ \dot F_{j,k}=a F_{j,k+1}+b\partial F_{j,k}
+             +c\,p DK_{j,k}\,e-\ell K_{j,k}.
+\end{equation}
+The derivative $\partial F_{j,k}$ is $O(|F_{j,k}|)$ at
+the selected point by \eqref{eq:frozen}, since the bracket
+pairing has acquired the factor $d_j d_E^k/D_z$.
+In the basis $U,J,e$ the first two coordinates of $K_{j,k}$
+are $O(\sigma^{1-k})$ and $O(\sigma^{-k})$. The last is
+$F_{j,k}/p_z+O(\sigma^{-k}\xi)$ by pairing with $p$.
+By \eqref{eq:ell}, multiplying \eqref{eq:FK} by
+$\sigma^{k-1}$ gives
+\begin{equation}\label{eq:shift}
+ |\dot Z_{j,k}-(a/\sigma) Z_{j,k+1}|
+ \lesssim |Z_{j,k}|+a|S|+(\xi+a|P|)/\sigma .
+\end{equation}
+For $k=d$ omit the shift on the left, adding at most
+$C a\sum_{\ell=2}^d |Z_{j,\ell}|$ to the right by
+\eqref{eq:noeth}.
+
+\subsection{One shift coefficient for all brackets}\label{sub:commonshift}
+We need a common measurable coefficient $a_*$ for
+\eqref{eq:orderchain} and, separately, for \eqref{eq:unmarkZ}. The coefficient $a$ in the shift
+of \eqref{eq:shift} was evaluated using the derivative
+along each selection. At each point, using now $a$ at fixed
+fraction, minimize over $[a/2,2a]$ the maximum of the error
+ratios in \eqref{eq:shift} over all letters and all $k<d$, replacing the shift
+coefficient $a$ by this variable. The denominators use the
+fixed-fraction $a$, and are positive since $\xi>0$.
+This is a definable selection problem. If the minimum were
+unbounded along a selected arc, the derivative along that
+arc would give a feasible coefficient with bounded ratios
+by \eqref{eq:Jdelta} and \eqref{eq:shift}. Thus a minimizing
+choice supplies a common measurable $a_*$. This proves \eqref{eq:orderchain} for either starting level.
+
+\subsection{Transport after normalizing the covector}\label{sub:normalized}
+We prove \eqref{eq:unmarkflow} and \eqref{eq:unmarkZ} under
+the hypotheses of Proposition~\ref{prop:unmarked}. On a segment of letter $i$ the normalized row satisfies
+\[
+ \dot p=-p DV_i+\omega_i p,\qquad \omega_i=p DV_i e=O(D_*).
+\]
+At a selected point use $J=\delta q$, writing $\partial$
+for this derivative in the following identities.
+The vertical coefficient is $c_j=P_j-a_j P-b_j pJ$.
+For any letters $i,j$, substitution of \eqref{eq:decomp}
+gives
+\begin{align*}
+ p[V_i,V_j]={}&a_i F_{j,1}-a_j F_{i,1}
+       +b_i\partial P_j-b_j\partial P_i
+       +(a_i b_j-a_j b_i)\partial P\\
+   &+c_i p DV_j e-c_j p DV_i e+
+                   (a_i c_j-a_j c_i)p DE\,e .
+\end{align*}
+Indeed $(\partial p)e=0$. In the second line every
+$c_j$ occurs with a factor $O(D_*)$. The first line uses
+$|\partial P_j|\lesssim |P_j|$ by \eqref{eq:frozen}
+and $p_z^0\to1$. On the active segment
+$P_i=-\xi d_i\rho_m/p^0_z$ for the fixed price multiplier
+$\rho_m$, hence $|P_i|\lesssim\zeta$.
+At a switch we also have $|P_j|\lesssim\zeta$.
+These bounds give \eqref{eq:unmarkflow} since
+$\dot P_j=p[V_i,V_j]+\omega_i P_j$.
+
+For $V=V_i$ and $\ell=p DV-a p DE+b\partial p$ we now have
+\[
+ \ell E=F_{i,1}+b\partial P+c\,p DE\,e,\qquad
+ \ell J=\partial P_i-a\partial P,\qquad |\ell e|\lesssim D_* .
+\]
+The vertical coefficient of $K_{j,k}$ in \eqref{eq:decomp}
+is $F_{j,k}-(\pi K_{j,k})P-(\psi K_{j,k})pJ$.
+Using \eqref{eq:FK} with the additional term $\omega_i F_{j,k}$
+and multiplying by $\sigma^{k-1}$ gives
+\eqref{eq:unmarkZ}. Indeed $pJ$ enters only in a vertical
+coefficient multiplied by $O(D_*)$. At $k=d$ we use
+\eqref{eq:noeth} to bound the last bracket. The selection
+in Appendix~\ref{sub:commonshift} applies with the right
+side of \eqref{eq:unmarkZ}, positive since $\zeta>0$.
+Here $a_i\to A_i>0$ for each active letter, so $a_*$
+is bounded above and below by positive constants.

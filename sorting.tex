@@ -1,0 +1,376 @@
+\section{Ordering across radial intervals}\label{sec:sorting}
+
+We now order the two $V$ letters adjacent to a complete
+$H$ interval, still with $\varepsilon=-1$ and $G>0$.
+Use the group and cycle restrictions of
+Sections~\ref{sec:inward} and~\ref{sec:passage}, in particular
+\eqref{eq:notcomp}, \eqref{eq:grid}, \eqref{eq:Rsmall} and
+\eqref{eq:Rbridge}. We first compare the coefficients at the
+common scale. A separate comparison will be needed when the
+coefficient at the larger radius vanishes.
+
+\subsection{Inequalities at the common scale}
+Use the notation
+\begin{equation}\label{eq:commonW}
+ g=G_l,\qquad \bar g=G_s,\qquad c=C_j,\qquad d=C_k,\qquad
+ W=g+\bar g+D+E_* .
+\end{equation}
+In particular $\bar g/g=(1+o(1))(r_s/r_l)^a$.
+By \eqref{eq:Rsmall}, $R_l=o(W)$. We claim that
+\begin{equation}\label{eq:bridgecomp}
+ \begin{split}
+ cg+D&=d\bar g+E_*+o(W),\\
+ D&\le E_*+o(W),\qquad d\bar g\le c g+o(W),\\
+ W&=O(g+\bar g).
+ \end{split}
+\end{equation}
+For the equality, $M=O(W)$ by \eqref{eq:bridgeM}.
+If $R_l=o(M)$ apply \eqref{eq:bridgeL}--\eqref{eq:bridgeS}
+and replace $F_j,F_k$ by $cg+o(g),d\bar g+o(\bar g)$.
+Otherwise $M=O(R_l)=o(W)$ and the boundedness in
+\eqref{eq:bridgeprop} suffices for the same conclusion.
+
+Suppose $D-E_*$ is positive and comparable to $W$.
+Then $M\asymp D\asymp W$ and $R_l=o(M)$. For $b>1$,
+\eqref{eq:Fsort} yields
+\[
+ (b-1)(cg-d\bar g)\ge-o(W),
+\]
+contrary to the equality in \eqref{eq:bridgecomp}.
+Indeed each nonzero common coefficient has individual
+exponent $b$, and for a zero coefficient the individual
+term is already $o(W)$. For $b=1$, \eqref{eq:notcomp}
+gives $g=o(D)$. The equality would require $d>0$ and
+$\bar g\asymp W$, so $a<0$. Also $E_*=o(\bar g)$ by
+\eqref{eq:notcomp}, and the small-radius inequality in
+\eqref{eq:inturn} implies $a d\ge0$, a contradiction.
+This proves the two inequalities on the second line.
+If the last line failed, the first would imply
+$D\sim E_*\gg g+\bar g$. Since $R_l=o(W)$, condition
+\eqref{eq:pressure} would hold, and either \eqref{eq:Ddrop}
+or \eqref{eq:Dgrow} excludes this equivalence.
+
+\subsection{Sign at the larger radius}
+We prove
+\begin{equation}\label{eq:ac}
+ ac\le0 .
+\end{equation}
+First we obtain two implications with the same
+$c_0>0$ independent of the selected word,
+\begin{equation}\label{eq:c0}
+ ac>0\ \Longrightarrow\ D\ge c_0 g,\qquad
+ ad<0\ \Longrightarrow\ E_*\ge c_0\bar g .
+\end{equation}
+Dropping the radial price with its favorable sign in
+\eqref{eq:inturn} and using \eqref{eq:Rsmall} gives
+\[
+ acg\le(h_j+1/\alpha_l)D+o(g+D),\qquad
+ -ad\bar g\le(1/\alpha_s-h_k)E_*+o(\bar g+E_*).
+\]
+For a fixed word, if $ac>0$ then $D\gtrsim g$, so
+$D\gg R_l$ by \eqref{eq:Rsmall}. Likewise if $ad<0$
+then $E_*\gtrsim\bar g$ and $E_*\gg R_s$.
+Now \eqref{eq:pressure} gives $\alpha\ge c_*$ at the
+respective end. Both coefficients on the right are then
+bounded above by $H_*=\max_{i\in V} h_i+1/c_*$. Let $\mu$
+be the least positive $|aC_i|$ in the finite list, taking
+$\mu=1$ if there is none. Bounding each error by
+$\min(1,\mu/2)$ times its indicated scale gives
+\eqref{eq:c0} with $c_0=\mu/(2+2H_*)$. Only the threshold
+for $s$ in this last step may depend on the word.
+
+We record a price comparison for later use as well.
+If $c\ne0$, $a\ne0$, $D\ge c_0 g/2$ and $h_k\ge h_j$,
+then \eqref{eq:Dgrow} contradicts the first line of
+\eqref{eq:bridgecomp} for sufficiently large $K$.
+For $a>0$ we have $\bar g\le(1+o(1))g$.
+For $a<0$ we have $h_j\ge-a$ since $c\ne0$, so
+\[
+ E_*\ge(1+o(1)) K_0 D\,\bar g/g .
+\]
+In either case $E_*$ is at least a fixed positive multiple
+of $K_0(D+g+\bar g)$. The first line of \eqref{eq:bridgecomp}
+bounds it by a fixed multiple of $D+g+\bar g$, since
+$c,d$ lie in a finite set and the $o(W)$ error can be
+absorbed.
+
+Suppose now that $ac>0$. By \eqref{eq:c0} and the price
+comparison we must have $h_k<h_j$.
+By \eqref{eq:Ddrop}, $E_*=o(D)$, whence $D=o(W)$ by
+\eqref{eq:bridgecomp}. Since $g\le D/c_0$, we have
+$\bar g\sim W\gg g+D$. The common-scale equality then
+gives $d=0$, while $\bar g/g\to\infty$ requires $a<0$.
+We need a more precise estimate than $F_k=o(\bar g)$,
+namely
+\begin{equation}\label{eq:Fkg}
+ F_k(r_s,Y_s)=o(g).
+\end{equation}
+The individual term at $(r_l,Y_l)$ is $o(g)$ since $d=0$.
+For $a_k\ge0$ the term cannot increase in modulus by
+more than a factor $1+o(1)$, so we can assume $a_k<0$
+and $F_k$ nonzero. If $b_k>b$, then
+\[
+ \frac{|F_k(r_s,Y_s)|}{g}
+        \lesssim r_l^{-a}\frac{Y_s}{r_s^{h_k}}=o(1),
+\]
+using $a_k\ge-h_k$. If $b_k<b$, the ratio at the larger
+radius is at least a positive multiple of $r_l^{-a}/Y_l$,
+which tends to infinity. Indeed $h_j\ge-a$ and
+$Y_l\ll r_l^{h_j}$. This contradicts the estimate there.
+If $b_k=b$, then $a_k>a$ and the subdivision
+\eqref{eq:grid} gives $a_k\alpha_s>a\alpha_l$ since
+$\alpha_l\ge c_*$. This proves \eqref{eq:Fkg}.
+
+Now $M\asymp D$ and $R_l=o(M)$. Equations
+\eqref{eq:bridgeL}--\eqref{eq:bridgeS} with
+\eqref{eq:Fkg} give $c g+D=o(D)$. In particular $c<0$
+and $D\asymp g$. This is impossible for $b=1$ by
+\eqref{eq:notcomp}. For $b>1$ the left side of
+\eqref{eq:Fsort} is $(b-1)cg+o(D)$, negative and
+comparable in modulus to $D$. This contradiction proves
+\eqref{eq:ac}.
+
+\subsection{An increase from zero}
+When $\bar g=o(g)$ and $c=0$, even $d>0$ is compatible
+with the error $o(W)$ in \eqref{eq:bridgecomp}. We recover
+the individual term $F_j$ at the first end and compare at
+scale $M+E_*$. The second variation controls cancellation
+there. A cheaper prefix bounds the span of any remaining
+increases.
+
+\begin{lemma}\label{lem:no-rise}
+In a group with decreasing radius and $G>0$, take a run
+of cycles satisfying the restrictions of
+Sections~\ref{sec:inward} and~\ref{sec:passage}.
+For $K$ sufficiently large in terms of the fixed field and
+coordinate data, one can remove at most $|I|$ intervals
+of cycles if $b=1$, or at most $|I|^3$ if $b>1$, each of
+length at most twenty. Across every complete $H$ interval
+in the interior of a remaining run, $C_k\le C_j$.
+\end{lemma}
+
+\begin{proof}
+We isolate the only possible increase, determine its scale
+and bound its occurrences.
+
+\noindent\textbf{Step 1. The only possible increase.}
+If $a=0$, then $g\sim\bar g$ and \eqref{eq:bridgecomp}
+gives $d\le c$. If $a<0$, then $c\ge0$ by \eqref{eq:ac}
+and $\bar g\ge(1-o(1))g$, again giving $d\le c$.
+If $a>0$, we have $c\le0$ and $\bar g\le(1+o(1))g$.
+For $\bar g\asymp g$ this implies $d\le c$ by
+\eqref{eq:bridgecomp}. For $\bar g=o(g)$ the latter
+inequalities require $c=0$. Thus any strict increase must
+satisfy
+\begin{equation}\label{eq:increase}
+ a>0,\qquad c=0,\qquad d>0,\qquad r_s=o(r_l).
+\end{equation}
+
+\noindent\textbf{Step 2. Recovering the smaller scale.}
+Assume \eqref{eq:increase}. By \eqref{eq:Rbridge}, $R_l=o(M)$,
+so Lemma~\ref{lem:radial-second} applies. We claim
+\begin{equation}\label{eq:increaseM}
+ F_j+D=d\bar g+E_*+o(M+E_*+\bar g),\qquad
+                       M\asymp E_*+\bar g .
+\end{equation}
+Indeed $Q_l=F_j+D+o(M)$, $Q_s=Q_l+o(M)$ and
+$Q_s=d\bar g+E_*+o(M+E_*)$ by
+\eqref{eq:bridgeL}--\eqref{eq:bridgeS}. Since $d>0$,
+$E_*+\bar g=O(M)$. If $E_*+\bar g=o(M)$, then
+$F_j+D=o(M)$. As $M=R_l+|F_j|+D$ and $R_l=o(M)$,
+this implies $F_j\sim-D$ and $D\asymp M$.
+By \eqref{eq:notcomp}, $b_j\ne1$. Thus
+$(b_j-1)F_j$ is negative of order $M$, whereas
+$(b_k-1)F_k=o(M)$. This contradicts \eqref{eq:Fsort}.
+
+We must have $D\asymp M$. Otherwise
+$F_j\sim d\bar g+E_*>0$ to leading order and
+$F_j\asymp M$. Its exponent $a_j$ must be positive,
+since at the smaller radius the same monomial is
+$o(\bar g)$ by $c=0$ and cannot decrease by such a
+factor for $a_j\le0$. But then the last inequality
+of \eqref{eq:bridgeL} is impossible with $D=o(M)$.
+Also $E_*=o(M)$. Indeed if $E_*\asymp M$, condition
+\eqref{eq:pressure} holds at the smaller radius by
+\eqref{eq:increaseM}, $R_l=o(M)$ and $R_s\lesssim R_l$.
+Thus $h_k>0$. For $h_k<h_j$ use \eqref{eq:Ddrop}
+and for $h_k\ge h_j$ use \eqref{eq:Dgrow} with exponent
+$h_k$ and $r_s=o(r_l)$. Both contradict $D\asymp E_*$.
+
+We have proved
+\begin{equation}\label{eq:rise-scale}
+ D\asymp M\asymp\bar g,\qquad E_*=o(M),\qquad R_l=o(D).
+\end{equation}
+In particular $l_j\gg r_l$, which requires $h_j>0$.
+
+\noindent\textbf{Step 3. Counting the exceptions.}
+If $b=1$, taking orders of $D\asymp\bar g$ in
+\eqref{eq:rise-scale} and cancelling the common order of
+$Y_l\sim Y_s$ gives
+\[
+ 1=h_j\alpha_l+a\alpha_s .
+\]
+For each fixed $h_j$ at most one such interval can occur.
+At a later one the new larger-radius order is at least
+the preceding smaller-radius order and the new smaller-radius
+order is strictly larger, by \eqref{eq:increase}.
+
+If $b>1$, then $F_k=d\bar g$ and $b_k=b$ because $d>0$.
+By Lemma~\ref{lem:radial-second} and \eqref{eq:rise-scale},
+\[
+ (b_j-1)F_j\ge(b-1)d\bar g+o(M).
+\]
+Hence $b_j>1$, $F_j>0$ and $F_j\asymp M$. Again $a_j>0$
+by comparing the individual term at the two radii.
+These are exactly the hypotheses of Lemma~\ref{lem:replace}.
+Consequently we need at most $|I|$ cuts for $b=1$ and
+at most $|I|^3$ cuts for $b>1$, one for each triple.
+In the latter case each cut covers the first to last
+occurrence of its triple satisfying \eqref{eq:reset}.
+There are at most two entire intervening cycles, and each
+end interval meets at most two cycle interiors. Thus even
+including the boundary cycles, twenty consecutive cycles
+per cut suffice. 
+\end{proof}
+
+\subsection{The common nonzero coefficient}\label{sub:final-inward}
+Take the interior of a longest run left by
+Lemma~\ref{lem:no-rise}. By \eqref{eq:inorder} within $V$
+intervals and the lemma across $H$ intervals, the sequence
+of coefficients after omission of $H,S$ is nonincreasing.
+Every cycle contains every $V$ letter. Thus the minimum in
+one cycle is at least the maximum in the next, and these
+two cycles use the same list of coefficients. All the
+coefficients are therefore identical, say $C$. By \eqref{eq:Csome}, $C\ne0$. If $a=0$ we have
+$C_{j_0}=0$ by the calibration, a contradiction.
+Thus \eqref{eq:ac} leaves only
+\[
+ a C<0 .
+\]
+Consider a complete $V$ interval and write $0,1$ for its
+initial and final ends, so $Y$ now increases. From the
+second implication in \eqref{eq:c0}, applied
+to the preceding $H$ interval, and \eqref{eq:Rsmall},
+\begin{equation}\label{eq:instart}
+ L_{\rm first}\ge c_0 G_0,\qquad L_{\rm first}\gg R,
+                      \qquad h_{\rm first}>0 .
+\end{equation}
+Here the amounts refer to the adjacent $V$ occurrences.
+
+Set $N_1=G_1+L_{\rm last}$, using the last amount at end
+$1$. By \eqref{eq:sharper} and \eqref{eq:inV}, the maximum
+in \eqref{eq:Nportion} up to end $1$ is $O(N_1)$ and
+$R=o(N_1)$. Thus $P_0,P_1=o(N_1)$ by \eqref{eq:Nturn}
+and \eqref{eq:Azero}. Equation~\eqref{eq:portion} gives
+\begin{equation}\label{eq:inwhole}
+ o(N_1)=P_1-P_0
+       =\sum_m\int(h_m L_m+|a C|G)\dd\log Y+o(N_1).
+\end{equation}
+Every integral is nonnegative. If $L_{\rm last}=O(G_1)$,
+integration of the $G$ term gives $Y_0/Y_1\to1$ since
+$r$ changes by only a factor $1+o(1)$ and $b\ge1$.
+If $L_{\rm last}\gg G_1$, it has $h_{\rm last}>0$
+by \eqref{eq:Rsmall}. On this last segment $L_m/G$
+is nonincreasing up to factors $1+o(1)$ since its
+$Y$ degree is $1-b$. Thus already at its start the ratio
+diverges, which excludes any preceding $V$ segment in
+the interval by \eqref{eq:inorder}. Integration of the
+$h_m L_m$ term on the single segment gives $Y_0/Y_1\to1$
+also in this case. Now \eqref{eq:instart} and
+\eqref{eq:inorder} in both cases exclude any joint within
+the interval, since the first amount would still be
+bounded below by a positive multiple of $G$ there.
+Consequently at its end $D=L_{\rm last}\ge c_0 g/2$
+in the notation of the following $H$ interval.
+
+For $h_k\ge h_j$ this is precisely the price contradiction
+following \eqref{eq:c0}. For $h_k<h_j$, \eqref{eq:pressure}
+holds by \eqref{eq:Rsmall}, so $E_*=o(D)$ by
+\eqref{eq:Ddrop}. Then \eqref{eq:bridgecomp} gives
+$D=o(W)$ and $\bar g\gg D+g$. Its first line would give
+$d=0$, contrary to $d=C\ne0$. This excludes decreasing
+radius as well.
+
+\subsection{Returning to a fixed pair of graphs}\label{sub:fixed-return}
+We can now bound both repetition counts of
+Section~\ref{sub:budget} using only the uniform data listed there.
+
+\begin{proof}[Conclusion of the proof of Proposition~\ref{prop:graphs}]
+Suppose \eqref{eq:allfail} holds. We choose the separation
+factor first, count the required consecutive groups and cycles,
+and then return to fixed prices.
+
+\noindent\textbf{Step 1. A single separation factor.}
+There are finitely many possible alphabets, directions and
+coordinate choices. Take $K$ large enough for \eqref{eq:testA},
+\eqref{eq:K0}, Lemma~\ref{lem:zeroheight} and the comparisons
+in Section~\ref{sec:outward}. In particular, when
+$R\asymp G_0$ in \eqref{eq:outwhole}, the bound
+$\beta\ge1/(|a-1|+b)$ uses only the finite list.
+For decreasing radius, \eqref{eq:pressure} gives the uniform
+lower bound $c_*$ on the required orders. Thus $c_0$ in
+\eqref{eq:c0} and the lower bound on $K$ following it can be
+chosen from the same finite data. For \eqref{eq:payupper}
+choose $w$ from the exponent list first, then increase $K$
+if necessary. We keep this $K$ fixed.
+
+\noindent\textbf{Step 2. Counting groups and cycles.}
+For each integer $B\ge2$, Proposition~\ref{prop:repeat}
+now gives $B$ consecutive groups of $B$ cycles each. All
+comparisons of orders are made as $s\downarrow0$ for this
+one finite word. 
+
+First count \emph{whole groups}. The all-slow case is
+excluded for large $B$ by Proposition~\ref{prop:slowblock}.
+Otherwise the crossing bound and the finite list in
+Section~\ref{sec:sectors} allow only boundedly many cuts
+to fix a sector, nearest axis and limit types.
+In the order of Section~\ref{sub:branches},
+Proposition~\ref{prop:long} bounds the cycles in one group
+under \eqref{eq:long}. With a finite positive ratio in the
+remaining case, Proposition~\ref{prop:comparable} bounds the
+number of groups once each has enough cycles. Its divisions
+count groups by their angular intervals of positive length.
+In the different-scale case with decreasing radius we also
+discard at most one group per positive entry in
+\eqref{eq:ptable}, over all the auxiliary charts.
+
+Now count \emph{cycles in one remaining group} in the
+different-scale case. To obtain \eqref{eq:Sconn} there are
+at most twenty exceptional strings per chart. Each string
+or complete interval meets at most two cycle interiors,
+and four cycles suffice to remove it with its boundary turns.
+Lemma~\ref{lem:zeroheight} bounds repetitions if $G=0$.
+For $G>0$ and increasing radius the only further exceptional
+count is that of Lemma~\ref{lem:outcount}. For decreasing
+radius, \eqref{eq:grid} costs at most two cycles per division,
+\eqref{eq:Rsmall} one run of at most twenty, and
+\eqref{eq:Rbridge} at most one radial interval. Finally
+Lemma~\ref{lem:no-rise} removes boundedly many runs of bounded
+length. In particular Lemma~\ref{lem:replace} bounds the
+\emph{span} from the first to the last exception for each
+triple. The contradictions in
+Sections~\ref{sec:outward} and~\ref{sub:final-inward} use
+only a fixed number of interior cycles after these cuts.
+
+Thus we can work backwards by \eqref{eq:cuts}, first for the
+cycles needed in a group and then for the number of groups.
+The sparse blocks in the proof of Proposition~\ref{prop:ordered}
+serve only to prove its numerical bound. Each subsequent
+subdivision uses consecutive positions. Choosing $B$ larger
+than both resulting requirements, maximized over the finite
+choices, contradicts Proposition~\ref{prop:repeat}.
+
+\noindent\textbf{Step 3. Fixed data.}
+Consequently \eqref{eq:allfail} is false. For some fixed
+$\mathcal T,\rho^0$, the limit of $m_{\mathcal T,\rho^0}$
+exists in $(0,+\infty]$ by definability. Lemma~\ref{lem:fixed-test}
+gives \eqref{eq:reslow} for $\Lambda_i=\lambda\rho_i^0$
+throughout one interval $0<\lambda<c$. The continuity and
+Lipschitz bounds in Section~\ref{sec:prices} and
+Lemma~\ref{lem:gap} complete Proposition~\ref{prop:graphs}.
+\end{proof}
+
+Lemma~\ref{lem:meas} now gives the contradiction to STLC
+in the proof of Theorem~\ref{thm:main}\textup{(1)}.
+Proposition~\ref{prop:transfer} proves \textup{(2)}.

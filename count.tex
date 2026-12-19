@@ -1,0 +1,64 @@
+\subsection{How transport limits repetition}\label{sec:count}
+Call a consecutive string containing all $n$ letters a
+\emph{block}. For Proposition~\ref{prop:ordered} in
+Appendix~\ref{app:count}, mark a nonempty set of letters
+with $a_i=O(\sigma)$ when active. The others must have a
+positive lower bound when active. Besides the transport
+estimates we need \eqref{eq:order} at successive switches,
+\[
+ S_i-S_j\gg \xi/\min(a_i,a_j)^2
+       \quad\text{if either letter is marked},\qquad
+ S_j-S_i\le C\xi\quad\text{otherwise}.
+\]
+Here the first comparison requires a positive difference.
+Under these hypotheses the number of disjoint blocks is
+bounded in terms of $n,d$ alone. We explain why the two
+starting levels matter.
+
+By Lemma~\ref{lem:dir}, a chain with nonnegative shift
+coefficient and small integrated errors has a bounded
+partition on which the first vector has nearly constant
+direction wherever it exceeds the error threshold. One also
+has the size comparison \eqref{eq:quasi}. Lemma~\ref{lem:polylim}
+controls higher terms even when the integral of the shift is
+small, by rescaling each level with a power of that integral.
+
+In Appendix~\ref{app:count} we select blocks on which $|S|$
+attains successive maxima and use \eqref{eq:Dsplit} to
+separate two sets of letters. Those in $\mathcal D$, including
+$E$, have $a_i$ nearly constant and large compared with the
+integral of $a$ on the span of the retained blocks. For the
+other letters, repeated violations of \eqref{eq:secondsmall}
+would give large values of $Z_{j,2}$ of both signs on many
+disjoint intervals, by Lemma~\ref{lem:polylim}. Applying
+Lemma~\ref{lem:dir} starting at $k_0=2$ rules this out.
+
+Starting now at $k_0=1$, use the first vector $W_1$ of
+\eqref{eq:zd}, whose entries are $Z_{i,1}$ divided by the
+corresponding reference values of $a_i$ for $i\in\mathcal D$.
+On an interval of nearly constant direction it is still
+necessary to compare its magnitudes at the two ends $u,v$
+of a gap between successive occurrences in $\mathcal D$.
+On the larger interval $I$ of \eqref{eq:gapshort}, put
+$A=\int_I a$ and $K=|W_1(u)|+|W_1(v)|$. The gap contributes
+only $o(A)$ to $\int_I a_*$. Since $|W_2|=O(\sigma K/A)$,
+the integrated shift in $W_1$ over the gap is
+$o(A)O(\sigma K/A)/\sigma=o(K)$. Together with the error
+bound this gives \eqref{eq:across}.
+
+Both local estimates end with the following argument. On a
+subset of the letters containing $E$, suppose $w_E=0$ and
+$|w|\to1$. Suppose also that $w_j\le w_i+2\delta+o(1)$
+for successive occurrences $i,j$ in this subset, with
+$\delta<1/(20n^{3/2})$. Two whole blocks contain paths in
+both directions between $E$ and each letter. Deleting loops
+leaves at most $n-1$ edges per path. Thus
+\begin{equation}\label{eq:walk}
+ \max_i |w_i|\le 2n\delta+o(1),\qquad
+ |w|\le 2n^{3/2}\delta+o(1)<1/2 .
+\end{equation}
+In Appendix~\ref{app:count} the vector is a unit direction
+of $W_1$ on $\mathcal D$. The magnitude comparison
+\eqref{eq:across} permits division by a common norm on the
+two sides of a gap. All intervening segments enter that
+comparison, even between nonconsecutive selected blocks.

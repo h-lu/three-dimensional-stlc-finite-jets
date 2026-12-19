@@ -1,0 +1,122 @@
+\section{Bounds for motion on a common power scale}\label{app:common}
+We justify the two estimates that must remain valid when the
+height scale in \eqref{eq:Mcomp} is much smaller than the
+transverse scale. The first bounds the covector. The second
+counts intervals of the limiting scalar equation.
+
+\subsection{Integration of the adjoint equations}\label{sub:adjointverify}
+In the notation of Section~\ref{sec:comparable} we prove
+\eqref{eq:absorbcommon} using only \eqref{eq:compfirst},
+\eqref{eq:Mcomp} and the unscaled pairing and prefix bounds.
+At a chosen $E$ point in the first group,
+$|\partial z|\lesssim\mathcal P+o(\lbase)$ by
+\eqref{eq:pre}, with the same bound for $|z|$ by the
+Puiseux leading term. In time divided by $d_i$ on a segment
+of letter $i$, we have $|\dot z|\lesssim M+d_i Z_0$
+by \eqref{eq:Mcomp}. Since the original duration is $o(1)$
+and the scaled duration bounded,
+\begin{equation}\label{eq:Zprior}
+ Z_0\le C(M+\mathcal P)+o(\lbase).
+\end{equation}
+In the same time variable, the adjoint equations give
+\begin{equation}\label{eq:priorPQ}
+ \begin{split}
+ |\dot P|&\lesssim M+d_i Z_0+|P|+|Q|,\\
+ |\dot Q|&\lesssim M+d_i Z_0+d_i(|P|+|Q|).
+ \end{split}
+\end{equation}
+Indeed at height zero,
+$d_i(R|\partial_x g_i|+S|\partial_y g_i|)\lesssim M$
+by the weighted series in \eqref{eq:Mcomp}. Changing height
+adds at most $C d_i Z_0$. The other estimates use
+\[
+ (d_i/S)R|\partial_x f_i|\lesssim1,\qquad
+ (d_i/R)S|\partial_y u_i|\lesssim d_i .
+\]
+The first follows from $R|\partial_x f_i|\lesssim
+R^{h_i}+S+Z_0$ and \eqref{eq:compfirst}. When
+$\delta_i>0$ and $\delta_i+h_i>\nu$, that first quantity
+is $o(1)$ by $Z_0=O(S)+o(S/D)$.
+Thus in the first line of \eqref{eq:priorPQ} the coefficient
+of $|P|+|Q|$ is $o(1)$ on such segments.
+
+At the chosen $E$ point $|P|\le A$. Follow the word forward
+to the start of the first subsequent segment whose letter
+satisfies \eqref{eq:carrier}. Such a segment exists at
+latest in the second group. Intervening segments of
+$\delta_i=0$ have scaled duration $o(1)$, while all others
+satisfy the improved first line of \eqref{eq:priorPQ}.
+Consequently at the stopping point
+\[
+ |P|\le C M+o(1)\mathcal P+\eta Z_0,\qquad
+ \eta=o(1),\quad \eta=O(D).
+\]
+Both bounds on $\eta$ follow by integrating $C d_i$,
+using the original and the scaled time bounds respectively.
+For the letter $i$ now reached,
+$|(d_i/S) f_i|\gtrsim1$, $(d_i/R)u_i=O(1)$ and
+$d_i |g_i|\lesssim M+d_i Z_0$. Its pairing is
+$-\Lambda_a$ with $d_i\Lambda_a\le A$. Thus $|Q|$ has
+the same bound, allowing a larger $\eta$ since $d_i=o(1)$
+and $d_i\le D$. Integrating \eqref{eq:priorPQ} in both
+directions from here by Gronwall's inequality gives
+\[
+ \mathcal P\le C M+o(1)\mathcal P+\eta' Z_0,\qquad
+ \eta'=o(1),\quad \eta'=O(D).
+\]
+Together with \eqref{eq:Zprior} this gives \eqref{eq:absorbcommon}.
+
+\subsection{Rational functions at successive joins}\label{sub:modeverify}
+For the equations of Lemma~\ref{lem:modes} we give a partition
+whose size is independent of $m$.
+
+\begin{proof}[Proof of Lemma~\ref{lem:modes}]
+Divide at zeros of the nonzero differences of $A$'s and
+$B$'s and of the nonzero signed areas of triples of points
+$(A_i,B_i)$. Merge identical functions. Two indices with
+identical $A$ and different $B$ cannot join inside a resulting
+interval. For each other pair put
+\[
+ v_{ij}=\frac{B_i-B_j}{A_j-A_i},\qquad
+ L_{ij}=(\partial_u-m H_i\partial_v)(H_j-H_i)
+                       \big|_{v=v_{ij}} .
+\]
+Divide also at zeros of nonidentically zero $L_{ij}$. These
+are again rational functions with degrees bounded independently
+of $m$. On each open interval all the indicated expressions
+have fixed strict sign or vanish identically.
+
+Consider three consecutive pieces $i,j,k$ after joining
+adjacent identical pieces. On the middle piece put
+$D=H_i-H_j$. At its left endpoint $D=0$, and along the
+piece $D'=-L_{ij}+c(u)D$ with $c$ continuous. This follows
+by subtracting the value of the affine derivative at
+$v_{ij}$. Thus $D$ is positive at the right endpoint for
+a strict first join and zero there for an equality join.
+Likewise $H_k-H_j$ is positive or zero at the left endpoint
+according to the second join, integrating backwards.
+These endpoint expressions are the differences evaluated
+respectively at $v_{jk}$ and $v_{ij}$. Each is the signed
+area determinant of the three points divided, up to sign,
+by a nonzero difference of $A$'s. Thus if one is zero,
+both vanish. If both are positive, they are positive at
+any common $u$ in the open interval. In that case
+\[
+ (A_i-A_j)(v_{jk}-v_{ij})>0,\qquad
+ (A_k-A_j)(v_{ij}-v_{jk})>0 ,
+\]
+so $A_j$ lies strictly between $A_i$ and $A_k$.
+
+It follows that all joins are strict or all are equalities.
+In the first case the $A_i$ have strict monotone order along
+the list of pieces, bounding their number by the number of
+indices. In the second case $L_{ij}\equiv0$ at each joined
+pair in the sense of the rational function on the interval.
+Differentiating $H_j(u,v_{ij})-H_i(u,v_{ij})=0$ gives
+$v_{ij}'=-m H_i(u,v_{ij})$ since $A_j-A_i\ne0$.
+Hence $v_{ij}$ solves both equations. By uniqueness of the
+linear equations and agreement at each join, a single equation
+gives $v,H$ on the entire interval. The argument includes
+one join or no joins.
+\end{proof}
+

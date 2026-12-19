@@ -1,0 +1,81 @@
+\section{Selecting a curve of prices on an open box}\label{app:prices}
+We give the details of the successive limits in
+Proposition~\ref{prop:repeat}. First we separate the prices at
+different positions. After the stopping depth has been chosen
+we need a single curve that retains the strict inequalities
+for an open set of independent price factors.
+
+\subsection{Products within a list}
+At depth $\ell$ we number the groups by $0\le g<B$.
+We multiply the prices in group $g$ by $h_\ell^{-g}$. Within
+this group count each child list as one unit and each designated
+position as one unit, in order starting at $j=0$.
+Give unit $j$ the additional factor
+\[
+ (4K H_{\ell+1})^j ,
+\]
+where $H_{\ell+1}\ge1$ bounds all the products of factors
+inside the child lists. These bounds can be defined from the
+bottom by $H_{n_0+1}=1$ and
+\[
+ H_\ell=h_\ell^{-(B-1)}(4K H_{\ell+1})^{2 B n_0} H_{\ell+1}.
+\]
+We include the factor $\lbase\theta_k$ at each position $k$. Every factor other than
+$\lbase,\theta_k$ is a positive constant times a monomial
+with nonpositive integer exponents in the $h$'s. In
+\eqref{eq:hier} the ratio of successive prices exceeds $K$
+within and between units and across group boundaries. For the
+last assertion $h_\ell^{-1}$ can dominate any fixed product
+depending on later parameters.
+
+\subsection{Realizing the successive limits}
+On the open box in the proof of Proposition~\ref{prop:repeat}
+we keep the discrete choices fixed. We may prescribe the
+level $\ell$ before substituting powers.
+For a definable condition true eventually in \eqref{eq:hier},
+one can restrict each variable to a positive interval ending
+at zero whose upper bound is a positive definable function of
+the later variables and $\theta$. Indeed work with the
+successive eventual truth sets. On the set where a condition
+is eventually true in a variable, take half the supremum of
+admissible upper bounds below one. This applies to the fixed
+discrete choices and all price inequalities above. The
+upper bounds may be made continuous on smaller open cells.
+Freeze the $h$'s deeper than the chosen depth at suitable
+positive constants, retaining a nonempty open box of $\theta$.
+This is possible from the last variable backwards, shrinking
+that box at each step. At this depth take $h_\ell=s$.
+For the preceding depths in reverse order take sufficiently
+large positive integer powers of $s$. At each step the
+substituted upper bound has a positive Puiseux leading term
+in $s$ with exponent fixed on a smaller open box of $\theta$,
+by Lemma~\ref{lem:parameters}. Work inside this box on a
+smaller closed box with nonempty interior, so that its
+coefficient is bounded below. Thus one choice of power suffices.
+
+Finally take $\lbase=s^L$ with $L$ a sufficiently large
+positive integer. In addition to the preceding conditions
+impose
+\[
+ |P|+e_{\lbase}(P)/\lbase+\max_k\Lambda_k/d<s .
+\]
+This is possible by the first limit of \eqref{eq:hier},
+since $s$ itself is one of the later variables. The same
+choice of a large power on an open box applies. This gives the monomials in \eqref{eq:rates}, since the powers
+$\varpi_k$ of $s^{-1}$ in the multipliers are nonnegative
+integers already fixed before choosing $L$. Enlarge $L$ to
+exceed $2\max\varpi_k$. The successive price inequalities imply
+that the $\varpi_k$ are nondecreasing along each word.
+
+Apply Lemma~\ref{lem:parameters} once more, this time with
+variable $s$, to all the selected points, times and terminal
+covectors. On a smaller open box they have locally convergent
+Puiseux expansions with analytic coefficients and fixed orders
+for the nonzero components. Each factor left after taking out $s^{-\varpi_k}$ is
+$\rho_k=c_k\theta_k$ with $c_k\ge1$ constant, so these coordinates
+still vary independently. In particular $u_k$ in the proof of
+Proposition~\ref{prop:repeat}(1) stays positive on a smaller
+closed box for small $s$. Thus $\partial t_k/t_k\to\nu_k/L$
+and $\partial_{\rho_j}t_k/t_k=(\partial_{\rho_j}u_k)/u_k$
+is bounded there. At an identically empty position all the
+derivatives vanish.

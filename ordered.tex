@@ -1,0 +1,177 @@
+\section{Directions and higher derivatives on an interval}\label{sec:ordered}
+
+To use the bracket signs of Section~\ref{sec:variations}
+over many switches, we need estimates between switches.
+We will follow finite lists of Lie brackets with a common
+field. Their pairings with the transported covector form
+chains in which differentiation gives a nonnegative multiple
+of the next member plus errors. Here we establish two facts
+about such chains. The first bounds changes of direction even
+when the first vector may approach zero. The second bounds
+higher members on an interval using only the first member
+and integrated errors.
+
+All functions in this section may depend on a parameter
+tending to zero, as may the compact time interval $I$. The
+dimensions and number of levels are fixed. For a nonzero
+vector $v$ its direction is $v/|v|$, using chordal distance
+on the unit sphere.
+
+\subsection{Changes of direction}
+For absolutely continuous vectors $Z_1,\ldots,Z_d$ put
+$Y_j=(Z_1,\ldots,Z_j)$. Let $Q\ge0$ be nondecreasing, possibly
+with jumps. Suppose that almost everywhere
+\begin{equation}\label{eq:chain}
+ \begin{split}
+ |\dot Z_j-\alpha\,\iota_j Z_{j+1}|
+        &\le \beta |Y_j|+\gamma Q\qquad (j<d),\\
+ |\dot Z_d|&\le \beta |Y_d|+\gamma Q ,
+ \end{split}
+\end{equation}
+where $\iota_j$ are fixed linear isometries into the preceding
+spaces and $\alpha,\beta,\gamma$ are nonnegative integrable
+functions.
+
+\begin{lemma}\label{lem:dir}
+Suppose $\int_I\alpha=O(1)$ and
+$\int_I(\beta+\gamma)=o(1)$. Given $\delta,\epsilon>0$,
+there is a partition into at most $N(d,\delta)$ subintervals
+such that on each of them the following properties hold.
+\begin{enumerate}
+\item The directions of $Z_1$ at the points where
+$|Z_1|\ge\epsilon Q$, $Z_1\ne0$, have diameter less than $\delta$.
+\item With $M=|Z_1|$, one of the following estimates holds
+for all $u\le v$ in the subinterval. We have
+\begin{equation}\label{eq:quasi}
+ M(u)\le2 M(v)+o(1)Q(v)
+ \quad\text{or}\quad
+ M(v)\le2 M(u)+o(1)Q(v).
+\end{equation}
+\end{enumerate}
+The small errors are uniform within the partition. If only
+$\int_I\gamma=O(1)$, the assertion holds with $Q$ replaced
+by $D Q$ where $D\to\infty$ can be chosen arbitrarily slowly.
+\end{lemma}
+
+\begin{proof}
+We can first assume $\int_I\alpha=o(1)$.
+Indeed in the case of bounded $\int\gamma$ divide $\gamma$
+by $D$ and multiply $Q$ by $D$. Once $\int(\beta+\gamma)=o(1)$,
+replace $Z_j$ by $L^{j-1} Z_j$, with $L\to\infty$ so slowly that
+$L^d\int(\beta+\gamma)=o(1)$. This leaves $Z_1$ unchanged.
+The new shift coefficient is $\alpha/L$ and the two error
+coefficients can be multiplied by $L^d$.
+
+We prove the assertions for $Y_j$ in descending order of
+$j$, using a smaller direction diameter at the preceding
+induction step. For $Y_d$ the derivative has norm at most
+$C(\alpha+\beta)|Y_d|+C\gamma Q$. Hence for $u\le v$,
+\[
+ |Y_d(v)-Y_d(u)|\le o(1)(|Y_d(u)|+Q(v))
+\]
+by Gronwall's inequality and monotonicity of $Q$. This
+gives both estimates of \eqref{eq:quasi}. At the indicated
+nonzero points one can absorb the error compared with
+$|Y_d(u)|+|Y_d(v)|$, so the directions differ by $o(1)$.
+
+For the induction step use a subinterval where the directions
+of $Y_{j+1}$ at nonzero values of size at least $Q$ have
+diameter less than $\delta'$, with $\delta'$ to be fixed in
+terms of $\delta$. If there are no such points or at one of
+them $|Y_j|\ge|Y_{j+1}|/2$, then
+$|Y_{j+1}|\le C(|Y_j|+Q)$ throughout, provided $\delta'<1/4$.
+We can use the preceding Gronwall argument for $Y_j$ with
+an additional $C\alpha$ in the error coefficients.
+
+In the remaining case the directions of $Z_{j+1}$ on the
+indicated set lie in a cap of diameter at most $C\delta'$.
+Decompose the derivative of $Y_j$ into three terms
+\[
+ \dot Y_j= B Y_j+w+g .
+\]
+Here $g$ is $\alpha\,\iota_j Z_{j+1}$ in the last component
+on the indicated set, and zero elsewhere. The other terms
+can be taken with $\|B\|\le C(\alpha+\beta)$ and
+$|w|\le C(\alpha+\gamma)Q$, by splitting an error vector
+in proportion to the two bounds and using a rank-one map
+on $Y_j$ when it is nonzero. Let $\dot U=B U$ with initial
+matrix the identity at the left endpoint $u_0$. Then
+$U,U^{-1}=I+o(1)$ and
+\[
+ Y_j(t)=U(t)\big(L(t)+v(t)\big),\quad
+ v(t)=\int_{u_0}^t U^{-1}w,\quad \dot L=U^{-1}g .
+\]
+By monotonicity $|v(t)|=o(1)Q(t)$.
+Write $L=x e+y$ with $e$ a unit vector along the cap axis
+in the space of $Y_j$ and $y\perp e$. Thus $x$ is nondecreasing
+and $|\dot y|\le\eta\dot x$, where $\eta$ can be arbitrarily
+small by taking $\delta'$ small. At a point minimizing $|x|$
+let the value of $y$ be $y_0$. Then
+$|y-y_0|\le\eta |x|$. On the two sides of zero in $x$,
+$|xe+y_0|$ is monotone. Where it is nonzero the direction
+of $xe+y_0$ traces an arc of length at most $\pi$, or is
+constant on each side if $y_0=0$. Partition at the two sides
+and by arcs of length less than $\delta/3$.
+
+The error in replacing $Y_j$ by $xe+y_0$ is at most
+$(C\eta+o(1))|xe+y_0|+o(1)Q(t)$. Hence the two conclusions
+follow on the new intervals, with direction error at most
+$C'\eta+o(1)/\epsilon$ at the required points. If $xe+y_0=0$
+that point cannot contribute a direction under the stated
+condition. All estimates extend to closed subintervals in
+the partition. In particular the number of subdivisions
+depends on the required diameter and the number of steps,
+independently of the constants in the hypotheses.
+\end{proof}
+
+\subsection{Reparametrization by integrated speed}
+The next estimate permits an interval on which the shift
+coefficient has very small integral. Assume $\alpha>0$
+almost everywhere and write $A=\int_I\alpha$.
+
+\begin{lemma}\label{lem:polylim}
+Let $0<A\le C$, $d\ge2$. Let absolutely continuous vectors
+of the same dimension satisfy
+\[
+ \dot Z_j=\alpha Z_{j+1}+R_j \quad(1\le j\le d),\qquad
+ Z_{d+1}=0 .
+\]
+Suppose, with $M_j=\sup_I |Z_j|$,
+\begin{equation}\label{eq:interr}
+ \int_I |R_j|\le o(1)\sum_{k\le j}M_k+B
+\end{equation}
+for $B\ge0$. Then
+\begin{enumerate}
+\item $\max_{2\le j\le d} A^{j-1}M_j=O(M_1+B)$.
+\item For scalar $Z_j$, suppose $Q_*>0$, $B=O(AQ_*)$ and
+$|Z_1|=O(A Q_*)$ at both endpoints. If $M_2/Q_*\to\infty$,
+both $\max Z_2/Q_*$ and $-\min Z_2/Q_*$ tend to infinity.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Suppose $N=\max_{j\ge2}A^{j-1} M_j\gg M_1+B$ along
+a subsequence. Use the increasing variable
+$u(t)=A^{-1}\int_{\inf I}^t\alpha$ and the functions
+$W_j(u(t))=A^{j-1} Z_j(t)/N$. By \eqref{eq:interr},
+\[
+ W_j(u)=W_j(0)+\int_0^u W_{j+1}(v)\dd v+o(1)
+\]
+uniformly, with $W_{d+1}=0$. Indeed $A^{j-k}$ is bounded
+for $k\le j$. Take a subsequence on which all initial values
+converge. From the last member downwards the functions converge
+uniformly to polynomials, each the derivative of the preceding
+one. The first polynomial is zero but some higher polynomial
+has supremum norm one. This is impossible.
+
+\noindent(2) Now $N\ge A M_2\gg A Q_*$. Integration of
+the first equation gives $M_1=O(N)$, absorbing the
+$o(1)M_1$ term. The same normalization gives polynomial limits,
+with the first polynomial zero at both ends and some higher
+polynomial nonzero. The first derivative must take both strict
+signs. Thus on this subsequence $Z_2$ has both signs with
+magnitude at least a positive multiple of $N/A\gg Q_*$.
+If either conclusion failed we could have started with a
+subsequence on which that signed maximum divided by $Q_*$
+was bounded.
+\end{proof}

@@ -1,0 +1,118 @@
+\section{Sources for two fast fields}\label{sec:fastpair}
+
+We apply the construction of Appendix~\ref{sec:sources}
+to the fast fields of Section~\ref{sub:fast-pairs}, using the
+coordinates specified there.
+
+\subsection{Independent initial directions}
+In this case the first integrals $a,t$ already provide
+separate monotone coordinates.
+
+\begin{proof}[Proof of Proposition~\ref{prop:independent}]
+Use $t$ as parameter if $a\le t$, interchanging the fields
+and coordinates if $a>t$. Write $a=A(t)$ and $Z=H(t)$.
+The tangent minus $A'E/(Ea)+W/(Wt)$ equals
+$(H'-k)\partial_Z$. Pairing with $n$ gives
+\[
+ (H'-k)n\partial_Z=-A'\frac{nE}{Ea}-\frac{nW}{Wt}>0 .
+\]
+Since $0\le A\le t$ and $k$ is analytic near zero,
+Lemma~\ref{lem:position} applies with $l=0$, $u=2t$,
+$C$ sufficiently large and bounded $k_Z$. Both coordinate
+speeds are bounded below. The motion along \eqref{eq:actual}
+and the final coordinate segment therefore give the assertion.
+At fixed $a,t$ the two height choices have positive derivative
+with respect to each other near zero.
+\end{proof}
+
+\subsection{Parallel initial directions}
+In \eqref{eq:parallel} the two inverse speeds can diverge.
+We track the loss on recovering the first coordinate.
+
+Integrating back to the section gives
+\begin{equation}\label{eq:bc}
+ \begin{split}
+ b&=-t+c x^s/s+O(x^{s+1}+x(|t|+|z|)),\\
+ Z&= z-e x^s/s+O(x^{s+1}+x(|t|+|z|)).
+ \end{split}
+\end{equation}
+The remainders are analytic sums of multiples of $x^{s+1},xt,xz$.
+Indeed the transverse deviations on the orbit from $(x,0,0)$
+are $O(x^s)$ by the integral equation. The general expansion
+then follows by analyticity and the section values.
+
+\begin{proof}[Proof of Proposition~\ref{prop:parallel}]
+First $b+t\sim c x^s/s$ by \eqref{eq:bc} and the height bound,
+so $f>0$ and $Eb>0$. Use $b,t$ as horizontal coordinates.
+We establish the estimates needed in both orders of these
+coordinates, compare heights there, and finally recover $x$.
+
+\smallskip
+\noindent\textbf{Step 1. The two coordinate systems.}
+Let $R=b+t$, $b,t\ge0$ and $|z|\le C_1 R$ for any fixed
+large $C_1$. In the first equation of \eqref{eq:bc} write
+$x=R^{1/s}u$. After division by $R$ it becomes
+$1=c u^s/s+O(R^{1/s})$, analytically in
+$R^{1/s},t/R,z/R,u$ near the compact sets in question. The
+positive branch near $u=(s/c)^{1/s}$ is unique and analytic in
+the scaled variables by the implicit function theorem.
+On this branch
+\begin{equation}\label{eq:bcest}
+ f,\ Eb\asymp R^{d/s},\qquad
+ x_z=O(x^{1-d}),\qquad Z_z\big|_{b,t}=1+O(x).
+\end{equation}
+The derivatives are at fixed $b,t$, using
+$\partial_z b|_{x,t}=O(x)$ and $\partial_x Z=O(x^d)$ at fixed
+$t,z$. We may use either height, since
+$Z/R=z/R-e/c+O(R^{1/s})$ also has an analytic inverse in
+scaled variables.
+
+For $b\le t$ use $t$ as parameter on $0\le b\le 2t$ with
+height $z$. For $t<b$ use $b$ as parameter on $0\le t\le2b$
+with height $Z$. The height equations, respectively, are
+\[
+ dz=K\dd t,\qquad K=g/f,\qquad
+ dZ=\widehat K\dd b,\qquad \widehat K=EZ/Eb .
+\]
+The coefficients equal $e/c$ and $-e/c$, respectively, up to
+$R^{1/s}$ times functions analytic in the scaled variables.
+In particular their height derivatives are $O(R^{-d/s})$.
+These estimates are uniform in any fixed height strip as above,
+with thresholds depending on the strip. In Lemma~\ref{lem:position}
+we can therefore choose $C,K$ to accommodate both equations
+and the tested heights.
+
+\smallskip
+\noindent\textbf{Step 2. The source comparison.}
+Both $t$ and $b$ increase along the arc by their Puiseux leading
+terms. The differential inequality in the second choice is
+$dZ/db>\widehat K$. Indeed in coordinates $(b,t,z)$ we have
+$Z_t+Z_z K=0$ and $Z_b=\widehat K$, and $Z_z>0$.
+In the first choice the required inequality is the hypothesis.
+By \eqref{eq:bcest} the two speeds satisfy the final bound in
+Appendix~\ref{sec:sources} with exponent $d/s<1$. Hence we have
+finitely many source graphs and final segments. At $(b,t)$
+there is a source with height $z_0=H(t)-D$ for some $D>0$,
+using $Z_z>0$ when converting from $Z$. Both heights are
+$O(R)$.
+
+\smallskip
+\noindent\textbf{Step 3. Returning to the original projection.}
+If the actual first coordinate of this source is $x_0$, then
+\[
+ |x_0-x|\le C x^{1-d}D=O(x^2)
+\]
+by \eqref{eq:bcest}. For $x_0\le x$ append an $E$ segment.
+For $x_0>x$ truncate the source at $x$. In the normalized
+variables the first velocity is one on both fields and on all
+convex combinations used. Along a source starting at zero,
+$|y|+|z|=O(x^{d+1})$ by
+$|f|+|g|\le C(x^d+|y|+|z|)$ and Gronwall's inequality.
+The discarded transverse displacement is at most
+$C x^d|x_0-x|=O(xD)$ in each component. This proves
+\eqref{eq:fasttrial}. Every truncation is a point of one of
+the source graphs or a point on an appended flow. Including
+these points and up to two appended flows from the outset
+still gives compact definable sources with the required time
+bounds.
+\end{proof}

@@ -1,0 +1,170 @@
+\section{Coordinates near fast axes}\label{sec:sectors}
+
+After Proposition~\ref{prop:slowblock} we may assume the
+stopping alphabet $I$ contains a fast field. We choose a single
+flow box for a long string of groups, discarding only boundedly
+many groups at crossings.
+
+\subsection{Fixing a reference axis}
+Split the plane about zero into finitely many small closed
+angular sectors. On each, choose a linear functional $\ell$
+of the plane coordinates with
+$|\ell(P)|\gtrsim |P|$ there and with $\ell$ nonzero on
+every fast initial velocity. This is possible locally in
+each radial direction and a finite cover suffices.
+For each fast field $V_i$ take its time flow box
+$(x_i,Y_i,Z_i)$ from the section $\ell(P)=0$, where $Y_i$
+is a plane coordinate on the section and $Z_i$ the original
+height there. Thus
+\[
+ V_i=\partial_{x_i},\qquad dx_i(0)=d\ell/\ell(V_i(0)),
+ \quad dY_i(0)e_z=0,\qquad dZ_i(0)=dz .
+\]
+Here $\ell$ acts on the plane component of $V_i(0)$.
+Along the word within this sector $|x_i|\asymp |P|$
+by \eqref{eq:qsmall}. We consider also the functions
+\begin{equation}\label{eq:sectorlist}
+ Y_i,\qquad Y_i\pm c_{ij}Y_j
+\end{equation}
+with $Y_i$ included for every fast letter and the combinations
+for every ordered pair of distinct fast letters. Choose
+$1<c_{ij}<2$ so that all the plane differentials at zero
+are nonzero. Each of these functions can serve as the second
+coordinate of a plane projection as in
+Proposition~\ref{prop:cross}, by adjoining a suitable linear
+first coordinate. All choices here form a finite list to be
+made before choosing $b$ in Section~\ref{sec:prices}.
+
+Apply Proposition~\ref{prop:cross} to sector boundaries and
+to both half-lines for each zero in \eqref{eq:sectorlist}.
+Discard both incident groups at a boundary point if necessary.
+By \eqref{eq:cuts} we can retain arbitrarily many consecutive
+groups in one sector with all these signs fixed.
+At one point choose $E$ with $|Y_E|$ minimal among the fast
+letters of $I$. The signs remain fixed, hence
+\begin{equation}\label{eq:nearest}
+ 0< |Y_E|\le 2|Y_i|\qquad(i\in I\text{ fast})
+\end{equation}
+throughout. For instance the strict inequality
+$|Y_E|<c_{Ei}|Y_i|$ for $i\ne E$ cannot change without
+crossing one of the listed zero sets.
+
+Write $x=\pm x_E>0$, $y=\pm Y_E>0$, $z=Z_E$ and
+$E=\varepsilon\partial_x$, $\varepsilon=\pm1$.
+We now use $r=x$ and $Y=y$ for the two positive sizes.
+At times we will reflect the $y$ coordinate, retaining $Y$
+for its modulus. In this flow box write
+\begin{equation}\label{eq:ui}
+ V_i=(u_i,f_i,g_i),\qquad
+ h_i=\ord_x (f_i(x,0,0),g_i(x,0,0)).
+\end{equation}
+Use the minimum of the two orders, with value $\infty$
+when both vanish identically. Then $h_E=\infty$, every fast
+letter has $u_i(0)\ne0$, and when $h_i<\infty$,
+$f_i(x,0,0)\sim c_i x^{h_i}$, $c_i\ne0$, by the initial
+shear. We use $r^\infty=0$ for $0<r<1$.
+
+\subsection{The transverse size at an active fast field}
+We give a lower bound more precise than \eqref{eq:cross}.
+Use $\partial$ in \eqref{eq:rates}, or its multiple for
+a group. At every definably selected point of an active fast
+segment with letter $i$ and price $\Lambda$, including its
+endpoints, we have
+\begin{equation}\label{eq:axisdet}
+ \begin{split}
+ |Y_i|&\asymp Y+r^{h_i+1},\qquad r\Lambda\lesssim |Y_i|,\\
+ |z|&\le C(Y+r^{h_i+1})+o(\lbase),\\
+ |\det(\partial(x,y),(u_i,f_i))|&\gtrsim Y+r^{h_i+1}.
+ \end{split}
+\end{equation}
+Here $\lbase=s^L$ is the base price, at most $\Lambda$.
+
+To prove this first use the lift of the selected point and
+the flow box of $i$ itself. By \eqref{eq:fastangle} and
+\eqref{eq:largetrans}, $|\partial Y_i(\widetilde q)|$
+is bounded below by a positive multiple of $r\Lambda$.
+By Puiseux leading terms it is comparable to
+$|Y_i(\widetilde q)|$. The change in $Y_i$ from the lift
+back to the actual arc is $o(r\lbase)$ by $dY_i(0)e_z=0$
+and \eqref{eq:h}. Also $|Z_i|\le C |Y_i|+o(\lbase)$.
+The determinant in the $E$ projection on the lifted arc
+has magnitude comparable to that in the $i$ projection
+by the comparison after \eqref{eq:largetrans}. The error on
+returning to the actual arc is $o(r\lbase)$ by
+Section~\ref{sec:orientation}. Thus it remains to compare
+$|Y_i|$ with $Y+r^{h_i+1}$.
+
+In the $E$ box the $i$-axis has transverse coordinates of
+size $O(r^{h_i+1})$. Its second coordinate has first term
+$c_i r^{h_i+1}/((h_i+1)u_i(0))$ for finite $h_i$.
+When $Y=o(r^{h_i+1})$ this term gives the lower bound for
+$|Y_i|$. Otherwise \eqref{eq:nearest} suffices.
+Appendix~\ref{sub:axiscompare} gives the Taylor estimates,
+including the case of coincident axes.
+
+\subsection{A finite choice of exponents}
+Fix a finite list of positive rational numbers $\nu$
+containing one and all finite positive $h_i,h_i+1$.
+Include at this stage the finitely many exponents specified in Section~\ref{sub:monomials}. These compare powers
+in the analytic fields in every candidate coordinate chart,
+including the charts for individual radial fields. Only the
+fields, signs and possible subsets of the finite alphabet
+enter their choice. For each $\nu$
+the extended limits of $Y/r^\nu$ at definable points are
+ordered monotonically along the path. In fact the arc
+$Y=c r^\nu$ has strictly positive outward first component
+of its tangent. By Proposition~\ref{prop:cross} it can be
+crossed only in one direction, the same for every $c>0$
+at sufficiently small parameter depending on $c$. A pair
+of limits in the wrong strict order is excluded by choosing
+a single constant strictly between them.
+
+Thus we may partition according to the three possible
+types of limit for each exponent, namely zero, finite positive
+and infinite. There are only boundedly many divisions, since
+the list is fixed. If the two ends of a segment have the
+same type, every definably selected point between them
+has that type. On discarding groups containing boundaries
+between types, we may therefore retain arbitrarily many
+successive whole groups with the same types throughout.
+Suprema or infima over this fixed subword can be selected
+definably, so the corresponding estimates are uniform.
+
+If some $Y/r^\nu$ has finite positive limit, then $r$ has
+one common order on this subword, as does $Y$. Indeed, on
+a slow segment the space norm changes by only a factor
+$1+o(1)$ and is comparable to $r$. On a fast segment the
+first integral $Y_i$ is constant. By \eqref{eq:axisdet}
+its modulus is comparable to $r^\nu+r^{h_i+1}$, which
+determines the order of $r$. The conclusion follows along
+the finitely many segments. In this case $\nu\ge1$ since
+$Y=O(r)$.
+
+\subsection{Order of the cases}\label{sub:branches}
+After the all-slow case of Proposition~\ref{prop:slowblock}
+and the divisions just made, we first test whether
+\begin{equation}\label{eq:long}
+ r^{h_i+1}=o(Y)\quad(i\text{ fast}),\qquad
+ r^{h_i}=O(Y)\quad(i\text{ slow}).
+\end{equation}
+We apply \eqref{eq:cuts} at two levels. The following
+alternatives specify whether a bound counts whole groups
+or cycles within one group.
+\begin{enumerate}
+\item If \eqref{eq:long} holds, Proposition~\ref{prop:long}
+bounds the cycles within a group, even if $r$ changes order.
+\item If \eqref{eq:long} fails and some $Y/r^\nu$ has a finite
+positive limit, Proposition~\ref{prop:comparable} bounds
+the number of whole groups with sufficiently many cycles.
+Inside that proof, Proposition~\ref{prop:box} applies when
+relative displacements and the scaled total time are small.
+It excludes a group of zero limiting angular increment.
+\item If \eqref{eq:long} fails and every listed ratio tends to
+zero or infinity, the motions separate into the three classes
+of \eqref{eq:HVS}. Lemma~\ref{lem:zeroheight} treats vanishing
+height terms. For a nonzero leading term,
+Sections~\ref{sec:outward} and~\ref{sec:inward}--\ref{sec:sorting}
+treat increasing and decreasing radius separately. The
+exclusions now count cycles in one group, apart from a
+bounded loss of whole groups at \eqref{eq:ptable}.
+\end{enumerate}

@@ -1,0 +1,270 @@
+\section{Finding the initial heights on the cut}\label{sec:heights}
+To prove Proposition~\ref{prop:ray}, fix the tests of
+Definition~\ref{def:tests} under \eqref{eq:noaxis}. We first
+compare radii whose relative difference is large compared
+with the time, then bound the gain per unit time for nearby radii.
+
+\subsection{Directions of travel on Puiseux germs}
+For $R=r>0$ and smaller radius $sr$ with $0\le s<1$ set
+\[
+ Q_F(r,s)=\frac{F(r)-F(sr)}{1-s},\qquad
+ \psi_k(s)=\frac{1-s^k}{1-s},\qquad \psi_k(1)=k .
+\]
+We extend $Q_F$ to $s=1$ by $rF'(r)$. For $k>0$,
+$\min(1,k)\le\psi_k\le\max(1,k)$. A leading term $c r^k$ of $F$
+gives
+\begin{equation}\label{eq:qlead}
+ Q_F(r,s)=c r^k\psi_k(s)+o(r^k)
+\end{equation}
+uniformly in $s$, by using the derivative for $s\ge1/2$.
+For $k\ge1$ the functions $\psi_k$ are Lipschitz with constant
+at most $C(1+k)^2$, by the difference quotient or its integral
+representation on $s\ge1/2$.
+
+\begin{definition}\label{def:classes}
+Call $F$ \emph{upper} if there are tests with $p=sr,\ q=r$,
+$J>0$, and
+\begin{equation}\label{eq:rapid}
+ 0<r<\eps,\qquad \tau\le\eps(1-s)
+\end{equation}
+for arbitrarily small $\eps>0$. Call it \emph{lower} if the same
+holds with $p=r,\ q=sr$. Call a germ in neither class neutral.
+\end{definition}
+
+The next lemma expresses both conditions using a single height as
+argument, even when tests are computed from the smaller radius.
+
+\begin{lemma}\label{lem:thresholds}
+There are bounded definable functions $T_\eps(r,s,z)$ and
+$S_\eps(r,s,z)$ on the ranges $0<r<\eps$, $0\le s<1$ and a fixed
+small interval in $z$, with Lipschitz constants in $z$ bounded by
+$C\eps$. As $\eps$ increases, $T_\eps$ is nonincreasing and
+$S_\eps$ nondecreasing. Subject to \eqref{eq:rapid}, existence
+of a test of positive gain at these two radii is equivalent to
+\begin{align}
+ Q_F(r,s)&>T_\eps(r,s,F(r)) &&\text{outward},\label{eq:Tout}\\
+ Q_F(r,s)&<S_\eps(r,s,F(r)) &&\text{inward}.\label{eq:Sin}
+\end{align}
+An upper germ satisfies \eqref{eq:Tout} for some $s$ at every
+sufficiently small $r$ for each fixed small $\eps$. The analogous
+assertion holds for a lower germ.
+\end{lemma}
+
+In \eqref{eq:gain} the dependence on the initial height
+after subtracting its identity contribution has Lipschitz
+constant $O(\tau)$. Hence division by $1-s$ costs only
+$O(\eps)$ in \eqref{eq:rapid}. For tests starting at the
+smaller radius one solves the contraction \eqref{eq:qcontract}
+to use the height at $r$ alone. Appendix~\ref{app:classes}
+gives the proof and the following consequences for the
+eventual order of germs.
+
+\begin{lemma}\label{lem:marked}
+For each upper germ $U$ there are compensated paths from zero to
+$(P_r,U(r))$ for all small $r>0$, with duration and mass bounded
+above by $C r^a$ and mass at least $c r^b$ for some $a,b>0$.
+Lower germs give such paths back to zero. The two classes are
+disjoint. The upper class is upward closed and the lower class
+downward closed. Membership in either class persists under
+changes of sufficiently high order. For some rational $\beta>1$
+the germs $r^\beta,-r^\beta$ are upper and lower, respectively.
+\end{lemma}
+
+Along an upper test chosen definably,
+$1-s\asymp r^\alpha$ and $\tau=O(r^\gamma)$ with
+$\gamma>\alpha\ge0$. Iterating towards zero gives a total
+time bounded by $C\int_0^r v^{\gamma-\alpha-1}\dd v$.
+The gain on the outermost step gives a power lower bound on the mass.
+An upper and a lower test at the same germ would thus give
+a return forbidden by Lemma~\ref{lem:prohibit}.
+
+\subsection{Gain per unit time at a neutral germ}
+Here we drop the restriction on $\tau/(1-s)$.
+We show that one neutral germ suffices for the entire comparison.
+
+\begin{lemma}\label{lem:neutral}
+If there is a neutral germ, Proposition~\ref{prop:ray} holds.
+\end{lemma}
+
+The proof in Appendix~\ref{app:classes} considers the supremum
+of $J_+/\tau$ at comparable radii in \eqref{eq:rate}. If it
+vanishes, we have the single height. Otherwise let $h$ be
+its order. An interval of neutral coefficients of $r^h$
+gives \eqref{eq:neutral}, since changing the coefficient
+changes the gain by $O(\tau R^h)$. If there were only one
+such coefficient, one could bracket the neutral germ by
+upper and lower germs differing by $O(r^{h+\delta})$ for
+some $\delta>0$. Repeated tests at comparable radii give
+mass at least $c r^{h+\gamma+l}$ in time $O(r^l)$ with
+$0<\gamma+l<\delta$ and $l>0$. The two bracketing paths
+would close this return with error negligible compared to
+the mass.
+
+\subsection{Contact and the limiting series}\label{sub:contact-step}
+Suppose there is no neutral germ. For lower $D$ and upper
+$U$ the order of contact is $\ord(U-D)$, since $D<U$ by
+Lemma~\ref{lem:marked}. The thresholds
+\eqref{eq:Tout}--\eqref{eq:Sin} have the following consequence.
+
+\begin{proposition}\label{prop:cut}
+If every Puiseux germ tending to zero is upper or lower,
+the contact orders of pairs $D,U$ with $D$ lower and $U$
+upper are unbounded. The common truncations of pairs with
+arbitrarily high contact determine a formal sum $H$ with rational
+exponents at least $\beta$ and only finitely many terms below
+each bound. No Puiseux germ has all these truncations.
+\end{proposition}
+
+To see why moving ratios matter, suppose the supremum of the
+contact orders is finite, say $\lambda$. By
+Lemma~\ref{lem:accum} the common terms $c_jr^{k_j}$ have
+exponents $k_j$ increasing to $\lambda$. At a fixed ratio $s_0$ the
+coefficient at a suitable $k_j$ outside the denominator
+lattice of the prepared functions differs by
+$c_j(\psi_{k_j}(s_0)-\alpha)$, with $|\alpha|\le 1/4$.
+This is nonzero since $k_j>1$. Lemma~\ref{lem:fixedratio}
+gives a bound below $\lambda$ on the possible order of
+agreement. The ratio in a test, however, can move with $r$.
+
+The proof in Appendix~\ref{sec:cut} first confines the
+near-equality set \eqref{eq:ratioset} to finitely many components
+with $|s-s_j(\eps)|=O_\eps(r^\delta)$, $\delta>0$ independent
+of $\eps$. Choose a lower germ $D_b$ in a pair of contact
+$k_b>\lambda-\delta$. For a lower germ $D$ strictly inside
+that pair, replacing $s$ by $s_j(\eps)$ in the secant of
+$D-D_b$ costs $O_\eps(r^{k_b+\delta})$. We can therefore
+apply Lemma~\ref{lem:fixedratio} a second time, now to the
+infimum of $T_\eps-Q_{D_b}$ on each component. This rules
+out the finite supremum.
+
+We use $H$ through its finite truncations
+$P_N=\sum_{\sigma\le N}H_\sigma r^\sigma$.
+An approximant through $N$ means a Puiseux germ $P$ with
+$P-P_N=o(r^N)$. In particular we can choose pairs $D_N,U_N$
+of such approximants by Proposition~\ref{prop:cut}.
+
+For a fixed definable family, the orders of its nonzero
+leading terms on sufficiently narrow bands have a common
+upper bound, independent of the precision.
+
+\begin{lemma}\label{lem:band}
+Let $A(r,\eta,z)$ be definable, with $\eta>0$ a scalar parameter.
+For some integer $N_0$, for every integer $N\ge N_0$ and every
+sufficiently small fixed $\eta$, on
+\begin{equation}\label{eq:band}
+ 0<r<r_0(\eta,N),\qquad z=P_N(r)+r^N w,\quad |w|\le2 ,
+\end{equation}
+the function either vanishes identically or has leading term
+$c_\eta r^{a_\eta}$ with relative error $o(1)$ uniform in $w$,
+where $c_\eta\ne0$ and $a_\eta\le N_0$. Domains can be treated
+by adjoining their indicator functions. With the parameter fixed
+or absent, after $r=t^d$ the expression on this band is
+$t^{-m}G(t,w)$ near $(0,0)$ with $G$ analytic and integers
+$d>0$, $m\ge0$.
+\end{lemma}
+
+We say a sequence of errors indexed by $N$ is of arbitrarily
+high order, written $\high$, if for every $j>0$ the errors
+are $O_N(r^j)$ for all sufficiently large $N$. Here $r$ tends
+to zero at each fixed $N$ first. We use the same convention on
+subsequences tending to infinity. For definable errors, derivatives
+of any fixed order are still $\high$ by \eqref{eq:euler}.
+The convention is invariant under a definable reparametrization
+by a positive $s$ satisfying
+\begin{equation}\label{eq:comppowers}
+ c_N r^A\le s\le C_N r^{1/A}
+\end{equation}
+with $A\ge1$ fixed. We will obtain a single slope function valid at
+every precision, which the next lemma rules out.
+
+\begin{lemma}\label{lem:regODE}
+Let $A(r,z)$ be bounded and definable on an open band
+\eqref{eq:band} with Lipschitz constant in $z$ at most $C/r$.
+There cannot be a sequence of approximants $P$ of increasing
+precision to $H$ satisfying
+\begin{equation}\label{eq:regerr}
+ P'(r)-A(r,P(r))=\high .
+\end{equation}
+\end{lemma}
+
+Both lemmas are proved in Appendix~\ref{sec:cut}. For
+Lemma~\ref{lem:band} any preparation center in $z$ must
+separate from $H$ by a bounded order. Otherwise the common
+denominator and the common interval of analyticity in
+Lemma~\ref{lem:parameters} would give a convergent Puiseux
+germ realizing all the truncations. For Lemma~\ref{lem:regODE}
+the change $t=r^N$, $v=z-P_N$ with $N>2C+2$ sufficiently
+large reduces the Lipschitz bound to $C/(Nt)$. We apply
+Lemma~\ref{lem:singular} once and then compare that solution
+with increasingly precise approximants. The initial error at $s$ contributes at most
+$(r/s)^C O(s^N)$, which tends to zero as $s\downarrow0$.
+
+\subsection{Obtaining a return through the opposite half of the section}
+We need a return with a second crossing of $x=0$ so that
+two independent perturbations of its endpoint will be available.
+In the family \eqref{eq:profiles} allow the coefficient
+$\rho^2|Q|$ to vary independently as $b^2$ and allow a cut or
+reversal of a profile. The enlarged parameter boxes are fixed
+as in Appendix~\ref{sec:precision}. With the number of pieces
+bounded, these are still analytic flows of nonnegative
+combinations. The following consequence of high contact is the
+geometric input for the slope equation.
+
+\begin{proposition}\label{prop:nearloop}
+For arbitrarily high precision $N$ and every sufficiently small
+$v>0$, there is an enlarged word starting at $(0,v,U_N(v))$,
+with a fixed bound $L_0$ on its number of pieces, whose path
+meets $x=0,\ y\le0$ and whose endpoint differs from its starting
+point by $\high$ in $v$. Its total duration parameters tend to
+zero at each fixed $N$. For every extra piece the free coefficient
+$b^2$ replacing $\rho^2|Q|$ can be required to satisfy
+\begin{equation}\label{eq:slowcenter}
+ b^2\le C |Q_{\rm start}|
+\end{equation}
+for a common constant $C$.
+\end{proposition}
+
+We describe the proof in Appendices~\ref{sec:precision}--\ref{sec:winding}.
+For upper $U$ and lower $D$, joining the paths of
+Lemma~\ref{lem:marked} to any enlarged word from $(P_r,U(r))$
+gives the comparison
+\eqref{eq:compare}, namely $Z+a_0|P-P_s|\ge D(s)$ at its
+endpoint for every fixed $a_0>0$ and sufficiently small data.
+A strict reverse inequality would allow a positive final
+increment and contradict Lemma~\ref{lem:prohibit}.
+A path starting at zero stays separated from the formal
+height by a fixed power, by Lemma~\ref{lem:band} and
+\eqref{eq:directgap}.
+
+For a pair $D_N,U_N$ take an outward test ending at radius
+$r$ on $U_N$ and an inward test starting at $r$ on $D_N$.
+The only downward adjustment needed to join them is
+$O_N(r^N)$. The added mass is then $O_N(r^N)$ along
+\eqref{eq:scales}, and this bound extends to the definable
+parts. If a plane position were too close to zero compared
+with the largest ray radius $m$, replaying the finite path
+from zero to the point of radius $m$ would violate
+\eqref{eq:directgap}. In particular \eqref{eq:awayzero} gives
+$|P|\ge m^A$ for one $A$ independent of $N$. This allows
+the changes of parameter in \eqref{eq:comppowers}.
+
+Lemmas~\ref{lem:pairgap} and~\ref{lem:variation} give a fixed
+power lower bound on each relative step (Lemma~\ref{lem:step}).
+Lemma~\ref{lem:overlap} excludes a projected overlap of fast
+pieces on different axes if the overlap length and the time
+margins on the second piece have fixed power lower bounds
+and the parameters satisfy \eqref{eq:comppowers}. Otherwise
+\eqref{eq:critical} would hold to arbitrarily high order. At
+fixed entrance radius the critical values lie on finitely many
+Puiseux germs, none agreeing with $H$ to all orders.
+
+Cutting the plane at the ray, Lemma~\ref{lem:windtypes}
+and the step bound give two arcs joining opposite sides
+in the same direction, one increasing and one decreasing
+the endpoint radius. Their endpoint order reverses, so they
+intersect. At the intersection the two heights agree up to
+$\high$. Rejoining there gives a return of winding number
+of absolute value one. By \eqref{eq:awayzero} removing the
+small jumps preserves a visit to the opposite half of the
+section. The bound \eqref{eq:slowcenter} survives the cuts
+by \eqref{eq:mixedbounds}.

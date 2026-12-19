@@ -1,0 +1,159 @@
+\section{Comparisons on a transverse ray}\label{sec:ray}
+
+We seek heights along a plane arc such that short returns to
+the arc cannot lower the height appreciably relative to the
+prescribed values. Charging for time will then exclude these
+returns from minimizing paths.
+
+We call a field \emph{fast} if it is nonzero at zero and \emph{slow}
+if it vanishes there. Its axis, in the fast case, is the germ of
+the unoriented space orbit through zero. If two fast vertex fields
+have opposite initial directions and the same axis, a half of this
+axis can be traversed both ways. For now suppose
+\begin{equation}\label{eq:noaxis}
+ \text{fast vertex fields of opposite initial directions
+ have distinct axes}.
+\end{equation}
+Take linear coordinates $(x,y)$ in the plane so that $x=0$ is
+transverse to all fast vertex fields at zero. There are two more
+genericity requirements on this line. For each pair $V_i,V_j$ of
+fast fields we consider the functions
+\begin{equation}\label{eq:generic}
+ V_i\wedge V_j,\qquad \det(V_i,V_j,[V_i,V_j]).
+\end{equation}
+Whenever one of them is a nonzero germ, its restriction to the
+plane $x=0$ in space must be a nonzero germ. To see that this
+is possible, take a nonzero scalar component, one nonzero coefficient
+in its expansion in $z$, and the lowest homogeneous part of that
+coefficient in the horizontal variables. Only finitely many
+directions are excluded. The ray will be $x=0,\ y=r>0$, with
+horizontal position denoted by $P_r=(0,r)$.
+
+\subsection{Finite-dimensional families of tests}
+We fix the types and number of pieces, allowing continuous
+parameters on compact sets. The tests include short comparisons
+involving slow fields. They also apply to opposite fields
+sharing an axis.
+
+A nonnegative combination of vertex fields, with bounded
+coefficients, is allowed at the cost of a bounded change in
+duration. Indeed we use the sum of the coefficients as time
+density, omitting intervals of zero motion. This follows also by
+factoring the absolutely continuous path through the nondecreasing
+integral of the density. We use this convention for positive
+analytic multiples and for analytic fields given by fixed convex
+combinations. All such choices below are from finite lists.
+
+\begin{definition}\label{def:tests}
+Choose a positive number $a$ and a finite bound on the number of
+pieces. The following data specify a family of tests.
+\begin{enumerate}
+\item For each time direction take a compact definable set of
+pairs $(q,h)$ with $h\ge0$, including $(0,0)$. Each $q$ can be
+reached from zero in that direction in time at most $C h$.
+In reverse time we negate height. These sets are called the
+\emph{sources}. They are restricted as needed by upper bounds
+on $h$.
+\item Ordinary pieces are flows of vertex fields for nonnegative
+times. Extra pieces, if used, have on $0\le u\le1$ the form
+\begin{equation}\label{eq:profiles}
+ \frac{dq}{du}=l\left(
+ \sum_j B_j(\xi,u)^2 W_j(q)
+ +\rho^2 |Q|\sum_i A_i(\xi,u)^2 E_i(q)\right).
+\end{equation}
+Here $Q$ is the state at the start of the piece, $l\ge0$ its
+duration parameter, $|\rho|\le1$ and $\xi$ belongs to a compact
+box. The $W_j$ are slow and the $E_i$ fast, chosen as above.
+The functions $A_i,B_j$ are analytic on a neighborhood of the
+parameter box times $[0,1]$. There are finitely many such
+formulas. We include the ordinary flow of any slow field on the
+list by a constant profile. The prescribed fields and profiles
+can be used in reverse time with height negated, also with
+profile parameter $1-u$.
+\item Jumps $(v,d)$ with $d\ge a|v|$ are allowed. The sum of
+ordinary times, duration parameters $l$, jump norms and source
+bounds $h$ used in a test is denoted by $\tau$. A final increment
+described below is excluded from this sum.
+\end{enumerate}
+The lists include empty words and zero durations. We take the
+bound on the number of pieces at least as large as required for
+the horizontal corrections in Proposition~\ref{prop:half}(1),
+in either time direction.
+\end{definition}
+
+Let $F(r)$ be a Puiseux germ tending to zero, with $F(0)=0$.
+A test from radius $p$ to radius $q$ starts at $(P_p,F(p))$
+and has target $(P_q,F(q))$. At a zero radius one may substitute
+a source. At a zero final radius the target is the initial state
+of the corresponding return to zero, with the sign of height
+restored. We allow either direction of computation. In a reverse
+calculation the two radii are exchanged, $F$ is replaced by
+$-F$, and all the rules are applied in the reversed system.
+The symbols $p,q$ always refer to the original order. If in
+the chosen calculation the endpoint before final correction is
+$(P,Z)$ and the target is $(P_*,Z_*)$, define
+\begin{equation}\label{eq:gain}
+ J=Z_*-Z-a|P-P_*|,\qquad R=\max(p,q).
+\end{equation}
+Whenever $J>0$, the test gives a path joining the required points
+exactly with positive increments, including $J$ units of extra
+height after paying for the horizontal correction. In original
+time the same is true of a test computed in reverse order.
+
+Here and below all times are bounded by sufficiently small
+constants. In \eqref{eq:profiles} one has
+\begin{equation}\label{eq:mixedbounds}
+ |q(u)-Q|\le C l |Q|,\qquad |q'(u)|\le C l |q(u)|.
+\end{equation}
+The endpoint as a function of $Q$ is the identity plus a function
+of Lipschitz constant $O(l)$. Indeed one can first replace
+$\rho^2|Q|$ by an independent coefficient $b^2$. The resulting
+map is analytic, and its derivative with respect to the coefficient
+is $O(l)$. Substitution preserves the stated estimate since
+$Q\mapsto |Q|$ is Lipschitz. This proves definability of all
+finite tests, including points inside each piece.
+Upon reversal of an already specified path we keep the value
+of the coefficient and reverse the profile. This gives an
+admissible motion after a change of time. Its stored coefficient
+need not satisfy the same cap at the new initial state.
+
+We first dispose of tests whose two ends are sources, including
+the case of opposite fields sharing an axis.
+\begin{equation}\label{eq:two-sources}
+ p=q=0,\quad \tau\ \text{sufficiently small}
+          \quad\Longrightarrow\quad J\le0 .
+\end{equation}
+Otherwise we can choose a test with $J>0$ definably for each
+small upper bound $r$ on $\tau$. The gain has a positive power
+lower bound. Joining the two source paths gives a compensated
+return of duration $O(r)$ with no error. Its mass is at least
+$J$ and is $O(r)$ by the height equation. Taking $r=r_n$
+contradicts Lemma~\ref{lem:prohibit}.
+
+For tests involving a positive radius we seek either a single
+height with no gain or a range of heights with controlled gain
+per unit time.
+
+\begin{proposition}\label{prop:ray}
+Under the hypotheses of Proposition~\ref{prop:graphs},
+assume \eqref{eq:noaxis}. For any fixed data in
+Definition~\ref{def:tests}, on sufficiently small ranges of
+$R,\tau$ one of the following holds.
+\begin{enumerate}
+\item There is a Puiseux germ $F=o(r)$ for which all tests have
+$J\le0$.
+\item There are a Puiseux germ $F=o(r)$, a rational $h>1$ and
+$d>0$ such that for every $F_\theta=F+\theta r^h$,
+$0\le\theta\le d$, every test with $J>0$ satisfies
+\begin{equation}\label{eq:neutral}
+ p,q>0,\qquad |p-q|\le C\tau R,\qquad J\le C\tau R^h .
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+The factor $\tau$ in \eqref{eq:neutral} allows comparison
+with the charge saved by deleting a prefix, even when that
+prefix is extremely short. We use the proposition first in
+Section~\ref{sec:prices} and prove it in
+Sections~\ref{sec:heights} and~\ref{sec:loops}, with the detailed estimates in
+Appendices~\ref{app:classes}--\ref{app:loopdiff}.

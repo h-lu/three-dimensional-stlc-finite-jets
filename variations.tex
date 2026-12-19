@@ -1,0 +1,297 @@
+\section{Second variation and independent prices}\label{sec:variations}
+
+Independent prices give a lower bound for the duration
+Hessian in terms of a projection of the duration variation.
+The projection loses at most seven dimensions among the
+selected coordinates. Comparing this bound with an upper
+bound from Lie brackets will limit the number of exceptional
+switches.
+
+In this section omit all empty positions. Use $i=1,\ldots,N$
+for actual segments, with $V_i$ the field at that position,
+$q_i,p_i$ the state and covector at its end, and $q_0$ the
+initial point. We use \eqref{eq:rates}, allowing also $\partial$
+multiplied by a fixed positive factor. Then all $\kappa_i$ in
+the formulas are multiplied by the same factor, and are still
+bounded above and below by positive constants. For example
+in a group of common price scale $\lambda_*=s^{L-\varpi_*}$ one
+can use $\partial=s(d/ds)/(L-\varpi_*)$ and have $\kappa_i=1$
+within the group.
+
+\subsection{A lower bound on selected coordinates}
+Let $\Phi(q_0,t)$ denote the terminal state of the full word,
+$t$ the vector of positive durations. Set
+\begin{equation}\label{eq:HC}
+ H=D_t^2[p_f\Phi(q_0,t)],\qquad
+ \mathcal K=\ker(D_t\Phi)_{\hor}.
+\end{equation}
+With $p_f,q_0$ fixed and $\mathcal L=(D_t\Phi)_{\hor}$,
+the duration Hessian in \eqref{eq:moving} at the minimum is
+\[
+ H-\mathcal L^{\mathsf T}D^2U_{\lbase}(P)\mathcal L .
+\]
+It is positive semidefinite, since the durations retained here
+are strictly positive. Thus $H$ is nonnegative on $\mathcal K$.
+
+\begin{lemma}\label{lem:subh}
+Let $\mathcal J$ be any nonempty set of positions within one
+group with common price scale $\lambda_*$. There is a subspace
+$G\subset\R^{\mathcal J}$ of codimension at most seven such
+that for all $v\in\mathcal K$,
+\begin{equation}\label{eq:subh}
+ H(v,v)\ge \frac{c\lambda_*}{\max_{i\in\mathcal J} t_i}
+        |\operatorname{proj}_G v_{\mathcal J}|^2 .
+\end{equation}
+The subspace may depend on $s$, but $c>0$ does not.
+\end{lemma}
+
+\begin{proof}
+Along the selections of Section~\ref{sec:positions}
+we differentiate the stationarity equations
+\[
+ (D_t\Phi)^{\mathsf T}p_f^{\mathsf T}=-(\Lambda_i)_i
+\]
+with respect to $\rho_j=\Lambda_j/\lambda_*$ for $j\in\mathcal J$.
+The open box in Proposition~\ref{prop:repeat} allows us to
+fix $s$ and all other multipliers.
+For $A=D_{\rho_{\mathcal J}}t$ and the inclusion $\iota:\R^{\mathcal J}\to\R^N$ by zero
+extension, this gives
+\begin{equation}\label{eq:rank5}
+ HA=-\lambda_*\iota+R,\qquad \rank R\le5.
+\end{equation}
+Indeed, the direct derivative of the right side gives the
+inclusion term. The derivatives through $q_0$ and $p_f$
+have ranks at most three and two respectively, since the
+last component of $p_f$ is fixed.
+Every entry of row $i$ of $A$ is $O(t_i)$ by \eqref{eq:tder}.
+
+Take $G=\{w:Rw=0,\ Aw\in\mathcal K\}$. Its codimension
+is at most $5+2$. For $w\in G$,
+\[
+ 0\le H(Aw,Aw)=-\lambda_* w\cdot(Aw)_{\mathcal J}
+       \le C\lambda_*\max_{i\in\mathcal J} t_i\,|w|^2 .
+\]
+Only the selected rows are used in this upper bound. Since
+$H(v,Aw)=-\lambda_* v_{\mathcal J}\cdot w$, Cauchy--Schwarz
+on $\mathcal K$ gives \eqref{eq:subh}.
+\end{proof}
+
+\subsection{Pairs of segments}
+Introduce a scalar coordinate $u$ on the chosen family with
+$d/du=\partial$ and vary the starting point as $q_0(u)$,
+independently of the times. This is a local logarithmic
+coordinate on $s>0$. At the chosen point, put
+\[
+ \mathcal H=D_{u,t}^2[p_f\Phi(q_0(u),t)] .
+\]
+We hold $p_f$ fixed in this Hessian. The initial points $q_0(u)$
+all belong to the same admissible set. Thus \eqref{eq:moving}
+applies to them with the prices fixed at their central values.
+Using the full derivative in $(u,t)$ in place of $\mathcal L$ gives
+\begin{equation}\label{eq:kernel}
+ D_{u,t}\Phi_{\hor}\,v=0
+     \quad\Longrightarrow\quad \mathcal H(v,v)\ge0 .
+\end{equation}
+The pure duration submatrix of $\mathcal H$ is $H$.
+
+Write $e_i$ for the unit vector of duration $i$ in the
+extended space, and define
+\begin{equation}\label{eq:bi}
+ \begin{split}
+ b_i^*&=(1,\partial t_1,\ldots,\partial t_i,0,\ldots,0),\\
+ B_i&=\sum_{m\le i}\Lambda_m\partial t_m,\qquad
+ \widehat B_i=\sum_{m\le i}\kappa_m\Lambda_m\partial t_m .
+ \end{split}
+\end{equation}
+Take zero sums at $i=0$. Thus $p_i\partial q_i=-B_i$.
+For $i<j$ let $\Psi_{ij}$ be the flow from $q_i$ to the start
+of segment $j$, keeping all intervening durations fixed.
+Write $W_{ij}=\Psi_{ij}^* V_j$ for the pullback field.
+In particular $W_{i,i+1}=V_{i+1}$.
+For each chosen pair $(i,j)$, indexed by its first position,
+consider a variation
+\begin{equation}\label{eq:pairvariation}
+ a_i=\sigma_i b_i^*+l_i e_i+h_i e_j,\qquad
+ r_i=\sigma_i\partial q_i+l_i V_i(q_i)+h_i W_{ij}(q_i).
+\end{equation}
+If $D_i$ is the differential of the whole suffix after $i$,
+the terminal derivative in this direction is $D_i r_i$.
+We will choose the coefficients so that $r_i$ lies on the
+line through a given analytic vector $Z(q_i)$ with
+$p_i Z(q_i)$ bounded away from zero. In this case set
+$k_i=D_i Z(q_i)/(p_i Z(q_i))$. A second option is to impose
+that the terminal derivative itself is vertical, in which
+case set $k_i=e_z$. Use one convention and the same $Z$ for
+the whole group of pairs under comparison.
+Then $p_f k_i=1$, $k_i$ is bounded and
+\begin{equation}\label{eq:kdiff}
+ |k_i-k_{i-1}|\le C t_i .
+\end{equation}
+Indeed the state, covector and suffix differential change
+by $O(t_i)$ across one segment. For a vertical vector in a
+fixed flow box we take its expression as a vector field in
+the original coordinates. In the use of \eqref{eq:kdiff}
+we assume $p Z$ bounded away from zero throughout, as holds
+for such a vector with $Z(0)=e_z$.
+
+Set
+\begin{equation}\label{eq:UC}
+ \begin{split}
+ C_i&=\Lambda_i l_i+\Lambda_j h_i,\qquad
+ \widehat C_i=\kappa_i\Lambda_i l_i+\kappa_j\Lambda_j h_i,\\
+ U_i&=\sigma_i B_i+C_i,\qquad
+ \widehat U_i=\sigma_i\widehat B_i+\widehat C_i .
+ \end{split}
+\end{equation}
+Since $p_i W_{ij}=-\Lambda_j$, \eqref{eq:pairing} gives
+$D_i r_i=-U_i k_i$.
+
+\subsection{The mixed derivatives}\label{sub:mixed}
+For a segment $m$ push its field $V_m$ through the fixed
+suffix after $m$, obtaining a field $\widetilde V_m$ near
+the endpoint. Define the bounded row
+$\xi_m=p_f D\widetilde V_m(q_N)$. At a fixed target point, varying a later duration differentiates
+both the flow and its inverse. The bracket $[V_m,W_{mj}]$ in
+\eqref{eq:commute} therefore has a plus sign.
+For each pair $(i,j)$ put
+\begin{equation}\label{eq:hinge}
+ \begin{split}
+ Z_i^*&=-\partial p_f-\sum_{m>i}(\partial t_m)\xi_m,\qquad
+ L_i^*=l_i\xi_i+h_i\xi_j,\\
+ Q_i&=l_i h_i p_i[V_i,W_{ij}](q_i),\\
+ E_i&=h_i\sum_{i<m<j}(\partial t_m)
+                        p_m[V_m,W_{mj}](q_m).
+ \end{split}
+\end{equation}
+In particular $E_i=0$ for adjacent positions. By
+\eqref{eq:tder} and boundedness of the Puiseux covector
+$p_f$, $Z_i^*=o(1)$ and $|Z_i^*-Z_{i-1}^*|\le C t_i$.
+The diagonal of the second variation is
+\begin{equation}\label{eq:Hpair}
+ \mathcal H(a_i,a_i)=Q_i-\sigma_i E_i
+  -\sigma_i\widehat U_i-U_i(\sigma_i Z_i^*+L_i^*)k_i.
+\end{equation}
+Indeed, differentiating along the entire family and subtracting
+the duration derivatives after $i$ leaves $-\sigma_i E_i$
+from the intervening segments. See \eqref{eq:commute}--\eqref{eq:allpairs}
+for the calculation. When $D_i r_i$ itself is vertical,
+\eqref{eq:kernel} gives $\mathcal H(a_i,a_i)\ge0$ for
+\emph{every} such pair.
+
+\subsection{An upper bound and exceptional switches}
+We call the pairs \emph{ordered} if the second index of
+each is at most the first index of the next. For these pairs
+we can discard the entire part quadratic in the possibly
+large coefficients $\sigma_i$.
+
+\begin{lemma}\label{lem:upperH}
+For ordered pairs with variations \eqref{eq:pairvariation} suppose
+$|l_i|+|h_i|\le C$, $|\sigma_i|\le C\Sigma$ with
+$\Sigma\ge1$ possibly depending on $s$. Put
+$A_*=\max_{(i,j)}(\Lambda_i|l_i|+\Lambda_j|h_i|)$.
+For $v=\sum_i u_i a_i$,
+\begin{equation}\label{eq:upperH}
+ \mathcal H(v,v)\le
+   \sum_i u_i^2(Q_i-\sigma_i E_i)
+       +C' A_* \Sigma\sum_i u_i^2 .
+\end{equation}
+\end{lemma}
+
+The proof in Appendix~\ref{app:hessian} uses tail sums of
+$\sigma_i u_i$ and takes a difference in each matrix index.
+The resulting diagonal of the part to be subtracted is
+$(1+o(1))(\widehat B_i-\widehat B_{i-1})$. The off-diagonal
+terms are bounded in quadratic form by $O(\sum_m t_m)$
+times that diagonal. This is why \eqref{eq:upperH} has an
+error linear in $\Sigma$ even for large $\sigma_i$.
+
+
+We now bound the number of exceptions. The finitely many
+ratios in the proof have extended limits by definability
+or after passage to a subsequence.
+
+\begin{corollary}\label{cor:exc}
+Under the hypotheses of Lemma~\ref{lem:upperH} the following hold.
+\begin{enumerate}
+\item Except for at most three pairs,
+$Q_i-\sigma_i E_i\ge-O(A_*\Sigma)$.
+\item Suppose the pairs are in a single group of common price
+scale $\lambda_*$. At each pair designate one of the two
+duration coordinates $m(i)$ at which the coefficient $l_i$
+or $h_i$ has modulus bounded below, with
+$\Sigma t_{m(i)}=o(1)$. Except for at most twenty pairs,
+\begin{equation}\label{eq:stricth}
+ (Q_i-\sigma_i E_i)/(\lambda_*\Sigma)\longrightarrow+\infty .
+\end{equation}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\textup{(1)} Four failures would give a negative definite upper bound
+in the four corresponding coefficients $u_i$ by
+\eqref{eq:upperH}. One can impose a zero initial component
+and zero terminal horizontal derivative by at most three
+linear conditions. This contradicts nonnegativity on that
+kernel. For $A_*=0$ the assertion follows with a zero
+remainder by the same reasoning.
+
+\textup{(2)} From twenty-one failures take eleven pairs with no shared
+duration coordinate, by taking every other one. Let
+$\mathcal J$ consist of their eleven designated coordinates.
+The duration part of $v=\sum u_i a_i$ restricted to these
+coordinates is a diagonal map of $u$ bounded below, plus
+$o(|u|)$ by \eqref{eq:tder} and the bound on $\Sigma t_{m(i)}$.
+Impose a zero initial component and zero terminal horizontal
+derivative, and require the restricted vector to lie in $G$
+of Lemma~\ref{lem:subh}. These are at most ten conditions,
+so some nonzero $u$ satisfies them. For this vector
+\[
+ \frac{c\lambda_* |u|^2}{\max_{m\in\mathcal J}t_m}
+ \le\mathcal H(v,v)\le C\lambda_*\Sigma |u|^2 ,
+\]
+using $A_*=O(\lambda_*)$ and failure of \eqref{eq:stricth}.
+This is impossible.
+\end{proof}
+
+\subsection{Intervening segments after rescaling}
+To skip short intervening segments we use fixed analytic
+coordinates $(x,y,z)$ with vertical coordinate vector $Z$
+satisfying $p Z\gtrsim1$. On a subword consider scales
+$R,S,M>0$ and durations $d_i>0$ bounded above. In these
+coordinates put
+\begin{equation}\label{eq:scaleweak}
+ \begin{split}
+ (x,y,z)&=(R X,S Y,z_*+M Z'),\quad
+ D=\operatorname{diag}(R,S,M),\\
+ \mathcal V_i&=d_i D^{-1}V_i,\qquad \bar p=pD/M .
+ \end{split}
+\end{equation}
+The fields on the right are evaluated at the indicated
+unscaled point. All scale factors and the translation $z_*$
+are frozen when taking spatial and duration derivatives.
+
+\begin{lemma}\label{lem:compressed}
+Assume the scaled path and covectors are bounded and the scaled
+fields are bounded with their first two derivatives on a fixed
+neighborhood of the scaled path. For ordered pairs $(i,j)$
+with variations \eqref{eq:pairvariation}, suppose
+\begin{equation}\label{eq:smallpair}
+ t_m/d_m=o(1)\quad(i<m<j),\qquad
+ \Lambda_i d_i+\Lambda_j d_j=o(M).
+\end{equation}
+Suppose $J=(\partial x/R,\partial y/S)$ at $q_i$ is bounded
+and its determinants with the two scaled plane velocities,
+at the end of $i$ and start of $j$ respectively, have the
+same sign and are bounded away from zero. Then except for
+at most three pairs,
+\begin{equation}\label{eq:weakbr}
+ \bar p_i[\mathcal V_i,\mathcal V_j](q_i)\le o(1)
+\end{equation}
+in scaled coordinates.
+\end{lemma}
+
+The intervening flow is $I+o_{C^2}(1)$. The signed minors of
+the three horizontal columns in \eqref{eq:pairvariation} give
+$(l_i/d_i)(h_i/d_j)\le-c<0$ and $|E_i|\lesssim
+ M\sum_{i<m<j}t_m/d_m$. Appendix~\ref{sub:compressed}
+deduces \eqref{eq:weakbr} using only Corollary~\ref{cor:exc}(1).

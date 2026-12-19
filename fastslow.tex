@@ -1,0 +1,229 @@
+\section{A slow field with relatively large transverse velocity}\label{sec:fastslow}
+
+A field which vanishes at zero can still move a transverse
+coordinate by more than its initial size in a time tending to
+zero. This occurs near a fast axis. We need to control the time
+spent following the graph chosen in Lemma~\ref{lem:position}.
+
+We use the fields \eqref{eq:fs} and the target
+\eqref{eq:fstarget} of Proposition~\ref{prop:fs}.
+
+\subsection{Selection and the smallest permissible scale}
+Apply \eqref{eq:calibrate} to $W$ with $t=y$ and $h_J=d$,
+since $f_d(0,0)=c>0$ in \eqref{eq:fs}. The new
+$g(x,t,0)$ has no $x^d$ term, so $e=0$. Subtracting
+$\zeta(t)$ from the target height subtracts $\zeta'(t)$
+from both sides of the strict slope inequality
+\eqref{eq:fstarget}. We can enlarge $C_0$ since $\zeta=O(t)$.
+On the region
+\begin{equation}\label{eq:fsregion}
+ D_0 t^{1/d}\le x\le x_0,\qquad |z|\le C_1 t
+\end{equation}
+we have, writing $k(t,x,z)=g(x,t,z)/f(x,t,z)$,
+\begin{equation}\label{eq:fsbounds}
+ f\asymp x^d,\qquad |a|\le C x,\qquad |k|\le1,\qquad
+ |k_z|\le C/x^d\le\delta/t
+\end{equation}
+for fixed $\delta\in(0,1/10)$. Indeed $g=O(x^{d+1}+t+|z|)$,
+$f=c x^d+O(x^{d+1}+t+|z|)$. First take $C_1>C_0+10$, then
+$x_0$ small and $D_0$ large. Every target in
+\eqref{eq:fstarget} is eventually in this region.
+
+Apply Lemma~\ref{lem:position} in \eqref{eq:fsregion} to get
+$B,H_c$ satisfying \eqref{eq:between}. If $B\asymp t^{1/d}$
+then $1/f$ along this graph is of order $1/t$, which does
+not give an admissible starting path. We prove that a source
+of just three pieces suffices in this case.
+
+\begin{lemma}\label{lem:fslowend}
+If the chosen $B$ satisfies $B\asymp t^{1/d}$, a word $E,W,E$
+of arbitrarily small prescribed total time bound gives
+\eqref{eq:fsgoal} for all sufficiently small $t$.
+\end{lemma}
+
+\begin{proof}
+We first compute the height of a three-piece trial, then use
+the critical positions between $A$ and $B$.
+
+\smallskip
+\noindent\textbf{Step 1. A trial at a fixed multiple of $t^{1/d}$.}
+For target parameter $T$ take $E$ up to $x=L T^{1/d}$, then
+$W$ up to $y=T$ and $E$ up to $x=A(T)$, with $L$ a fixed
+large number. If $g(x,t,0)$ vanishes identically then the height
+of this trial is zero. Indeed $f\asymp L^d T$ on the middle
+piece and $|a|\lesssim x$, so $x/(L T^{1/d})=1+O(L^{-d})$
+by integration, and the middle time is $O(L^{-d})$.
+The alternative $H\le0$ is impossible, since
+$|k(t,A,H)|\le C |H|/A^d$ and for a negative Puiseux germ
+$H'\sim(\ord H) H/t$. The case $H\equiv0$ itself violates
+\eqref{eq:fstarget}.
+
+Otherwise, assign weights $1,d$ to $x,t$. Among the terms of
+lowest weight $m$ of $g(x,t,0)$ take the one $c_* x^i t^j$
+of largest $x$-degree. Write $\gamma=m/d\ge1$ and recall
+$i\ne d$. The trial has final height
+\begin{equation}\label{eq:trialL}
+ Z_L(T)=T^\gamma L^{i-d}
+ \left(\frac{c_*}{c(j+1)}+O(L^{-1})+o_L(1)\right)
+\end{equation}
+as $T\to0$ for each large fixed $L$. To verify this, put
+$x=T^{1/d}X,\ y=T u,\ z=T^\gamma v$. On the middle piece
+\[
+ \frac{dX}{du}=\frac{a/T^{1/d}}{f/T},\qquad
+ \frac{dv}{du}=\frac{g/T^\gamma}{f/T},\qquad
+ X(0)=L,\quad v(0)=0 .
+\]
+On $L/2\le X\le2L,\ 0\le u\le1$ and bounded $v$ at fixed $L$,
+\begin{align*}
+ a/T^{1/d}&=O(L+1+T^{\gamma-1/d}|v|),\\
+ f/T&=c X^d+O(1+T^{\gamma-1}|v|)+o_L(1),\\
+ g/T^\gamma&=c_* X^i u^j+O(L^{i-1})+O(|v|)+o_L(1).
+\end{align*}
+When $i=0$ the term from lower $x$-degrees at weight $m$ is
+absent. On a tentative range $|v|\le C' L^{i-d}$, the denominator
+is comparable to $L^d$ for $C'$ fixed large, then $L$ large
+and $T$ sufficiently small. If $\gamma=1$ we have $i=0$,
+and otherwise $T^{\gamma-1}$ tends to zero. Integration gives
+$|X-L|\le C L^{1-d}$ and
+$|v|\le C' L^{i-d}/2$, for $C'$ chosen large enough, since
+the term in $|v|$ in the last line is divided by order $L^d$.
+Continuation to $u=1$ and integration of the leading term now
+give \eqref{eq:trialL}. The middle duration is $O(L^{-d})$
+and the last piece is feasible by $T=o(A(T)^d)$.
+All endpoints belong to the source consisting of three ordinary
+flows with free small times. At fixed $L$ the stopping time is
+definable by strict increase of $y$ and the analytic flow.
+
+\smallskip
+\noindent\textbf{Step 2. An intermediate position.}
+Fix $L$ sufficiently large also for the time bound. If the
+trial does not already give the conclusion, we have
+$H\le Z_L$ as germs. Then
+\begin{equation}\label{eq:Hlarge}
+ |H|+|H_c|=O_L(t^\gamma).
+\end{equation}
+Indeed $H_c<H\le Z_L$, and at $B\asymp t^{1/d}$,
+$g(B,t,0)=O(t^\gamma)$. By
+Lemma~\ref{lem:position} and \eqref{eq:fsbounds} we have
+\[
+ |H_c'|\le C_L t^{\gamma-1}+
+             (\delta/t)(|H_c|+C_L t^\gamma).
+\]
+If $|H_c|\gg t^\gamma$, this contradicts the leading term
+of its derivative since $\ord H_c\ge1$.
+
+For sufficiently small rational $\alpha>0$,
+$x_*=t^{1/d-\alpha}$ lies strictly between $B$ and $A$.
+In particular $k(t,x_*,H)<H'$ by \eqref{eq:between}. Moreover
+\begin{equation}\label{eq:derbetween}
+ k_x(t,x_*,z)<0\quad\text{for all }H_c\le z\le H
+\end{equation}
+is impossible. Indeed, on the initial interval of
+Lemma~\ref{lem:position} we are moving to the left with
+nonincreasing values if that interval contains $x_*$. Hence
+$k_x(t,x_*,H)\ge0$. Otherwise $x_*$ is a critical position
+at an intermediate height.
+
+If $i>0$, uniformly for $H_c\le z\le H$ we have
+\begin{equation}\label{eq:fsmon}
+ k(t,x_*,z)\sim (c_*/c)x_*^{i-d}t^j,\qquad
+ x_* k_x(t,x_*,z)\sim (i-d)(c_*/c)x_*^{i-d}t^j .
+\end{equation}
+For this expansion the terms of weight $m$ with lower
+$x$-degree are smaller by a positive power of $t$. The
+$O(|z|)$ term in $g$ is $O_L(t^\gamma)$, while
+$x_*^i t^j=t^{\gamma-i\alpha}$. Higher weights are negligible
+by taking a sufficiently long Taylor polynomial for
+$\alpha<1/(2d)$, then reducing $\alpha$ for its finitely many
+terms. The same reasoning applies to $xg_x$, and
+$x_*f_x/f\to d$. Thus $(i-d)c_*<0$ is excluded by
+\eqref{eq:derbetween}. If $i>d$ and $c_*>0$, the first
+quantity in \eqref{eq:fsmon} is positive and much larger than
+$t^{\gamma-1}$, contradicting \eqref{eq:Hlarge} and
+\eqref{eq:between}. If $0<i<d$ and $c_*<0$, it is
+$o(t^{\gamma-1})$, whereas $H\le Z_L$ gives
+$H'\le-c_L t^{\gamma-1}$ with $c_L>0$ by \eqref{eq:trialL}
+and \eqref{eq:Hlarge}. This also contradicts \eqref{eq:between}.
+
+If $i=0$, we still have $k(t,x_*,H)=o(t^{\gamma-1})$,
+since $g(x_*,t,H)=O_L(t^\gamma)$ and $x_*^d\gg t$.
+Thus $c_*<0$ is excluded as before. For $c_*>0$,
+$H\le C L^{-d}t^\gamma$. At $B$ we have
+$g(B,t,0)\sim c_* t^\gamma$. For $z_c\ge0$ in
+Lemma~\ref{lem:position}, increasing $L$ in advance ensures
+$g(B,t,z_c)>0$. For $z_c<0$,
+$H_c'\ge-\delta |H_c|/t$ by \eqref{eq:fsbounds}.
+In either case $H_c<0$ is impossible by the derivative
+leading term. Hence all intermediate heights are in
+$[0,C L^{-d}t^\gamma]$. At $x_*$ we have
+\[
+ g\ge(c_*/2)t^\gamma,\qquad x_* g_x=o(t^\gamma),\qquad
+ x_* f_x/f\to d
+\]
+uniformly in these heights. Here the only lowest weight term
+has $x$-degree zero and the $z$-dependent part of $xg_x$ is
+$O(x|z|)$. This gives \eqref{eq:derbetween}, a contradiction.
+\end{proof}
+
+\subsection{A terminal flow determined from the target}
+For the remaining graphs the source either has integrable time
+density or can be replaced by the axis of $E$. A final $W$
+piece is best chosen by solving backwards from the tested point.
+
+\begin{proof}[Proof of Proposition~\ref{prop:fs}]
+By Lemma~\ref{lem:fslowend}, we may assume that $B$ has a
+positive limit or $B\to0$ with $t=o(B^d)$. In the latter case
+$B\asymp t^\alpha$ for some $0<\alpha<1/d$. Use the actual
+solution \eqref{eq:actual} along $B$. By \eqref{eq:between}
+and scalar comparison $z_B<H$. On $(B(t),t,z_B(t))$ take
+the densities for $W,E$, in that order, to be
+\begin{equation}\label{eq:fsdens}
+ 1/f,\qquad B'-a/f .
+\end{equation}
+Both are positive since $B'\sim\alpha B/t$ and
+$|a/f|\lesssim B^{1-d}=o(B/t)$. Their integrals from zero
+have positive-power upper bounds because $\alpha d<1$.
+If $B(T)\le A(T)$ we can finish by following $E$.
+
+For $B(T)>A(T)$, solve backwards in $W$ from the target
+$(A(T),T,H(T))$. Write the solution as $(X(t),t,Z(t))$.
+It extends to $t=0$ with
+\begin{equation}\label{eq:fsback}
+ X(t)=(1+o(1))A(T),\quad |Z(t)|\le(C_0+2)T,\quad
+ \text{time}\le C T/A(T)^d=o(1)
+\end{equation}
+uniformly for $0\le t\le T$. Indeed on $A(T)/2\le X\le2A(T)$
+and the displayed height range, $T=o(A(T)^d)$ implies
+$f\asymp A(T)^d$, $|g/f|\le1$ and $|a|\le C A(T)$.
+Integration of $X'=a/f,\ Z'=g/f$ gives continuation and
+\eqref{eq:fsback}.
+
+We have $X(t)>A(t)$ for $0<t<T$. At a possible equality
+$A'(t)\asymp A(t)/t$ whereas
+$|X'(t)|\lesssim A(t)^{1-d}=o(A(t)/t)$. Thus every crossing
+as $t$ increases has the same strict direction, including
+equality at the final time. Stop the backward solution at its
+first meeting $X(t_*)=B(t_*)$, or at $t_*=0$ if there is none.
+When $B\to0$ there is a meeting at positive $t_*$. For a
+positive limiting $B$ there is none for small $T$.
+Throughout this interval $A(t)\le X(t)\le B(t)$, so
+$k(t,X(t),H(t))<H'(t)$ by \eqref{eq:between}.
+The Lipschitz constant in height at $X(t)$ is at most
+$C/A(T)^d$ on the height range of \eqref{eq:fsback}.
+Backward scalar comparison yields $Z(t_*)>H(t_*)$, also if
+$t_*=0$.
+
+At $t_*>0$ reach $(B(t_*),t_*,z_B(t_*))$ by
+\eqref{eq:fsdens}. At $t_*=0$ reach $(X(0),0,0)$ along $E$.
+Either starting point lies strictly below the backward solution
+by some amount $\Delta>0$, at identical horizontal position.
+Now follow $W$ for precisely the time used by the backward
+solution on $[t_*,T]$. By \eqref{eq:flow} the resulting
+difference from the target is $-\Delta e_z+o(\Delta)$.
+Restoring the original height changes the error by $o(\Delta)$.
+The finite set of graphs, their small appended flows, and
+the three-piece words in Lemma~\ref{lem:fslowend} are compact
+definable sources when parametrized as in
+Appendix~\ref{sec:sources}. In particular the large constant
+$L$ of that lemma chooses durations in a fixed table.
+\end{proof}

@@ -1,0 +1,181 @@
+\section{Two criteria for a local bound on cycles}\label{sec:localcriteria}
+
+We derive the two switch inequalities of \eqref{eq:order}
+from Corollary~\ref{cor:exc}. When all transverse coefficients
+have positive limits, the weak estimate alone suffices and
+allows a large vertical component of the scaled parameter
+derivative.
+
+\subsection{The sign from the second variation}
+Use the scaling \eqref{eq:scaletrans} on a subword within
+one group. Assume $p^0_z=1+o(1)$, the coefficients $a_i,b_i$
+in \eqref{eq:decomp} are bounded, and $a_i>0$ when $i$ is
+active. At an adjacent switch with letters $i,j$ put
+$h_0=\min(a_i,a_j)$. Take the coefficients in
+\eqref{eq:pairvariation} for this switch to be
+\begin{equation}\label{eq:scaledvar}
+ l=d_i h_0/a_i,\qquad h=-d_j h_0/a_j,\qquad
+ \sigma_{\rm var}=h_0(b_j/a_j-b_i/a_i).
+\end{equation}
+They are bounded, and the variation has zero first two
+coordinates at the switch in the fixed analytic chart.
+Indeed after scaling its three terms in \eqref{eq:pairvariation}
+have horizontal sum
+$\sigma_{\rm var}J+h_0(V_i/a_i-V_j/a_j)$ projected to the
+plane, which vanishes by \eqref{eq:decomp}. The bracket term
+in the original second variation is
+\begin{equation}\label{eq:Qscaled}
+ Q_{\rm var}=-D_z\frac{h_0^2}{a_i a_j}\,p^0[V_i,V_j] .
+\end{equation}
+This follows by invariance of Lie brackets under the coordinate
+change and the two constant multipliers in the fields.
+Put
+\[
+ D_*=\max_i d_i,\qquad \xi=\lambda_*/D_z,\qquad \zeta=\xi D_* .
+\]
+Corollary~\ref{cor:exc}(1) with $A_*=O(\lambda_*D_*)$ and
+$\Sigma=1$ gives, except for at most three switches,
+\begin{equation}\label{eq:weakQ}
+ p^0[V_i,V_j]\le C\zeta
+    \qquad\text{when }a_i,a_j\text{ are bounded below}.
+\end{equation}
+If at a collection of switches at least one of $|l|,|h|$
+in \eqref{eq:scaledvar} is bounded below, then by
+Corollary~\ref{cor:exc}(2), except for at most twenty of
+these switches,
+\begin{equation}\label{eq:strongQ}
+ -p^0[V_i,V_j]\gg \xi\,a_i a_j/h_0^2 .
+\end{equation}
+All limits here concern finitely many definable ratios
+for a fixed word. At small transverse coefficients we need
+\eqref{eq:strongQ} to dominate the $O(\xi)$ error of
+\eqref{eq:Sbracket}. This explains the duration hypothesis
+in the next proposition.
+
+\begin{proposition}\label{prop:marked}
+On a subword with $n\ge2$ letters in a group of
+Proposition~\ref{prop:repeat}, assume the bounds of
+Section~\ref{sub:markedbounds}. Thus $p=p^0$, $d$ is fixed
+by \eqref{eq:noeth} and either \eqref{eq:firstscale} or
+\eqref{eq:secondscale} holds.
+Let a nonempty set of letters have
+$a_i=O(\sigma)$ when in use, and all remaining letters have
+$a_i$ bounded below when in use. Suppose that at every
+switch involving the first set, one of $|l|,|h|$ in
+\eqref{eq:scaledvar} is bounded below. Then the subword
+contains only boundedly many disjoint blocks containing
+all letters, with a bound depending only on $n,d$.
+\end{proposition}
+
+\begin{proof}
+Mark the first set of letters. Omit the exceptional switches
+of \eqref{eq:weakQ} and \eqref{eq:strongQ} by subdividing
+the subword at them. By \eqref{eq:Sbracket} the strong
+estimate gives the first inequality in \eqref{eq:order},
+since $a_i a_j/h_0^2\ge1$. The weak estimate for the
+remaining switches gives the second inequality, since
+$\zeta\le\xi$. The other hypotheses of
+Proposition~\ref{prop:ordered} have been verified in
+Section~\ref{sec:transport}, using also $|P|\le C\xi$
+on $E$ by \eqref{eq:base0}. Apply that proposition on each
+piece. At most one additional disjoint block crosses each
+division point.
+\end{proof}
+
+\subsection{Positive limiting coefficients}
+We now take $p=p^0/p^0_z$, $P_i=pV_i$, $P=pE$,
+$F_{j,k}=p K_{j,k}$. This second criterion is independent
+of Section~\ref{sub:markedbounds}.
+
+\begin{proposition}\label{prop:unmarked}
+For a subword with $n\ge2$ letters in one group of
+Proposition~\ref{prop:repeat}, take the scaling \eqref{eq:scaletrans} and the order $d$ of
+\eqref{eq:noeth}. Suppose $p^0_z=1+o(1)$, $p^0$ and the
+scaled fields with spatial derivatives through order $d+1$
+are bounded, and $0<T\lesssim\sigma\le1$, $T=o(1)$.
+Use $D_*=\max_i d_i$, $\xi=\lambda_*/D_z$ and $\zeta=\xi D_*$.
+Assume at fixed
+fractions and along arbitrary definable selections that
+$E,J,e$ are independent and
+\begin{equation}\label{eq:unmarked}
+ \begin{split}
+ &a_i=A_i+o(1),\quad A_i>0\ \text{constant},\quad
+ |b_i|\lesssim1,\quad |pJ|\lesssim\xi,\\
+ &|\pi K_{j,k}|\lesssim\sigma^{1-k},\qquad
+ |\psi K_{j,k}|\lesssim\sigma^{-k},\\
+ &|DV_i\, e|+|DK_{j,k}\,e|\lesssim D_* .
+ \end{split}
+\end{equation}
+The coefficient limits hold for all letters throughout the
+subword. Then the number of disjoint blocks containing all
+letters is bounded in terms of $n,d$ only.
+\end{proposition}
+
+\begin{proof}
+Normalization gives $(\partial p)e=0$. Hence the possibly
+large $pJ$ occurs only in vertical components multiplied
+by $O(D_*)$. Appendix~\ref{sub:normalized} derives the
+following bounds with $\zeta=\xi D_*$.
+Writing $M_1=\max_j|F_{j,1}|$, $M_P=\max_j|P_j|$
+pointwise, we have
+\begin{equation}\label{eq:unmarkflow}
+ \begin{split}
+ |\dot P_j|&\lesssim M_1+M_P+\zeta,\\
+ p[V_i,V_j]&=a_i F_{j,1}-a_j F_{i,1}+O(|P|+\zeta)
+                    \quad\text{at a switch }i\to j .
+ \end{split}
+\end{equation}
+For $Z_{j,k}=\sigma^{k-1}F_{j,k}$ there is a common measurable
+$a_*$ bounded above and below by positive constants such that
+\begin{equation}\label{eq:unmarkZ}
+ \left|\dot Z_{j,k}-(a_*/\sigma) Z_{j,k+1}\right|
+       \lesssim |Z_{j,k}|+M_1+(|P|+\zeta)/\sigma .
+\end{equation}
+At the last level omit the shift and add
+$C\sum_{\ell=2}^d |Z_{j,\ell}|$ on the right using
+\eqref{eq:noeth}.
+
+Cut at the exceptional switches (at most three) of \eqref{eq:weakQ}.
+On each remaining interval use
+\[
+ W_1=\big((F_{i,1}/A_i)_i,\ (T^{-1/2} P_i)_i,\ T^{-1/2}\zeta\big),
+ \qquad
+ W_k=(Z_{i,k}/A_i)_i\quad(2\le k\le d).
+\]
+By \eqref{eq:unmarkflow}--\eqref{eq:unmarkZ} these satisfy
+\eqref{eq:chain} with the first shift in the first $n$
+coordinates, $Q=0$, $\alpha=a_*/\sigma$ and
+\[
+ \beta=C(1+T^{-1/2}+\sqrt T/\sigma),\qquad \gamma=0 .
+\]
+Thus $\int\alpha=O(1)$ and $\int\beta=o(1)$ since $T=O(\sigma)$.
+Apply Lemma~\ref{lem:dir} with $\delta<1/(20n^{3/2})$.
+The vector $W_1$ never vanishes.
+
+Suppose a single direction interval contains two whole blocks.
+We may use a subsequence with their indices fixed. On the span
+of the two blocks let $M=\max_{i,t}|F_{i,1}|/A_i$.
+By the actual price at one use of each letter and
+\eqref{eq:unmarkflow},
+\[
+ \sup M_P\lesssim\zeta+T M .
+\]
+A letter attaining $D_*$ occurs at two distinct positions.
+The corresponding two values of $P_i$ differ by at least
+$c\zeta$, since $p^0_z=1+o(1)$ and the price multipliers
+are distinct constants. Integrating the first line of
+\eqref{eq:unmarkflow} again gives
+$\zeta\lesssim T M$ and hence $\sup M_P\lesssim T M$.
+
+Let $w$ be the first $n$ coordinates of the unit direction
+of $W_1$ at a point of maximum $M$. We have $w_E=0$
+and $|w|\to1$, since the remaining coordinates are
+$O(\sqrt T)$ after normalization. At every switch divide
+\eqref{eq:unmarkflow} in its second line by
+$A_i A_j |W_1|$ and use \eqref{eq:weakQ}.
+The remainder is $O(\sqrt T)$ in view of the last $n+1$
+coordinates of $W_1$. Thus $w_j\le w_i+2\delta+o(1)$.
+Applying \eqref{eq:walk} to the two blocks contradicts
+$|w|\to1$. At most one disjoint block can cross each cut,
+which proves the proposition.
+\end{proof}

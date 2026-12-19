@@ -1,0 +1,148 @@
+\section{The second variation for ordered pairs}\label{app:hessian}
+
+For the variations of Section~\ref{sec:variations} we derive
+\eqref{eq:allpairs} and prove Lemmas~\ref{lem:upperH} and~\ref{lem:compressed}. We keep
+the intermediate segments between the two members of a pair
+in both differentiations.
+
+\subsection{Differentiating the pushed-forward field}
+Use $\widetilde V_m$ and $\xi_m$ of
+Section~\ref{sub:mixed}. The endpoint derivative is
+$\partial_{t_m}\Phi=\widetilde V_m(q_N)$.
+Thus for $m\ge i$
+\begin{equation}\label{eq:commute}
+ \mathcal H(a_i,e_m)=-U_i\xi_m k_i+
+   \begin{cases}
+    h_i p_m[V_m,W_{mj}](q_m),&i\le m<j,\\
+    0,&m\ge j.
+   \end{cases}
+\end{equation}
+The first term comes from varying the endpoint. For $m<j$,
+increasing $t_j$ is conjugate to applying the flow of $W_{mj}$
+just after $m$. The derivative of the pushforward
+of $V_m$ by this flow at a fixed point is
+$DW_{mj} V_m-DV_m W_{mj}$, by differentiating the flow
+and its inverse. The fixed suffix then gives the pairing
+with $p_m$. No other component of $a_i$ changes the suffix
+after $m$.
+
+Along the whole family the gradient of $p_f\Phi$ with
+respect to $(u,t)$, holding $p_f$ fixed at each point, is
+$(0,-\Lambda_1,\ldots,-\Lambda_N)$ by \eqref{eq:pstart}
+and \eqref{eq:pairing}. Differentiating this equality along
+the family and pairing with $a_i$ gives
+\begin{equation}\label{eq:wholeH}
+ \mathcal H(a_i,b_N^*)=-\widehat U_i+U_i(\partial p_f)k_i .
+\end{equation}
+Here the derivative of the row contributes
+$(\partial p_f)D_i r_i=-U_i(\partial p_f)k_i$ on the left,
+while differentiating the prices gives $-\widehat U_i$ on
+the right.
+
+For two ordered pairs $(i,j)$ and $(k,j')$ with $i\le k$,
+subtract from \eqref{eq:wholeH} the sum of
+$(\partial t_m)\mathcal H(a_i,e_m)$ for $m>k$. By
+\eqref{eq:commute} the intervening brackets remain only if
+$k=i$, since otherwise $k\ge j$. This gives
+\[
+ \mathcal H(a_i,b_k^*)=
+ -\widehat U_i-U_i Z_k^* k_i-\ind_{i=k} E_i .
+\]
+The other two duration derivatives give
+\[
+ \mathcal H(a_i,l_k e_k+h_k e_{j'})=
+ -U_i L_k^* k_i+\ind_{i=k}Q_i .
+\]
+Multiplying by $\sigma_k$ in the prefix term and adding the
+duration terms, we obtain
+\begin{equation}\label{eq:allpairs}
+ \begin{split}
+ \mathcal H(a_i,a_k)={}&
+  \ind_{i=k}\big(Q_i-\sigma_i E_i\big)
+  -\sigma_k\widehat U_i-U_i(\sigma_k Z_k^*+L_k^*)k_i,
+             \qquad i\le k .
+ \end{split}
+\end{equation}
+Taking $i=k$ gives \eqref{eq:Hpair}.
+
+\subsection{The quadratic part in the prefix coefficients}
+To bound \eqref{eq:allpairs} from above we must allow the
+coefficients $\sigma_i$ to diverge. We use differences
+in the two indices, retaining the order of the positions.
+
+\begin{proof}[Proof of Lemma~\ref{lem:upperH}]
+Define a symmetric matrix for all cut indices $1,\ldots,N-1$
+by $M_{ik}=\widehat B_i+B_i Z_k^* k_i$ for $i\le k$.
+Here $k_i$ is defined at every cut using the same vector
+field $Z$ or the fixed $e_z$ of Section~\ref{sec:variations},
+including cuts outside the chosen pairs. We take the zeroth
+row and column zero. We claim that $M$
+is positive semidefinite for small $s$. For any $x_i$
+write $S_i=\sum_{m\ge i}x_m$. Substituting $x_i=S_i-S_{i+1}$
+gives
+\[
+ \sum_{i,k}M_{ik}x_i x_k
+  =\sum_{i,k}(M_{ik}-M_{i-1,k}-M_{i,k-1}+M_{i-1,k-1})S_iS_k .
+\]
+Let $\Delta$ denote the backward difference. By
+\eqref{eq:tder} and increasing prices,
+\[
+ \Delta\widehat B_i\asymp\Delta B_i\asymp\Lambda_i t_i,
+ \qquad B_{i-1} t_i\le C\Big(\sum_{m<i}t_m\Big)\Delta\widehat B_i .
+\]
+Thus $\Delta(B_i k_i)=O(\Delta\widehat B_i)$ by
+\eqref{eq:kdiff}. The diagonal coefficient is
+\[
+ \Delta\widehat B_i+Z_i^*\Delta(B_i k_i)
+    -(\Delta Z_i^*)B_{i-1} k_{i-1}
+       =(1+o(1))\Delta\widehat B_i .
+\]
+For $i<k$ the coefficient is
+$(\Delta Z_k^*)\Delta(B_i k_i)$, of size
+$O(t_k\Delta\widehat B_i)$. Its total contribution in
+absolute value is bounded by
+\[
+ C\sum_{i<k}t_k\Delta\widehat B_i(S_i^2+S_k^2)
+       \le C'\Big(\sum_m t_m\Big)\sum_i\Delta\widehat B_i S_i^2 .
+\]
+For the terms with $S_k^2$ use $\Lambda_i\le\Lambda_k$.
+Since $\sum t_m=o(1)$ this proves the claim.
+
+Use $x_i=\sigma_i u_i$ on the chosen indices and zero
+elsewhere. In \eqref{eq:allpairs} the contribution from $M$
+is nonpositive. For the remaining terms
+$|C_i|+|\widehat C_i|\lesssim A_*$ and $|L_i^*|\lesssim1$.
+Also $B_i |L_k^*|\lesssim A_*\sum t_m$ when $i\le k$,
+again by increasing prices. This gives \eqref{eq:upperH}.
+\end{proof}
+
+\subsection{Skipping segments of small scaled duration}\label{sub:compressed}
+We now use the mixed derivative bound in a coordinate box
+where a finite number of intervening flows tend to the identity.
+
+\begin{proof}[Proof of Lemma~\ref{lem:compressed}]
+In the scaled coordinates $\Psi_{ij}$ and all intervening
+suffixes up to the start of $j$ differ from the identity
+by $o(1)$ in $C^2$, by the first and second variational
+equations. Thus $d_j D^{-1}W_{ij}$ differs from
+$\mathcal V_j$ by $o(1)$ in $C^1$. To make $r_i$ vertical
+in the chosen coordinates, solve the two horizontal equations
+in \eqref{eq:pairvariation} with
+\[
+ l_i=d_i L,\qquad h_i=d_j H,\qquad
+ |\sigma_i|+|L|+|H|\le C,\qquad LH\le-c<0 .
+\]
+Indeed the three two-dimensional columns are $J$ and the two
+scaled velocities, the second velocity pulled back. Their
+signed minors give such coefficients by the determinant
+assumption. By \eqref{eq:hinge},
+\[
+ Q_i=M LH\big(\bar p_i[\mathcal V_i,\mathcal V_j]+o(1)\big),
+ \qquad |E_i|\le CM\sum_{i<m<j}t_m/d_m=o(M).
+\]
+The second bound uses
+$|h_i p_m[V_m,W_{mj}]|\le C M/d_m$ by the same change of
+scales and \eqref{eq:tder} for its multiplier. Apply
+Corollary~\ref{cor:exc}(1) with $\Sigma=1$ and
+$A_*=o(M)$. This gives \eqref{eq:weakbr}.
+\end{proof}

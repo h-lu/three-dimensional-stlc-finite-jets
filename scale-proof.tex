@@ -1,0 +1,199 @@
+\section{Verification of the local scalings}\label{app:scales}
+Here we check the hypotheses of Propositions~\ref{prop:marked}
+and~\ref{prop:unmarked} for the three choices in
+\eqref{eq:local-table}. We distinguish the derivative at
+fixed segment fraction from the derivative along a selection,
+as in \eqref{eq:Jdelta}.
+
+\subsection{A reference field for a group of slow letters}\label{sub:slowverify}
+We use the notation of Proposition~\ref{prop:slowblock}.
+We propagate \eqref{eq:nearline} before comparing $m_1$ to
+$m_0$. Parametrize the arc of initial points by its first
+coordinate as $Q(x)$, so $Q'$ is bounded. At its initial
+coordinate $x_0$ and on $x_0/2\le x\le2x_0$, the Puiseux
+leading terms in \eqref{eq:nearline} give
+\[
+ V_i(Q(x))=(V_i)_x(Q(x)) Q'(x)+O(m_1) .
+\]
+Follow this arc using $\dot x=(V_i)_x(Q(x))$ on each
+successive segment. The parameter stays within the interval
+since this speed is $O(x)$. Gronwall's inequality compares
+this motion to the actual one with error $O(Tm_1)$.
+Using the actual $x$ as argument changes $Q$ by at most a
+constant times this error. Thus for any selected point,
+\begin{equation}\label{eq:nearQ}
+ q-Q(x)=O(Tm_1),\qquad \delta q-Q'(x)\delta x=O(Tm_1)
+\end{equation}
+by \eqref{eq:euler}. This proves \eqref{eq:nearline} with
+$\delta q$ as column at every selected point. It also holds
+for $J$ by \eqref{eq:Jdelta}, since the active field itself
+is a bounded multiple of $\delta q$ up to $O(m_1)$.
+
+At a selected point, for any two analytic fields written as
+$V=\beta_V\delta q+O(m_1)$, $W=\beta_W\delta q+O(m_1)$
+with bounded definable coefficients, we have
+\begin{equation}\label{eq:nearbracket}
+ [V,W]=(\beta_V\delta\beta_W-\beta_W\delta\beta_V)\delta q
+                    +O(m_1).
+\end{equation}
+In fact substitute the decompositions into $DW\,V-DV\,W$
+and use $DW\,\delta q=\delta(W(q))$ and the analogous
+identity for $V$. The two terms with $\delta^2 q$ cancel,
+and the differentiated errors remain $O(m_1)$.
+This argument iterates for every fixed number of brackets.
+The resulting coefficients stay bounded because the Euler
+derivative of a bounded Puiseux germ is bounded.
+
+Once $m_1=O(m_0)$ as proved in Section~\ref{sec:slowblock},
+we can control the change of all the $v_i$.
+In \eqref{eq:nearQ}, the difference of the slopes in the
+first two coordinates is $O(Tm_0/r)$. It has the same bound
+with the fixed-fraction derivative, since the change is
+a multiple $o(T)$ of an active field with transverse error
+$O(m_0)$. The initial arc quantity
+$(V_i)_y(Q(x))-Y'(x)(V_i)_x(Q(x))$, $Y$ the second component
+of $Q$, changes by $O(Tm_0)$ for $x=x_0(1+O(T))$ by
+\eqref{eq:euler}. Spatial displacement contributes
+$O(Tm_0)$ as well. Therefore $v_i=v_i(q_0)+O(Tm_0)$
+throughout for both derivative conventions.
+In particular $v_E=(1+o(1))m_0$, with sign determined at
+an actual use of $E$.
+
+
+\subsection{Distance from a fast axis}\label{sub:axiscompare}
+We finish the comparison in \eqref{eq:axisdet}, using
+$r\Lambda\lesssim |Y_i|$ and $|Z_i|\le C|Y_i|+o(\lbase)$
+from Section~\ref{sec:sectors}. Here $i$ is the active letter.
+Write $(r,y_i(r),z_i(r))$ for axis $i$ in the $E$ box.
+Both transverse coordinates are $O(r^{h_i+1})$, and
+\[
+ y_i(r)\sim\frac{c_i}{(h_i+1)u_i(0)}\,r^{h_i+1}
+                  \quad(h_i<\infty).
+\]
+These facts follow by integrating the field divided by $u_i$,
+using bounded transverse derivatives. For infinite order
+the axes agree. Since $Y_i,Z_i$ vanish on this axis, Taylor
+expansion in the transverse coordinates gives
+\begin{align*}
+ Y_i&=a_i^0(y-y_i(r))
+       +O\big(r(|y-y_i(r)|+|z-z_i(r)|)\big),\\
+ Z_i&=z-z_i(r)+O\big(r(|y-y_i(r)|+|z-z_i(r)|)\big),
+\end{align*}
+where $a_i^0\ne0$ since $u_i(0)\ne0$. The variable
+$z=O(r)$ by \eqref{eq:qsmall}. Use the bound for $Z_i$ to get
+\[
+ |z|\le C(|Y_i|+Y+r^{h_i+1})+o(\lbase).
+\]
+In the first expansion we can absorb $O(r|Y_i|)$ and
+$o(r\lbase)$ into $|Y_i|$ to obtain the upper bound.
+For the lower bound use \eqref{eq:nearest} if
+$r^{h_i+1}=O(Y)$. Otherwise $Y=o(r^{h_i+1})$ and the
+upper bound gives $r|z|=o(r^{h_i+1})$ from the last
+estimate for $z$ and $r\lbase\lesssim |Y_i|$.
+The leading term of $y_i$ gives the lower bound. This
+proves \eqref{eq:axisdet}.
+
+\subsection{Bounds when the radius can change order}\label{sub:longverify}
+Under \eqref{eq:long} we use the price and height bounds of
+Step~1 in the proof of Proposition~\ref{prop:long}. We check
+\eqref{eq:scaleH} in both derivative conventions.
+In scaled coordinates the fields are $V_i(q)=\bar V_i(Hq)$
+for fast letters and $V_i(q)=H^{-1}\bar V_i(Hq)$ for slow
+letters. Thus $E=\partial_x$, $p^0=\bar p$,
+$T=T_f/H+T_s=o(1)$ and $\xi=\lambda_*/H$.
+All fields and their derivatives of fixed orders are bounded,
+and derivatives of positive order of the fast fields are
+$O(H)$. Denote the scaled transverse components by $f_i',g_i'$
+and the scaled longitudinal variable by $x'$. For $k\ge0$
+of any fixed order we have
+\begin{equation}\label{eq:derH}
+ \sigma^k\big(|\partial_{x'}^k f_i'|
+               +|\partial_{x'}^k g_i'|\big)\le C S_0 .
+\end{equation}
+Indeed before scaling,
+$R^k|\partial_x^k f_i|\lesssim R^{h_i}+|y|+|z|$, and
+likewise for $g_i$. For a slow letter use $|z|=O(S)$.
+For fast letters use $|z|\lesssim S/H$ proved in Step 1.
+
+Write $r'=r/H$. At any definably chosen point, the
+longitudinal and transverse components of the scaled parameter
+derivative satisfy
+\begin{equation}\label{eq:JH}
+ |J_x|\lesssim r',\qquad
+ J_y=(1+o(1))(\partial S)/H,\qquad |J_y|\asymp S_0
+\end{equation}
+where $y>0$. Here $\partial S$ differentiates the unscaled
+maximum of $Y$, and the divisor $H$ is frozen. For the derivative
+along the choice these estimates follow from $Y=(1+o(1))S$
+and the leading terms. For the version
+at fixed fraction the difference in $J_y$ is $o(S_0)$ by
+\eqref{eq:Jdelta} and \eqref{eq:derH}. On a slow segment
+the difference in $J_x$ is $o(r')$ by the speed bound.
+On a fast segment $x$ has constant sign and is monotone,
+with speed bounded above and below in modulus. At elapsed
+fraction $u$, $t_m\min(u,1-u)\lesssim r$ by integration from
+the smaller end. Since $|\partial u|\lesssim\min(u,1-u)$
+by the Puiseux expansions of $u,1-u$, the correction to
+$J_x$ is $O(r')$.
+
+In particular $b_i=f_i'/J_y$ is bounded, and
+$a_i=(V_i)_x-b_i J_x$. On fast letters $a_i=u_i(0)+o(1)$
+and on slow letters $a_i=O(r')$. Every $a_i$ is positive
+on its own segments by \eqref{eq:cross} and the fixed sign
+of $J_y$, comparing with an actual use of $E$. Hence all
+fast $u_i(0)>0$ in the reflected coordinates.
+The first row of the basis is $\pi W=W_x-J_x W_y/J_y$,
+the second $\psi W=W_y/J_y$. Consequently
+\[
+ \|\pi\|\lesssim r'/S_0,\quad \|\psi\|\lesssim1/S_0,\quad
+ |\pi K_{i,k}|\lesssim\sigma^{1-k},\quad
+ |\psi K_{i,k}|\lesssim\sigma^{-k},
+\]
+by $S_0\lesssim r'\le\sigma$ and \eqref{eq:derH}, since
+$K_{i,k}=\partial_{x'}^k V_i$. Also $|p^0 J|=o(\xi)$ by
+\eqref{eq:pre}.
+
+\subsection{Bounds when both relative changes are small}\label{sub:boxverify}
+Use \eqref{eq:digeneral} and \eqref{eq:smbox} with
+$D=\operatorname{diag}(R,S,S)$, $\sigma=1$.
+By the first part of the proof of Proposition~\ref{prop:box},
+$\xi D_*=O(1)$ and $|z|=O(S)+o(S/D_*)$.
+All scaled fields and their fixed-order spatial derivatives
+are bounded along the path. Indeed
+\[
+ R^k\big(|\partial_x^k f_i|+|\partial_x^k g_i|\big)
+       \lesssim R^{h_i}+S+|z|\lesssim S/d_i
+\]
+in the original coordinates. A transverse derivative supplies
+a factor $S$ in the scaled variables. In the first component
+use $S=O(R)$ and the bound on $u_i$ for order zero.
+Each derivative involving the vertical coordinate is $O(d_i)$.
+The product rule gives the corresponding bounds for all fixed
+brackets, with $O(D_*)$ for derivatives involving the vertical
+coordinate. The scaled fields change by $o(1)$ along the path,
+by integration of their derivatives in time.
+
+Here $d_E=R$, and the scaled $E$ is $\partial_x$ with the
+sign convention of Section~\ref{sec:nearaxis}. At an actual $E$ point
+$|p^0_x|=O(\xi R)=O(1)$ by \eqref{eq:pairing}, and
+$p^0_y,p^0_z$ are bounded directly. The scaled adjoint
+equation with bounded coefficients gives bounded $p^0$
+throughout. Also $p^0_z=1+o(1)$ and $p^0 J=o(\xi)$ by
+\eqref{eq:pre}. The two horizontal components of $J$ have
+nonzero constant limits given by the signed orders of $R,S$
+with respect to the group Euler derivative. Indeed
+\eqref{eq:smbox} gives these limits on every selection
+with the scales frozen, and the change of derivative in
+\eqref{eq:Jdelta} adds $o(1)$ horizontally. Hence $\pi,\psi$
+are bounded. All $a_i,b_i$ are bounded and have constant
+limits throughout the group. For $a_i$ the limits are
+nonnegative, since the sign at active points is positive by
+\eqref{eq:cross} and the comparison with $E$. At those points
+\[
+ a_i\gtrsim \xi d_i
+\]
+by scaling the determinant in \eqref{eq:cross}. Moreover
+at a fast letter its limit is strictly positive, since
+$Y+r^{h_i+1}\asymp RS/d_i$ and \eqref{eq:axisdet} applies
+there.
+

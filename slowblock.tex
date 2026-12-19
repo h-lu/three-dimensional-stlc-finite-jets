@@ -1,0 +1,93 @@
+\section{Groups consisting of slow fields}\label{sec:slowblock}
+
+The original system has a fast field, but the alphabet at
+the stopping node may consist entirely of slow letters.
+We use Proposition~\ref{prop:marked} without rescaling, taking
+the largest transverse velocity at the group entrance as the
+single scale $m_0$ in \eqref{eq:firstscale}.
+
+\begin{proposition}\label{prop:slowblock}
+In the construction of Section~\ref{sec:positions}, a group
+at the stopped node whose letters are all slow cannot contain
+arbitrarily many cycles.
+\end{proposition}
+
+\begin{proof}
+Take the whole group and use $D=I$, $d_i=1$, $\sigma=1$,
+$\xi=\lambda_*$ in \eqref{eq:scaletrans}. Mark every letter.
+Write $T=o(1)$ for its duration, $q_0$ for the start of the
+group and $r=|q_0|$. Since all fields in the group are slow,
+$q=q_0+O(T r)$ throughout. By \eqref{eq:qsmall} we can
+take a signed horizontal coordinate $x>0$ of size comparable
+to $r$ throughout and write $y$ for the other coordinate.
+At every definably selected point
+\[
+ |\delta q|\lesssim r,\qquad
+ \delta x\asymp r,\qquad |p\delta q|=o(\xi).
+\]
+Indeed the position estimate can be differentiated along
+the selection by \eqref{eq:euler}, and the last bound is
+\eqref{eq:pre} since $\lbase\le\lambda_*$.
+The same bounds hold with $J$ at fixed fraction by
+\eqref{eq:Jdelta}. The covector and its parameter derivative
+are bounded as well, by \eqref{eq:p0}, \eqref{eq:euler}
+and \eqref{eq:Jdelta}. Condition \eqref{eq:base0} follows
+from \eqref{eq:pairing} for each active field.
+
+For a letter $i$ put
+\[
+ v_i=(V_i)_y-(J_y/J_x)(V_i)_x,\qquad P_i=pV_i .
+\]
+At the initial point use
+\[
+ m_0=\max_i |v_i(q_0)|,\qquad
+ m_1=\max\big(m_0,\max_i |P_i(q_0)|\big).
+\]
+Orient $y$ so that $v_i$ is positive when $i$ is active.
+By Proposition~\ref{prop:cross} we have $v_i\gtrsim\xi$
+at these points, since $\partial x\asymp r$ and the
+determinant is unchanged under the change in
+\eqref{eq:Jdelta}. Thus $m_0\gtrsim\xi$. At $q_0$ we have
+\begin{equation}\label{eq:nearline}
+ V_i=\beta_i J+O(m_1),\qquad |\beta_i|\lesssim1 .
+\end{equation}
+Take $\beta_i=(V_i)_x/J_x$. The horizontal error is bounded
+by $m_0$, and pairing with $p$ bounds the vertical error by
+$C m_1$.
+
+Appendix~\ref{sub:slowverify} extends \eqref{eq:nearline} to
+every selected point. Following the initial curve $Q(x)$
+with the first component of the active velocity gives
+$q-Q(x)=O(Tm_1)$ also after Euler differentiation.
+For fields within $O(m_1)$ of multiples of $\delta q$,
+the two terms containing $\delta^2q$ in the bracket cancel
+by \eqref{eq:nearbracket}. Consequently $|p[V_i,V_j]|\lesssim m_1$ throughout by
+definable selection. Along a segment of letter $j$,
+$\dot P_i=p[V_j,V_i]$. Each letter occurs somewhere in the
+group and there its pairing is $O(\xi)$. Hence
+\[
+ \max_i|P_i(q_0)|\le C\xi+C Tm_1,\qquad m_1=O(m_0).
+\]
+
+Choose $E$ attaining $m_0$. Since
+$v_i=v_i(q_0)+O(Tm_0)$ for either derivative
+(Appendix~\ref{sub:slowverify}), $v_E=(1+o(1))m_0$,
+with sign fixed at an active use. Thus a single reference
+letter works throughout the group.
+
+We now check the basis bounds. For any field $W$ as in
+\eqref{eq:nearline} we have
+\[
+ a_W=v(W)/v_E,\qquad b_W=(W_x-a_W E_x)/J_x .
+\]
+Both are bounded and $\|\pi\|+\|\psi\|\lesssim1/m_0$
+since $m_0\lesssim r$. Also $c_W=O(m_0)$ for the letters
+by pairing with $p$, and $a\gtrsim \xi/m_0$ when active.
+Repeated use of \eqref{eq:nearbracket} gives
+\eqref{eq:nearline} for every bracket needed in
+\eqref{eq:firstscale}. This proves all of those bounds,
+including $|P|\lesssim m_0$.
+Finally in \eqref{eq:scaledvar} one duration coefficient
+has modulus one at every switch. Proposition~\ref{prop:marked}
+bounds the number of cycles since each contains all letters.
+\end{proof}

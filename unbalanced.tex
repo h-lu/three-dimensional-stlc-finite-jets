@@ -1,0 +1,333 @@
+\section{Radial and transverse motions}\label{sec:unbalanced}
+
+It remains to consider failure of \eqref{eq:long} when
+every listed ratio $Y/r^\nu$ tends to zero or infinity.
+Only one plane coordinate at a time can then change by
+a nonvanishing fraction of its size.
+
+\subsection{The three classes of letters}
+We use the coordinates of \eqref{eq:ui} with both $r$ and
+$Y$ positive. Since $Y=O(r)$ and $\nu=1$ is on the list,
+$Y=o(r)$. Partition $I$ by
+\begin{equation}\label{eq:HVS}
+\begin{array}{c|l|c}
+ &\text{condition}&\text{time unit up to a constant}\\ \hline
+ H&\text{fast},\quad r^{h_i+1}\ll Y&r\\
+ V&\text{fast},\quad Y\ll r^{h_j+1}
+       \quad\text{or slow},\quad Y\ll r^{h_j}&Y/r^{h_j}\\
+ S&\text{slow},\quad r^{h_k}\ll Y&1 .
+\end{array}
+\end{equation}
+Thus $E\in H$ and $V$ is nonempty. We use $V$ without a
+subscript for this set, and $V_j$ for a field as before.
+For $i\in H,\ j\in V$ we have $h_i\ge h_j$, with strict
+inequality if $j$ is fast, since these orders are integers.
+
+In each group use its own price scale $\lambda_*=s^{L-\varpi_*}$
+and $\partial=(s/(L-\varpi_*))d/ds$. The base price $\lbase=s^L$
+is the same for the entire word, with $\lbase\le\lambda_*$.
+In formulas involving prices we index a letter occurrence
+by the letter when there is no ambiguity. Thus
+$\Lambda_i=\rho_i\lambda_*$ may have different factors
+$\rho_i$ at different occurrences. Write
+$\mathcal B,\widehat{\mathcal B}$ for $B_i,\widehat B_i$
+in \eqref{eq:bi} up to the point considered, allowing a
+partial segment as in \eqref{eq:pre}. At successive segment ends within the group both sums are
+nondecreasing, since $\partial$ has the same normalization
+and $\partial t_m>0$ at every positive duration. For a definably chosen point,
+\begin{equation}\label{eq:mathB}
+ p\partial q=-\mathcal B,\qquad
+ \mathcal B\asymp\widehat{\mathcal B}\asymp
+ \Gamma=\sum_{\rm pre}\Lambda_m t_m=o(\lbase)
+\end{equation}
+when the prefix is nonempty. These sums refer to the
+whole prefix, including positions before our group.
+All estimates below are for a fixed word as $s\to0$.
+We count cuts and their lengths in cycles, uniformly
+in the word.
+
+We first show that between the first and last uses of $E$
+in the group,
+\begin{equation}\label{eq:movement}
+\begin{gathered}
+ |z|\le C Y+o(\lambda_*),\\
+ \begin{array}{lll}
+ i\in H:&u_i(0)=\varepsilon U_i,\quad U_i>0,
+           &\lambda_* r=O(Y),\\
+ j\in V:& f_j\sim-\varepsilon c_j^+ r^{h_j},\quad c_j^+>0,
+           &\lambda_*=O(r^{h_j}),\\
+ k\in S:&&\lambda_*=O(Y).
+ \end{array}
+\end{gathered}
+\end{equation}
+The rows concern active segments of the indicated letter.
+On $H$ segments, $r$ changes strictly in direction $\varepsilon$
+and $Y$ changes by a factor $1+o(1)$. On $V$ segments, $Y$
+changes strictly in direction $-\varepsilon$ and $r$ changes
+by a factor $1+o(1)$. On $S$ segments both factors are
+$1+o(1)$.
+
+For the proof, \eqref{eq:axisdet} controls fast letters.
+We propagate the height bound from one $E$ segment to the
+next in time direction $-\varepsilon$, in which $Y$ increases
+on $V$. At entry into a slow segment,
+\[
+ \lambda_*\lesssim r^{h_j}+Y+|z|
+          \lesssim r^{h_j}+Y+o(\lambda_*)
+\]
+by \eqref{eq:cross}. Absorbing the last term gives the
+corresponding price bound in \eqref{eq:movement}. On $V$
+we integrate $|g_j|\lesssim|f_j|$ with respect to $Y$.
+Appendix~\ref{sub:movement} verifies the signs and relative
+changes for all three classes.
+For $\varepsilon=-1$ the traversal is forward in time.
+In that case the proof applies across successive groups
+with their respective prices, since an $o(\Lambda_i)$
+error stays of smaller order than every later price.
+
+After omitting $S$, call a maximal run of $H$ or $V$ letters
+an $H$ or $V$ \emph{interval}, including its internal $S$
+segments. A \emph{turn} comprises the facing ends of unlike
+intervals and the $S$ segments between them. An interval is
+\emph{complete} if it has a turn at each end.
+
+Each cycle has designated positions in $H$ and $V$. Thus
+an interval or an $S$ string meets at most two cycle interiors,
+and four consecutive cycles suffice to remove it with its
+boundary turns. We work between the first and last $E$ uses
+by omitting the end cycles. After each cut, omitting the outer
+two cycles on each side leaves only intervals complete in
+the original run.
+
+\subsection{Leading monomials}\label{sub:monomials}
+Choose one $j_0\in V$ and apply \eqref{eq:calibrate} with
+$J=j_0$ and $y=Y$. The leading coefficient
+$-\varepsilon c_{j_0}^+\ne0$ supplies the denominator.
+Keep the same notation for fields,
+covectors and coordinates after subtracting $\zeta(Y)$.
+The estimates in \eqref{eq:movement} persist. Put
+\begin{equation}\label{eq:dHV}
+ d_i=r/U_i\quad(i\in H),\qquad
+ l_j=Y/(c_j^+ r^{h_j})\quad(j\in V).
+\end{equation}
+In this section and the rest of the proof $l_j$ denotes
+this time unit. We will write out the duration coefficients
+when using \eqref{eq:pairvariation}.
+
+Consider the monomials present in
+\begin{equation}\label{eq:monom}
+ d_i g_i(r,Y,0)\quad(i\in H),\qquad
+ l_j g_j(r,Y,0)\quad(j\in V).
+\end{equation}
+After shifting all exponent pairs by a common pair, they
+are nonnegative integers. Only finitely many pairs are
+minimal in the coordinatewise order. Indeed in a list
+of distinct minimal pairs ordered by increasing first
+coordinate the second coordinates strictly decrease.
+The same argument applies separately to each convergent
+series. Add to the list of Section~\ref{sec:sectors} all
+positive exponents $\nu$ at which any two distinct minimal
+pairs under comparison have the same weighted degree
+for weights $1,\nu$. We do this for the joint list, for
+each individual series, and also for the separate series
+$g_k(r,Y,0)$ for $k\in S$. We include the individual series
+in a further finite collection of charts. In each, keep $r$
+and use the initial $Y,z$ at $r=0$ along one of the fast
+fields in $H$, starting in the coordinates just calibrated.
+These charts exist since $u_i(0)\ne0$. We take the union
+over all possible choices of the sector, signs, classes
+and fields. The construction requires no previous knowledge
+of the minimizing word.
+
+In the absence of finite positive ratios, every nonzero
+series in this comparison has a unique dominant exponent
+pair. If \eqref{eq:monom} is not identically zero, write
+$G=r^aY^b$ for the dominant monomial of the joint list,
+omitting its coefficient. Thus
+\begin{equation}\label{eq:AC}
+ d_i g_i(r,Y,0)=A_i G+o(G),\qquad
+ l_j g_j(r,Y,0)=C_j G+o(G).
+\end{equation}
+If all series in \eqref{eq:monom} vanish, put
+$G=A_i=C_j=0$, with $a=b=0$ in terms involving $G$.
+In that case $o(G)$ in the series estimates denotes zero.
+We have $G=O(Y)$
+and, for $G\ne0$,
+\[
+ b\ge0,\qquad A_i\ne0\ \Longrightarrow\ a\ge1,\qquad
+ C_j\ne0\ \Longrightarrow\ b\ge1,\quad a+h_j\ge0 .
+\]
+These follow from the orders $h_i$ and \eqref{eq:HVS}.
+Also $A_E=0$, and if $a=0$ then $C_{j_0}=0$ by
+\eqref{eq:noh}.
+
+We need an absolute error bound on boxes reaching the axes.
+For a nonzero analytic series $f$ in two variables let
+$\mathcal M$ be its minimal exponent pairs and $(u_0,v_0)$
+the dominant pair, with coefficient $c$. Set
+$H_0=r^{u_0}Y^{v_0}$. For fixed $C,k$ on $|X|,|t|\le C$,
+\begin{equation}\label{eq:absolute}
+ \left\|f(rX,Yt)-c H_0 X^{u_0}t^{v_0}\right\|_{C^k}
+ \lesssim H_0\left(r+Y+
+ \sum_{(u,v)\in\mathcal M}'
+          \frac{r^uY^v}{H_0}\right)=o(H_0).
+\end{equation}
+The prime omits $(u_0,v_0)$ and the derivatives are in $X,t$. In particular
+the error is measured at the original positive scales $r,Y$
+even at $X=0$ or $t=0$. Indeed assign each monomial to a
+minimal pair it dominates. After factoring out this pair,
+the nonconstant terms have absolute sum $O(r+Y)$ on a
+complex box twice as large. Cauchy's estimates give
+\eqref{eq:absolute} on the smaller box. The same bound thus
+applies to the absolute series. For \eqref{eq:monom} we
+apply it to the analytic component first, then multiply
+by the time unit \emph{frozen at the original point}.
+
+The estimate also controls the weighted derivatives
+$r\partial_r,Y\partial_Y$ at the given point. On a fixed
+word, definable selection at a maximum bounds every small
+ratio by $O(s^\delta)$ for some $\delta>0$. Thus the
+relative errors at the original scales remain small even
+after multiplication by $O(|\log s|)$. This applies in the
+further charts whenever the second coordinate is asymptotic
+to $Y$.
+
+\subsection{Connections consisting of letters of \texorpdfstring{$S$}{S}}
+To measure the covector in the two plane coordinates we now
+use the signed components $P,Q$ and their total size $D_0$,
+defined by
+\begin{equation}\label{eq:PQ}
+ P=-\varepsilon r p_r,\qquad Q=\varepsilon Y p_Y,\qquad
+ D_0=|P|+|Q|.
+\end{equation}
+At a selected point, \eqref{eq:mathB} gives
+\begin{equation}\label{eq:zeuler}
+ |z|\lesssim D_0+\Gamma,\qquad \Gamma=o(\lambda_*).
+\end{equation}
+Indeed $p_z=1+o(1)$, the orders of $r,Y$ are positive,
+and either $z$ vanishes or $|z|\lesssim|\partial z|$.
+A uniform bound over each segment follows by selecting
+a maximum ratio, or a point with unbounded ratio if the
+estimate fails. The last assertion uses the bound on the
+whole charge.
+
+On any active $S$ segment,
+\begin{equation}\label{eq:passive}
+ |g_k(r,Y,0)|+|\dot P|+|\dot Q|\lesssim D_0+\lambda_* .
+\end{equation}
+In fact $u_k=O(r)$, $f_k=O(Y+|z|)$, $p_Y=O(1)$.
+Thus $pV_k=-\Lambda_k$ and \eqref{eq:zeuler} give the
+bound on $g_k(r,Y,0)$. Its weighted derivatives have the
+same bound by the individual monomial comparison. For use
+also on the other segments, the adjoint equations in
+\eqref{eq:PQ} read, for components $(u,f,g)$,
+\begin{equation}\label{eq:PQdot}
+\begin{split}
+ \dot P&=(u/r-u_r)P+(r f_r/Y)Q+\varepsilon p_z r g_r ,\\
+ \dot Q&=(f/Y-f_Y)Q+(Y u_Y/r)P-\varepsilon p_z Y g_Y .
+\end{split}
+\end{equation}
+On $S$, $r f_r=O(Y+|z|)$. Using $|Q|/Y=O(1)$
+for the terms containing $z$ proves \eqref{eq:passive}.
+Hence on any string of $S$ segments, $D_0+\lambda_*$ has
+comparable size throughout and the changes of $P,Q$ are
+$o(D_0+\lambda_*)$.
+
+We show that the number of maximal $S$ strings with
+$D_0=O(\lambda_*)$ at some point and with a neighboring
+$H$ or $V$ segment is at most twenty in one group.
+Choose one switch to such a neighbor for each string.
+At the switch freeze $r,Y,\lambda_*$ as coordinate units
+and multiply each field by its time unit $d$, namely
+$1,d_i$ or $l_j$. Normalize the covector by dividing its
+expression in these coordinates by $\lambda_*$. Since $\lambda_*=O(Y)$ by \eqref{eq:movement}
+and $|z|=O(\lambda_*)$ by \eqref{eq:zeuler}, the scaled
+covector and both fields with first derivatives are bounded
+(Appendix~\ref{sub:switchunits}). In particular if the two fields in order are
+$V_m,V_{m+1}$ and the neighbor has unit $d$, then
+\[
+ d\,|p[V_m,V_{m+1}]|\lesssim\lambda_* .
+\]
+In the scaled plane the neighbor velocity tends to
+$(\varepsilon,0)$ or $(0,-\varepsilon)$, whereas the two
+components of the scaled $\partial q$ tend to positive
+numbers. Thus in \eqref{eq:pairvariation} we can take
+the coefficient of the $S$ duration equal to one and
+solve for the other duration coefficient and $\sigma_m$
+to make the horizontal derivative at the switch zero
+in this chart. The coefficients are respectively $O(d)$
+and $O(1)$. Corollary~\ref{cor:exc}(2), with $\Sigma=1$,
+applies since the $S$ duration tends to zero. The bracket
+bound is incompatible with \eqref{eq:stricth}, proving
+the count.
+
+Discarding these strings allows us to assume on every
+remaining $S$ connection that
+\begin{equation}\label{eq:Sconn}
+ \lambda_*=o(D_0),\qquad |\Delta P|+|\Delta Q|=o(D_0).
+\end{equation}
+The size on the right can be taken anywhere on the connection.
+The count applies separately in each further chart once
+the second coordinate is asymptotic to $Y$ and the bounds
+\eqref{eq:movement} hold there. We use only the calibrated
+chart until \eqref{eq:Azero} is proved.
+
+\subsection{First variations at a turn}
+We use the price amounts
+\begin{equation}\label{eq:RL}
+ R=\lambda_* r,\qquad R_i=\Lambda_i d_i,\qquad L_j=\Lambda_j l_j
+\end{equation}
+and the small ratios
+\[
+ \chi_i=r+r^{h_i+1}/Y,\qquad
+ \psi_j=\begin{cases}l_j/r&j\text{ fast},\\ l_j&j\text{ slow}.\end{cases}
+\]
+At an active point of the indicated kind,
+\begin{equation}\label{eq:PV}
+\begin{array}{ll}
+ H:& P=A_iG+R_i+o(G+R)+O(\chi_i |Q|),\\
+ V:& Q=C_jG+L_j+o(G+\lambda_* l_j)+O(\psi_j |P|).
+\end{array}
+\end{equation}
+For an empty position tested by \eqref{eq:design}, each
+line gives the corresponding upper bound with its own
+price. Indeed multiply $pV=-\Lambda$ or $pV\ge-\Lambda$
+by $d_i$ or $l_j$ and use \eqref{eq:AC}. In the first line
+the coefficient of $-P$ before division is
+$\varepsilon u_i/U_i=1+o(1)$. In the second, the axis term
+of $f_j$ gives coefficient $-1$ on $Q$, with errors
+$O((r+l_j)|Q|)+O(l_j |z|)$ since $p_Y$ is bounded.
+All other errors from evaluating the transverse components
+at $z$ instead of zero are bounded by $C d|z|$ for the
+corresponding time unit $d$. By \eqref{eq:zeuler} these
+allow absorption of a small multiple of the unknown on
+the left. The remaining height errors are included in
+\eqref{eq:PV}. This derivation also works for a tested
+field which has no active segment at the point.
+
+At a turn of $i\in H$ and $j\in V$ the two lines apply
+together, with \eqref{eq:Sconn} if needed. In particular
+\begin{equation}\label{eq:Nturn}
+ \begin{split}
+ N&=G+R+L_j,\qquad D_0=O(N),\\
+ P&=A_iG+R_i+o(N),\qquad Q=C_jG+L_j+o(N).
+ \end{split}
+\end{equation}
+Here and below $r,Y$ may be taken at either end since the
+ratios across the connection tend to one. If the connection
+is nonempty then $\lambda_*=o(D_0)$, so $N\asymp G$ and
+the connection errors are $o(G)$. We will need a sharper
+one-sided bound for $Q$. For a direct turn substitute the
+first line of \eqref{eq:PV} into the second and absorb
+the term in $\psi_j\chi_i |Q|$. This gives
+\[
+ Q=C_jG+L_j+o(G+\lambda_* l_j)+O(\psi_j R).
+\]
+Since $\psi_j r=o(l_j)$ when $j$ is slow and $l_j=o(r)$
+when $j$ is fast, we conclude in both kinds of turn that
+\begin{equation}\label{eq:Qturn}
+ Q\ge -C G-
+    \begin{cases} C\lambda_* l_j & j\text{ fast},\\
+                   0 & j\text{ slow} .
+    \end{cases}
+\end{equation}

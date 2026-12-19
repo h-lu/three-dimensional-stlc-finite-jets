@@ -1,0 +1,157 @@
+\section{Ordering the limiting motions}\label{sec:modes}
+
+To finish Proposition~\ref{prop:comparable} we use
+\eqref{eq:compbr} to order the scalar equations in $u$.
+This will allow us to impose the two constraints from $E$
+and $J$ on a common interval.
+
+\subsection{A finite family of scalar equations}
+Work before the final group. Omit the groups containing
+an exception to \eqref{eq:compbr} or a zero of any
+nonidentically zero $b_i$ in \eqref{eq:limangle}. Here and
+below a group is counted by its closed interval of $u$ values,
+which has positive length. A division point meets at most
+two such intervals. No $b_i$ for a letter of positive limiting
+duration vanishes identically.
+
+On a positive-duration segment divide the limiting field
+by its angular velocity. In $(w,u,Z)$ it becomes
+\[
+ (A_i(u),1,e^{mw}B_i(u)),\qquad
+ A_i=U_i/b_i,\qquad B_i=G_i(1,u)/b_i .
+\]
+The covector is transported also by this reparametrized
+field, since the additional term from the derivative of the
+multiplier is proportional to the vanishing pairing in
+\eqref{eq:unpriced}. Similarly \eqref{eq:compbr} is
+preserved at a join, with the pairing multiplied by a
+positive factor. Write
+\begin{equation}\label{eq:modes}
+ v=e^{-mw}\bar p_w,\qquad H=-e^{-mw}\bar p_u,\qquad
+ H_i(u,v)=A_i(u)v+B_i(u).
+\end{equation}
+Then $v,H$ are continuous and along a piece of letter $i$
+\begin{equation}\label{eq:modeode}
+ H=H_i(u,v),\qquad v'=-m H .
+\end{equation}
+Indeed the annihilating covector gives the first equality
+and $\bar p_w'=-m e^{mw}B_i$ gives the second.
+At an $i,j$ join the bracket pairing divided by $e^{mw}$
+for these fields equals
+\[
+ (A_j'-A_i')v+B_j'-B_i'+m(A_i B_j-A_j B_i)
+              =\frac{d}{du}(H_j-H_i)(u,v(u)).
+\]
+We used $H_j=H_i=H$ at the join. Hence this derivative is
+nonpositive.
+
+We need the following elementary bound, with uniformity
+in $m$. The number and degrees of all rational functions
+$A_i,B_i$ have fixed bounds. Indeed if some $G_i$ is nonzero,
+$m$ is in the finite list following \eqref{eq:Mcomp}.
+Otherwise all $B_i$ vanish.
+
+\begin{lemma}\label{lem:modes}
+Suppose continuous $v,H$ satisfy \eqref{eq:modeode} on
+successive intervals from a finite list of rational functions
+$A_i,B_i$ without poles on the domain. Suppose at each join
+from $i$ to $j$ that $d(H_j-H_i)(u,v(u))/du\le0$.
+The domain can be divided into a bounded number of intervals
+on each of which a single index gives \eqref{eq:modeode}
+throughout. The bound depends only on the size of the list
+and the degrees of its rational functions.
+\end{lemma}
+
+The proof in Appendix~\ref{sub:modeverify} partitions at
+zeros of rational functions of bounded degree, including
+the signed areas of triples $(A_i,B_i)$ and the derivatives
+at pairwise intersections. On each remaining interval,
+a strict join followed by another join places the middle
+slope strictly between its neighbors. Hence the slopes of
+successive pieces are strictly ordered. At equality, the
+intersection curve solves both linear equations, so uniqueness
+permits merging the pieces. This dichotomy gives a bound
+independent of the value of $m$.
+
+\subsection{The constraints from two letters}
+If the number of groups were unbounded, we could retain
+arbitrarily many complete groups on one interval where
+$H=A_i v+B_i$ for a single $i$, by Lemma~\ref{lem:modes}
+and \eqref{eq:cuts}. We show that two equations, each known
+somewhere in every group, then hold on a common open interval.
+
+In the coordinates of \eqref{eq:limitvars},
+\[
+ \bar p_X=X^{m-1}(v+\nu u H),\qquad
+ \bar p_Y=-X^{m-\nu}H .
+\]
+Therefore by \eqref{eq:unpriced} at a use of $E$ and a use
+of $J$ respectively,
+\begin{equation}\label{eq:EJ}
+ v+\nu u H=0,\qquad
+ U_J(v+\nu u H)-F_J H+G_J(1,u)=0 .
+\end{equation}
+Here $F_J\ne0$ by \eqref{eq:carrier}. At a zero-duration
+position the continuous covector gives exactly the same
+equation. Every group has a position of each kind.
+
+Upon substitution of the single equation for $H$, each
+constraint is $a(u)v+b(u)=0$ with rational functions of
+uniformly bounded degrees. For $a\equiv0$ it is an identity
+or has only boundedly many roots. Otherwise divide at the
+zeros of $a$ and put $\phi=-b/a$. The equation
+\[
+ (v-\phi)'=-m A_i(v-\phi)-m H_i(u,\phi)-\phi'
+\]
+has a rational inhomogeneous term. Divide at its zeros if
+it is not identically zero. On each remaining interval,
+by an integrating factor, $v-\phi$ has at most one zero or
+is identically zero. All division counts are bounded
+independently of the coefficients and $m$. Since distinct
+groups have disjoint interiors, at most two can use a given
+isolated zero. Thus we can retain an open interval with
+arbitrarily many whole groups on which both equations
+\eqref{eq:EJ} hold everywhere.
+
+The first equation and $v'=-mH$ imply
+\[
+ v=C|u|^{m/\nu}
+\]
+since $u$ has fixed nonzero sign. The second equation says
+$G_J(1,u)=F_J H$. If $C\ne0$, the right side is a nonzero
+multiple of $|u|^{m/\nu-1}$. A polynomial agreeing with this
+function on an open interval must consist of the single power
+of degree $m/\nu-1$, by applying $u\,d/du$ to the polynomial.
+Even when this degree is an integer, the corresponding
+$x$-exponent in the original series must be
+\[
+ m-\delta_J-\nu(m/\nu-1)=h_J .
+\]
+This is excluded by \eqref{eq:noh}. It follows that
+$v=H=0$ throughout.
+
+\subsection{Exclusion of the limiting scale}
+The horizontal covector is therefore zero on this interval.
+When $D=1$ we also have $Z=0$ by \eqref{eq:eulerlim}.
+For every letter $j$, apply \eqref{eq:unpriced} at one
+use per group. The equation reduces to $G_j(1,u)=0$,
+also when $\delta_j=0$ since then $D=1$.
+These polynomials have uniformly bounded degrees, so with
+sufficiently many groups they all vanish identically. By
+weighted homogeneity this excludes every monomial attaining
+the scale in \eqref{eq:Mcomp}.
+
+It remains possible only that $A\asymp M$. But then all
+positive-duration limiting fields have identically zero
+height component. The adjoint equation transports the
+covector with zero horizontal components and last component
+one unchanged to the end, including through the last group.
+This uses only the original scaled adjoint equation, valid
+also where the limiting price contributes. The height stays
+constant, in particular zero when $D=1$. Zero-duration
+positions do not change either quantity. Thus the pairing
+at every position from this interval onwards is zero.
+The maximum defining $A$ is attained in the last group.
+At such a position the pairing has limit
+$-\lim\Lambda_a d_a/M<0$, a contradiction. This proves
+Proposition~\ref{prop:comparable}.

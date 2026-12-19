@@ -1,0 +1,280 @@
+\section{The direction of crossing}\label{sec:orientation}
+
+Consider a minimizing word of Proposition~\ref{prop:repeat}. The two fields at a
+switch have negative pairing with the same covector. We show
+they cross the projected arc of switch points in the same
+direction. Applying the same test inside segments will bound
+the number of crossings of a fixed plane arc.
+
+Write $q=q(s)=(P,z)$ for a definably chosen point of the word
+in the violating direction. Here $P$ denotes the true plane
+position. We may choose the initial or final point, a switch,
+or a point part way along any positive segment. Let $r=|P|$.
+We have $r>0$ at positive elapsed time by
+Section~\ref{sub:restart}. At the initial point $P=0$ would
+give $z\ge0$ by \eqref{eq:gap}, comparing with zero. Strict
+inequality is impossible by replacing this point by zero and
+using \eqref{eq:flow}. From zero the first segment would
+either be stationary or could be taken as a source on a fast
+axis, saving its charge. Hence $r>0$ also at the start.
+Call a field $V$ on our lists negative at $q$ if
+\begin{equation}\label{eq:negative}
+ p V(q)\le-c\lbase
+\end{equation}
+for some fixed $c>0$ along the germ. At a switch both incident
+fields have this property by \eqref{eq:pairing}.
+
+\begin{proposition}\label{prop:cross}
+For the fixed plane projection, all negative fields at a
+chosen $q$ have the same strict sign of
+$\det(\partial P,V_{\hor}(q))$, and
+\begin{equation}\label{eq:cross}
+ |\det(\partial P,V_{\hor}(q))|\gtrsim r|p V(q)|.
+\end{equation}
+The sign is common to all segments of the word. The same
+statements hold with $\partial P,V_{\hor}$ replaced by
+$\partial\pi(q),D\pi(q)V$ for any of the prescribed projections
+satisfying $D\pi(0)e_z=0$, with reversal of sign for a change
+of orientation. In each such projection a fixed definable
+half-arc issuing from zero is met at most four times for
+sufficiently small $s$.
+\end{proposition}
+
+We first lift the selected arc so that its tangent lies in
+the kernel of $p$. We then compare negative fields on the lift
+and transfer the crossing signs back to the actual word.
+
+\subsection{Changing the height on a selected arc}
+Use \eqref{eq:rates} and denote the charges up to the chosen
+point, and a related sum, by
+\begin{equation}\label{eq:pre}
+ \Gamma=\sum_{\rm pre}\Lambda_i t_i,\qquad
+ B_0=\sum_{\rm pre}\Lambda_i\partial t_i,\qquad
+ p\partial q=-B_0 .
+\end{equation}
+The last time counts only the portion traversed. Differentiating
+the state along the selected arc, the initial term vanishes by
+\eqref{eq:pstart} and the time terms give $-B_0$ by
+\eqref{eq:pairing}. No derivative of a price enters. Each positive partial duration
+is a Puiseux germ tending to zero. Hence
+$0\le B_0\lesssim\Gamma=o(\lbase)$ and $B_0\asymp\Gamma$
+if $\Gamma>0$.
+
+Define for this selection alone
+\begin{equation}\label{eq:lift}
+ h(s)=\int_0^s\frac{L B_0(v)}{v p_z(v)}\dd v,\qquad
+ \widetilde q=q+h e_z=(P,\widetilde z).
+\end{equation}
+This integral is a Puiseux germ since $B_0$ has positive
+order or vanishes. A term with $t_i\sim c_i' s^{\nu_i}$,
+$\nu_i>0$, contributes asymptotically
+$\nu_i\Lambda_i t_i/(\nu_i+L-\varpi_i)$ to $h$, by
+\eqref{eq:p0}. Therefore, for some $\delta>0$ depending
+on the arc,
+\begin{equation}\label{eq:h}
+ 0\le h\le (1-\delta)\Gamma,\qquad
+ p\partial\widetilde q=0,\qquad h=o(\lbase),\quad
+ \partial h=o(\lbase).
+\end{equation}
+We view $p$ at $\widetilde q$ by translation in the fixed
+coordinates. For negative fields
+$pV(\widetilde q)=(1+o(1))pV(q)$. Put $n=p/p_z$.
+
+We compare $\widetilde q$ with sources in both directions.
+At every forward source endpoint $(P_*,z_*)$, and every
+initial point $(P^*,z^*)$ of a return source in original
+coordinates, we have
+\begin{equation}\label{eq:bothsrc}
+ z^*-2b|P^*-P|\le\widetilde z\le z_*+2b|P_*-P|.
+\end{equation}
+In fact replace the prefix by the forward source, keep
+all remaining durations at their positions and use the
+same graph argument in \eqref{eq:min}. The charge saved is
+$\Gamma$. With $\Delta=z_*-z$, $l_*=|P_*-P|$,
+\eqref{eq:flow} and minimality give
+\[
+ \Gamma\le\Delta+b l_*+o(1)(|\Delta|+l_*).
+\]
+For $\Delta<0$ we get $\Delta+2b l_*\ge\Gamma$, and
+for $\Delta\ge0$ we get
+$\Delta+2b l_*\ge(1-o(1))\Gamma$. This proves the upper
+bound by \eqref{eq:h}. For the lower bound test the uncharged
+prefix with the return source as target. Use its own initial
+cut value $G_+$ if needed. A positive gain is forbidden at a
+zero final radius. Hence $z\ge z^*-a|P-P^*|$, giving the
+assertion.
+
+Taking zero as both sources also gives
+\begin{equation}\label{eq:qsmall}
+ |z|+|\widetilde z|+\Gamma\le C b r,\qquad
+ |z_r|+|\widetilde z_r|\le C' b .
+\end{equation}
+Since $r$ has positive order, it is a valid parameter. We have
+$z\ge-a r$, and using $\Delta=-z$ in the saved
+charge inequality gives the upper bounds. The derivative
+bounds follow by the leading terms, since for any $O(b r)$
+germ of order greater than one its derivative tends to zero.
+The derivative $P_r$ tends to a unit vector.
+
+\subsection{Excluding a short height decrease}\label{sub:insert}
+Suppose that for arbitrarily small fixed duration bounds
+we can insert a path from the prescribed family between two
+points of the lifted arc, starting at $\widetilde q(s_-)$ and
+ending at $\widetilde q(s_+)+(v,-m)$, where $s_\pm\asymp s$ and
+\begin{equation}\label{eq:exins}
+ m\ge c_0\lbase,\qquad |v|\le C_* m .
+\end{equation}
+Here $C_*$ is any constant fixed before choosing $a$,
+with $a C_*<1/4$. Choose the duration bound within the
+test budget. We join the true prefix at $s_-$ to the true
+suffix at $s_+$ by this insertion and append the return word
+for $s_+$, omitting the charges.
+Substitute the common cut value $G_c$ at each positive cut
+radius. The associated height changes are $o(\lbase)$ by
+\eqref{eq:gapprice} and \eqref{eq:failure}, since
+$s_\pm^L\asymp s^L$. The two lifts add only $o(\lbase)$
+errors by \eqref{eq:h}. At the join with the return word
+the original endpoint discrepancy is $o(\lbase)$ as well.
+The insertion can use \eqref{eq:profiles} with the same
+parameters at its changed starting point, by
+\eqref{eq:mixedbounds} and the Lipschitz estimate there.
+Thus the resulting test has
+\[
+ J\ge m-a|v|-o(m+|v|)\ge m/2 .
+\]
+Indeed the difference due to the insertion is transported
+by the suffix and return word, both of duration $o(1)$.
+All other errors are $o(\lbase)$. With a source at either
+end positive gain is impossible. Otherwise the bound from
+Proposition~\ref{prop:ray} is $o(\lbase)$ because both
+radius weights are $o(\lbase)$ and the test duration is
+bounded. This contradicts $J\ge m/2$.
+
+We will use two kinds of comparisons in fixed analytic coordinates
+with $dZ(0)=dz$. For a source, any strict decrease contradicts
+\eqref{eq:bothsrc} if the horizontal error in those coordinates
+is of smaller order. Indeed, returning to the original coordinates
+adds at most a fixed multiple of the decrease to the horizontal
+error, and we chose $b$ small relative to these bounds.
+The reverse comparison uses negated height.
+
+For a short insertion we need quantitative savings.
+Fix an error ratio $\eps>0$.
+Write $Q(t)$ for the arc and $T>0$ for the scale of its parameter.
+Given $D_0(T)>0$, the desired conclusion is a motion from
+$Q(t_-)$ to
+\begin{equation}\label{eq:su}
+ Q(t_+)-m_* e_z+v,\qquad
+ m_*\ge c_* D_0(T),\qquad |v|\le\eps m_*,
+ \qquad T/2<t_\pm<2T .
+\end{equation}
+We require this for all sufficiently small $T$ at any
+prescribed small bound on duration, with $c_*>0$ independent
+of $T$. We require at most three pieces of \eqref{eq:profiles},
+from a list fixed independently of the arc and of the duration
+bound. In particular, the two endpoints need not be in order
+of increasing arc parameter.
+
+When $D_0(T)\gtrsim\lbase$ and $t_\pm$ correspond to parameters
+$s_\pm\asymp s$, \eqref{eq:su} gives precisely the forbidden
+insertion \eqref{eq:exins}. Indeed the original height decrease
+is at least $m_*/2$ for small $\eps$, and the horizontal error
+is $O(m_*)$, with constants fixed before $a$.
+
+\subsection{Transverse velocity on the lifted arc}
+We first show that in the original plane, for any prescribed
+large $A_0$, our choices of $b$ and then $a$ can be made so
+that each negative field has
+\begin{equation}\label{eq:largetrans}
+ |\det(P_r,V_{\hor}(\widetilde q))|
+              \ge A_0 |nV(\widetilde q)| .
+\end{equation}
+This permits comparison between different projections.
+
+For a fast field use its flow box $(X,Y,Z)$ with
+$V=\partial_X$, $dZ(0)=dz$ and axis $Y=Z=0$.
+Positive analytic rescalings of $V$ are harmless. In these
+coordinates normalize $n$ to have last component one, obtaining
+\[
+ n_1=dZ-\mu\,dY-\alpha\,dX,\qquad
+ |\mu|\le Cb,\quad 0<\alpha\le Cb,\quad
+ \alpha\asymp -n V(\widetilde q).
+\]
+The comparison factors here are bounded in terms of the
+coordinate changes alone. Write $X,Y,Z$ for the coordinates
+of $\widetilde q$. We have $Z_r=\mu Y_r+\alpha X_r$.
+For $X>0$ use the forward axis point at the same $X$ in
+\eqref{eq:bothsrc}, which gives $Z\le C b|Y|$.
+Indeed the old height difference equals
+$Z+o(1)(|Y|+|Z|)$, and the old horizontal difference
+is $O(|Y|+|Z|)$. Since $X_r>0$ in this case, integration
+gives $Z\ge-C b|Y|$, using monotonicity of $Y$.
+For $X<0$ use the return axis point for the lower bound
+and integration for the upper one. If $X\equiv0$ integrate
+directly. By leading terms we conclude that
+\begin{equation}\label{eq:fastangle}
+ |Z|\le C b|Y|,\qquad |Z_r|\le C' b |Y_r|,\qquad
+ \alpha |X_r|\le C'' b |Y_r|.
+\end{equation}
+The derivative estimate follows from equality of the orders
+when $Z$ and $Y$ are comparable, and from $Z_r=o(|Y_r|)$
+when $Z=o(|Y|)$ and $Y\ne0$. If $Y$ vanished identically
+then $Z$ and $X_r$ would also vanish, which is impossible.
+As $|X_r|+|Y_r|$ is bounded below, $|Y_r|\gtrsim\alpha/b$
+with a factor depending only on the coordinate changes.
+In returning to the original plane, the determinant with
+$\partial_X$ includes the term from $Y_r$ with coefficient
+bounded away from zero and an $O(|Z_r|)$ remainder. This
+proves \eqref{eq:largetrans} for small $b$. In the box
+itself its sign with the arc tangent first is $-\sgn Y$.
+
+For slow fields we use a frame adapted to the arc. Write the arc in fixed orthonormal plane coordinates as
+\[
+ Q(x)=(x,Y(x),H(x))\to0,\qquad
+ n=dz-H'\dd x-\mu(dy-Y'\dd x).
+\]
+Suppose $Y,H,\mu$ are Puiseux germs and $Y',H',\mu$ are bounded.
+For $W_1,W_2$ vanishing at zero set
+\begin{equation}\label{eq:vw}
+ \begin{split}
+ W_i(Q)&=(a_i,b_i,c_i),\qquad v_i=b_i-a_iY',
+      \qquad d_i=-n W_i(Q),\\
+ W_i(Q)&=a_i Q'+v_i e_y+(\mu v_i-d_i)e_z .
+ \end{split}
+\end{equation}
+
+For a single slow $V$ we omit the index. Choose from finitely
+many signed orthonormal frames so that the lifted arc has
+$x\asymp r$, $x_r\gtrsim1$ and $Y'$ bounded, by a finite
+cover of the unit circle. Use $n=p/p_z$, so
+$|\mu|\le C b$ and $d=-nV>0$.
+Failure of \eqref{eq:largetrans} would give
+$|v|\le C A_0 d$ as germs. With $b$ small enough,
+$d-\mu v\ge d/2$. Follow the arc by $\dot x=V_x$ for
+a small fixed time starting at the chosen point. As
+$V_x=O(x)$ the final $x$ is comparable to the initial $x$
+and $d$ is comparable to its initial value along this motion.
+By \eqref{eq:vw} the reference velocity exceeds the field
+by $-v e_y+(d-\mu v)e_z$. Its vertical integral $m_0$
+is at least a fixed multiple of $\lbase$ and the horizontal
+integral in absolute variation is at most $2C A_0 m_0$.
+Deleting these additions gives a decrease at least $m_0/2$
+and horizontal error at most $(2C A_0+1)m_0$, by \eqref{eq:strip} with a sufficiently short time.
+Comparable $x$ gives comparable $s$ by the Puiseux leading
+term. Choosing $a$ sufficiently small in terms of $A_0$
+contradicts \eqref{eq:exins}.
+
+To transfer \eqref{eq:largetrans} to the finitely many other
+projections, replace $V$ momentarily by $V-(nV)e_z$.
+This vector and the lifted tangent are in $\ker n$.
+Each prescribed projection restricts on this plane to an
+isomorphism, with determinant bounded away from zero and of
+the sign of $\det D_P\pi(0)$, for small $b$. Restoring $V$
+adds an error bounded by $C|nV|$ to the determinant with
+the derivative in $r$, since the tangent is bounded. Taking
+$A_0$ sufficiently large in advance preserves the signs up
+to the specified orientation and gives comparable absolute
+determinants. This argument on the lifted arc also permits
+a projection whose differential at zero does not annihilate
+$e_z$.
+

@@ -1,0 +1,114 @@
+\section{The radial chart and the differentiated flows}\label{app:radial}
+During a large decrease of radius, estimates on a box
+bounded away from the axis need not reach the next
+segment. We use \eqref{eq:absolute} first for the chart
+and then for the flows used in Lemma~\ref{lem:radial-second}.
+
+\subsection{The change of transverse coordinates}\label{sub:chartverify}
+We prove \eqref{eq:chartH} with derivatives and compare
+the transformed velocities. Start in old coordinates at $(0,Y,0)$. On the box
+$|r'|\le 2r$, $|Y'|\le 3Y$, all monomials of
+$r g_i(r',Y',0)$ have absolute sum $o(G)$ by
+\eqref{eq:Azero}, \eqref{eq:AC} and \eqref{eq:absolute}. The nonnegative powers
+of $r',Y'$ allow the box to extend to both axes.
+Also $r f_i(r',Y',0)=o(Y)$ there. The terms depending on
+height have bounded first derivatives. Integrating the
+transverse equations divided by $u_i$ thus gives
+\eqref{eq:chartH} by Gronwall's inequality, with the
+second coordinate staying in the stated box. The same
+estimates hold with weighted derivatives through any
+fixed order. For example all absolute series bounds hold
+on the complex boxes with these radii. Integrating on
+straight segments from $0$ to the complex first coordinate
+gives the same bounds on the differences for initial
+second coordinate of modulus at most $2Y$. Cauchy's
+estimates on smaller boxes give the derivative bounds.
+The derivative of the inverse change in the height
+variable has last two components $O(r),1+O(r)$, since
+the change is the identity at $r=0$.
+
+In particular the estimates on the plane speeds in
+\eqref{eq:movement} persist. To see the leading terms
+in the new chart, write the old last two coordinates
+as $(Y+\phi,z+\psi)$ and evaluate at $z=0$ in the new
+chart. The new transverse components solve
+\[
+ \begin{pmatrix}1+\phi_Y&\phi_z\\
+                 \psi_Y&1+\psi_z\end{pmatrix}
+ \binom{f_{\rm new}}{g_{\rm new}}
+ =
+ \binom{f_{\rm old}-u\phi_r}{g_{\rm old}-u\psi_r}.
+\]
+In this formula $r\phi_r,Y\phi_Y=o(Y)$ and
+$r\psi_r,Y\psi_Y=o(G)$ by \eqref{eq:chartH}.
+For $m\in V$ multiply by $l_m$. Since $l_m u_m=o(r)$,
+the radial errors are $o(Y),o(G)$ respectively.
+The old transverse entries at the changed argument
+are $Y+o(Y),C_mG+o(G)$ after this multiplication,
+by \eqref{eq:chartH} and the leading series.
+The term $\psi_Y\,l_m f_{\rm new}$ is $o(G/Y)O(Y)=o(G)$.
+The inverse matrix is bounded with $\phi_z,\psi_z=O(r)$.
+Thus the two leading terms persist.
+For $m\in H$ multiply by $r$ to get $o(Y),o(G)$
+respectively. For $m\in S$, $u_m=O(r)$ and the old
+transverse entries are $O(Y)$ at the changed argument,
+so both new entries are $O(Y)$. These comparisons at
+height zero hold with weighted derivatives. At actual
+height the error before multiplying is $O(|z|)$, which
+suffices by \eqref{eq:movement}. Thus the argument for
+\eqref{eq:Sconn} applies in these finitely many charts.
+We retain cycles on which all the required connections
+satisfy that estimate. The plane differential at zero
+still annihilates the original vertical vector, which
+in this chart has components $(0,0,1)$ at zero.
+
+\subsection{Control of two derivatives in the duration variables}\label{sub:flowverify}
+We justify the $C^2$ estimates in
+\eqref{eq:extj}--\eqref{eq:extk}. For the extensions at the
+two ends use the respective radii $r_l,r_s$, together
+with $Y_l,N'$ where $N'=M+E_*$. With $m=j,k$, the
+scaled height component is given by \eqref{eq:frozenF}
+divided by $N'$, with $|F_m|/N'=O(1)$ by
+\eqref{eq:bridgeM} and \eqref{eq:bridgeS}. Replacing $Y_s$
+by $Y_l$ in the coordinate unit changes the expression
+by $o_{C^2}(1)$. On a bounded height box the terms
+containing height in the last two scaled velocities
+are $O_{C^2}(l_m N'/Y_l)$ and $O_{C^2}(l_m)$ respectively.
+For each intervening radial segment, \eqref{eq:xg}
+applies on its entire scaled box with initial radius $x_0$.
+As $R_l=o(M)$, the height velocity at height zero there
+is $o(M/N')$, and the terms involving height are
+$O_{C^2}(x_0 N'/Y_l)$ and $O_{C^2}(x_0)$.
+The $S$ segments have unit time scale and bounded scaled
+fields through two derivatives by \eqref{eq:Sconn},
+\eqref{eq:bridgeprop} and the individual series bound for
+$g_m$ as in Appendix~\ref{sub:switchunits}.
+
+For a scaled field $W$ the flow $\Phi_t$ has derivatives
+$A=D\Phi_t$, $B=D^2\Phi_t$ in its starting point, satisfying
+\[
+ \dot A=DW(\Phi_t)A,\qquad
+ \dot B=DW(\Phi_t)B+D^2W(\Phi_t)[A,A],
+ \qquad (A,B)(0)=(I,0).
+\]
+On bounded scaled times these equations and the flow
+equation give convergence through two derivatives, including
+time derivatives, when the fields converge in $C^2$.
+We use slightly larger boxes for the unperturbed flow
+and shrink the parameter neighborhood to stay inside.
+For $S$ the times tend to zero and are held fixed, so
+$\Phi_t-I=o_{C^2}(1)$ with respect to the starting point.
+
+At a radial segment the equation for the terminal radius
+in units $x_0$ has the form $F(v,u,t/x_0)=0$. Its derivative
+in the last variable tends to $-U_m\ne0$ and its right hand
+side in \eqref{eq:restore} has bounded derivatives.
+In the implicit solution, the first derivatives divide
+by this same nonvanishing derivative. The second derivatives
+also divide by it, with numerators containing only bounded
+first derivatives and second derivatives of $F$.
+The transverse increments tend to zero in $C^2$ after
+substitution. The exact terminal radius condition resets
+the unit before the next segment. Thus the same estimates
+apply inductively, on a fixed neighborhood for the finite
+list. No uniformity over the length of the list is used.

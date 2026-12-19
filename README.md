@@ -1,0 +1,35 @@
+# Reachable balls and finite jets for small-time local controllability in dimension three
+
+**Haibo Lu**  
+Shanghai Institute of Technology
+
+## Question
+
+For a real analytic control-affine system in three state variables, how small can the reachable neighborhood of a drift equilibrium be? Does fixing finitely many Taylor coefficients preserve small-time local controllability (STLC)?
+
+## Theorem 1.2
+
+Controls are measurable and take values in the fixed cube $[-1,1]^m$, with $m$ finite. Let $R_X(T)$ consist of actual endpoints reached from the origin in time at most $T$. Assume $X_0(0)=0$ and STLC at the origin.
+
+1. There are $c,p,T_0>0$ such that $B(0,cT^p)\subset R_X(T)$ for **every** $0<T<T_0$.
+2. There is a positive integer $N=N(X)$ that works for every real analytic control-affine germ $Y$ in the same dimension with the same input dimension and control cube. If the drift and each control field agree with those of $X$ through Taylor order $N$ at zero, then $Y$ is STLC there. Its time threshold may depend on $Y$.
+
+The implication starts from STLC of $X$ and gives no finite test for failure of STLC.
+
+## Main contributions
+
+A one-sided region of reachable points and an inverse flow give the jet implication. To prove the ball estimate, the paper constructs two comparison graphs with a common rule for initial heights. Independent time prices and second variations bound repetition in minimizing paths. When the leading height coefficient vanishes, the proof compares individual fields and restores each intermediate radius exactly.
+
+## Build
+
+Extract the source archive into a writable directory and run
+
+```sh
+sh build.sh
+```
+
+The script produces the A4 file `main.pdf` from `main.tex`. It uses a POSIX shell, standard utilities including `mktemp` and `cmp`, pdfLaTeX with `amsart`, `fontenc`, `lmodern`, `amsmath`, `amssymb`, `array`, `hyperref` and their dependencies, and Poppler's `pdfinfo`. The appendices and bibliography are included. No network, external data or shell escape is required.
+
+Every run starts in an empty directory under `.build/`. The script checks the last two sets of references, the log and the page size before copying the PDF. A fixed build timestamp permits byte comparisons with the same TeX installation and fonts.
+
+The [125-page preprint](paper.pdf) and [standalone LaTeX source archive](source.zip) are included. To build straight from a repository checkout, run `sh build.sh`.

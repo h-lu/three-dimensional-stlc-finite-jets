@@ -1,0 +1,122 @@
+\section{A comparison that excludes the negative axis}\label{sec:comparison}
+
+Write $V_j=(A_j,B_j)$ in plane and height components.
+For a graph $z=G(P)$, the derivative of $z-G(P)$ along $V_j$
+on the graph, at a point of differentiability, is
+\begin{equation}\label{eq:res}
+ R_j(G)(P)=B_j(P,G(P))-dG(P)A_j(P,G(P)).
+\end{equation}
+A lower bound for $R_j$ controls the height from below
+along a forward path and from above when integrated backward
+from a prescribed endpoint. We use a different graph in each
+direction and need the bounds only where the graphs are close.
+
+\begin{proposition}\label{prop:graphs}
+Suppose that $B_j(0)=0$ for all vertex fields,
+$\mathcal C$ contains $\{z\ge0\}$, and \eqref{eq:power} fails.
+After a fixed shear $P\mapsto P+zv$ there are $b,c,C>0$ and
+functions $U_\lambda,D_\lambda$, jointly continuous in
+$(P,\lambda)$ for $|P|<c$ and $0<\lambda<c$, with
+\[
+ \Lip_P U_\lambda,\ \Lip_P D_\lambda\le b,\qquad
+ U_\lambda(0)=D_\lambda(0)=0,\qquad
+ e_\lambda:=U_\lambda-D_\lambda\ge0.
+\]
+For each $0<\lambda<c$, almost everywhere on
+$\{|P|<c,\ e_\lambda(P)<c\lambda\}$ we have
+\begin{equation}\label{eq:reslow}
+ R_j(U_\lambda),\, R_j(D_\lambda)\ge-C\lambda
+                   \qquad\text{for every } j .
+\end{equation}
+\end{proposition}
+
+We prove Proposition~\ref{prop:graphs} in
+Sections~\ref{sec:scales}--\ref{sec:sorting}. First we show
+why it suffices. The exceptional null set in \eqref{eq:reslow}
+may contain the entire projection of a trajectory.
+
+\begin{lemma}\label{lem:meas}
+If the functions in the conclusion of Proposition~\ref{prop:graphs}
+exist, no trajectory of \eqref{eq:sys} from zero of sufficiently
+small duration reaches the open negative vertical axis in the
+chosen coordinates.
+\end{lemma}
+
+\begin{proof}
+Suppose there is such a trajectory $(P(t),z(t))$ of duration $T$ and put
+$E(\lambda)=\max_{[0,T]}e_\lambda(P(t))$. Joint continuity
+and compactness of $[0,T]$ give continuity at each positive
+$\lambda<c$. Also $E(\lambda)\le 2b\max|P(t)|\le C_0 T$. Suppose first
+that $E(\lambda)\le c\lambda/2$. For $T$ small the projected
+trajectory is compactly contained in the open set in the
+hypothesis. We prove there that
+\begin{equation}\label{eq:close}
+ z(t)-U_\lambda(P(t))\ge-C' T\lambda,\qquad
+ z(t)-D_\lambda(P(t))\le C' T\lambda .
+\end{equation}
+
+For fixed $\lambda$ convolve either graph with a smooth
+nonnegative mollifier of support radius $\delta$ and integral
+one. Write $G_\delta$ for the result. For small enough $\delta$
+on the projected trajectory,
+\[
+ B_j(P,G_\delta(P))-dG_\delta(P) A_j(P,G_\delta(P))
+        \ge-C\lambda-C_1\delta .
+\]
+Indeed the Lipschitz function $G$ is absolutely continuous
+on coordinate lines. By Fubini its weak derivatives agree with
+the corresponding components of $dG$ almost everywhere.
+Thus $dG_\delta$ is the average of $dG$ with the same kernel.
+Using $|dG|\le b$, the cost of replacing the field arguments
+in that average by $(P,G_\delta(P))$ is $O(\delta)$. The estimate holds for all convex
+combinations at each point. Use the weights of Section~\ref{sec:directions} for the given control.
+For $y=z-G_\delta(P)$ the mean value formula in height gives
+almost everywhere
+\[
+ \dot y\ge a(t)y-C\lambda-C_1\delta,\qquad |a(t)|\le C_2 .
+\]
+The constants depend only on $C$, the fixed fields and $b$.
+With $a_*(t)=\int_0^t a(v)\dd v$ we have
+\[
+ e^{-a_*(t_2)}y(t_2)-e^{-a_*(t_1)}y(t_1)
+ \ge -e^{C_2 T}(C\lambda+C_1\delta)(t_2-t_1),
+ \qquad t_1\le t_2 .
+\]
+For $U_\lambda$ take $t_1=0$ and use $y(0)=O(\delta)$.
+For $D_\lambda$ take $t_2=T$ and use $y(T)\le O(\delta)$,
+since $P(T)=0$ and $z(T)<0$. Sending $\delta$ to zero
+gives \eqref{eq:close}.
+
+Fix $\lambda_0\in(0,c)$. Choose the upper bound on $T$
+independently of the trajectory so that $C_0T<c\lambda_0/2$
+and $2C'T<c/2$. For the given trajectory the set
+\[
+ \{\lambda\in(0,\lambda_0]: E(\lambda)\le c\lambda/2\}
+\]
+contains $\lambda_0$ and is relatively closed by continuity.
+At each of its points \eqref{eq:close} gives the strict
+improvement $E(\lambda)\le 2C'T\lambda<c\lambda/2$. Hence
+the set is relatively open as well and equals $(0,\lambda_0]$.
+For this same trajectory, $P(T)=0$ and $U_\lambda(0)=0$
+give $z(T)\ge-C'T\lambda$ throughout the interval. Letting
+$\lambda\downarrow0$ yields $z(T)\ge0$, a contradiction.
+No value of either graph at $\lambda=0$ is needed.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main} assuming Proposition~\ref{prop:graphs}]
+\textup{(1)} Let $X$ be STLC. If \eqref{eq:power} fails,
+then $\mathcal C\ne\R^3$ by Section~\ref{sec:directions}.
+By Lemmas~\ref{lem:plane} and~\ref{lem:transverse} we have
+a horizontal plane in $\mathcal C$ containing $H$ and an
+$e_z\in\mathcal C$. Convexity gives the upper half-space.
+Thus Proposition~\ref{prop:graphs} applies. In its fixed
+coordinates Lemma~\ref{lem:meas} excludes the same open
+half-axis from $R_X(T)$ for every sufficiently small $T$.
+This contradicts STLC, which is invariant under the shear.
+The negation ruled out is failure of the whole assertion
+\eqref{eq:power}, including its quantifier over all small times.
+
+\textup{(2)} Proposition~\ref{prop:transfer} gives
+\eqref{eq:persistence} with $N$ chosen from $X$ alone.
+\end{proof}
+

@@ -1,0 +1,240 @@
+\section{Paths closing to high order}\label{sec:precision}
+
+Suppose we have the formal $H$ of Proposition~\ref{prop:cut}.
+A pair $D_N,U_N$ approximating $H$ through $N$ supplies an
+outward and an inward test with a common large radius. We will
+analyze their projections. First we derive estimates which also
+hold on subpaths and after cutting a piece at an arbitrary point.
+
+\subsection{Enlarging the control parameters}
+We work with a fixed finite bound on the number of pieces
+in Definition~\ref{def:tests}, counting each jump as one piece.
+We enlarge the parameters of the flows as follows. In \eqref{eq:profiles}, replace
+$\rho^2|Q|$ by a free coefficient $b^2$, and the profile variable
+$u$ by $v_0+u\Delta$. Use a compact parameter box, or finitely
+many boxes, allowing a small open margin around all the original
+parameters and all $v_0,v_0+\Delta\in[0,1]$. The fields retain
+their signs. All pieces, their subintervals and the reversals of
+profiles in the opposite time convention are included. The duration
+of a subinterval is scaled by its relative length. We may include
+additional fixed analytic nonnegative combinations of the vertex
+fields and positive analytic changes of speed. With free parameters
+fixed, the maps are analytic in initial state and duration, with
+initial-state derivative $I+O(l)$ and uniformly bounded second
+derivatives. These enlarged families are used to compare actual
+paths supplied by Lemma~\ref{lem:marked}. They need not be tests
+for the original classification.
+
+For any fixed upper $U$ and lower $D$, start at $(P_r,U(r))$.
+At an endpoint $(P,Z)$ of an enlarged word we have, for every
+fixed $a_0>0$,
+\begin{equation}\label{eq:compare}
+ Z+a_0|P-P_s|\ge D(s)
+\end{equation}
+for all sufficiently small radii, durations and jumps in
+any fixed cone of positive increments. The threshold can depend on $U,D$ and the
+finite family. When an end is at zero one may use a corresponding
+source with small bound $h$, using its actual position and height.
+Indeed a violation with the small quantities tending to zero
+admits a definable violating arc. The strict gain after the final
+correction has a power lower bound. At each end of positive
+radius, Lemma~\ref{lem:marked} supplies a path to or from zero.
+At a source the bound $Ch$ suffices. Thus at the scales
+\eqref{eq:scales} the total duration has a power upper bound,
+and the added height violates Lemma~\ref{lem:prohibit}. The assertion in the opposite time convention
+uses $-D,-U$.
+
+In particular let $G_\eta(s)$ be the minimum of $Z+a_0|P-P_s|$
+for a fixed enlarged family starting from zero, allowing a source at
+the start and imposing a total bound $\eta$ on durations,
+positive increments and the source bound.
+The empty word is allowed. This minimum exists on compact definable
+parameter sets. For the corresponding reverse tests write
+$G_\eta^-$ in the opposite convention. There is a fixed integer
+$d_1$ such that for every sufficiently large $N$ and then every
+sufficiently small fixed $\eta$,
+\begin{equation}\label{eq:directgap}
+ G_\eta(s)\ge U_N(s)+c_\eta s^{d_1},\qquad
+ G_\eta^-(s)\ge -D_N(s)+c_\eta s^{d_1}
+\end{equation}
+for all small $s>0$. To see this, use the separation of the
+definable function $G_\eta$ from $H$ proved for the boundary
+functions in Lemma~\ref{lem:band}. The first disagreement occurs
+by a bounded order. Its sign is given by
+$G_\eta\ge D_N$ from \eqref{eq:compare}, with $N$ larger than
+that order. Apply the same argument to $-H$. The constant may
+be reduced for a fixed finite collection of families.
+
+\subsection{A strict inequality for two transverse fields}
+Normalize the fast fields by positive analytic multipliers to
+have $x$-components $\pm1$. Both signs occur by symmetry.
+For a pair $E,W$ with these two signs write
+$E+W=(0,f,g)$ in the original coordinates. The following
+strict inequality will prevent both tests from being confined
+to arbitrarily small neighborhoods of their large ends.
+
+\begin{lemma}\label{lem:pairgap}
+There are an integer $d$ and a precision $N_0$ such that for
+every such pair and every approximant $P$ to $H$ through $N_0$,
+\begin{equation}\label{eq:pairgap}
+ (g-P'f)(0,r,P(r))\ge c_P r^d
+\end{equation}
+for all small $r>0$.
+\end{lemma}
+
+\begin{proof}
+We use polynomials in the derivatives of $P$ with coefficients
+analytic in $(r,P)$. Their truncations stabilize as the precision
+of $P$ increases.
+This follows from convergent Taylor series and
+\eqref{eq:euler}. We say such an expression vanishes along $H$
+if it is of arbitrarily high order on these approximants.
+
+Write $L_P(x,y,z)=z-P(y)$ and $A=E+W$. If $A L_P$ on the
+section has a nonzero first term, it must be positive. Otherwise
+start at $U_N$ and follow $A$ for time $t=r^l$, with $l$ greater
+than two and than the order of this term plus two. Since $x$
+stays zero and $y$ remains comparable to $r$, the change in
+$L_{U_N}$ is
+\[
+ t(A L_{U_N})(0,r,U_N(r))+O_N(t^2/r).
+\]
+For $N$ sufficiently large this violates \eqref{eq:compare} at
+the final radius.
+
+Suppose then that $A L_P$ vanishes along $H$. The pair $(f,g)$
+restricted to $x=0$ cannot vanish along $H$. Indeed the wedge
+in \eqref{eq:generic} is a nonzero germ by \eqref{eq:noaxis}
+and transversality, and remains nonzero on this section.
+The vanishing of both $f,g$ along $H$ would imply identical
+vanishing on an open band by Lemma~\ref{lem:band}, contrary to
+analyticity. Hence $f$ does not vanish along $H$.
+
+Follow $E,W$ for equal times $t=r^l$ in either order. We end
+again at $x=0$. The changes of $L_P$ are
+\begin{equation}\label{eq:paircomm}
+ t A L_P+\tfrac12 t^2\big(A^2 L_P\pm [E,W]L_P\big)
+                 +O_P(t^3/r^2).
+\end{equation}
+We evaluate the terms on the right at $(0,r,P(r))$.
+For the remainder we use $P^{(j)}(y)=O_P(r^{1-j})$ for
+$j\le3$ and $y$ comparable to $r$. If $R_P(r)$ denotes
+$A L_P$ at the initial point, then
+$A^2 L_P=f R_P'+R_P\,\partial_z(A L_P)$ there, so this term
+vanishes along $H$. If $[E,W]L_P$ has a first nonzero term,
+choose $l$ larger than its order plus three and take $P=U_N$
+with $N$ sufficiently large. One of the two orders violates
+\eqref{eq:compare}. Thus $[E,W]L_P$ also vanishes along $H$.
+
+Since $[E,W]^x=0$, the determinant in \eqref{eq:generic}
+vanishes along $H$. Normalizing the fields multiplies it by
+a nonvanishing factor. By Lemma~\ref{lem:band}, analyticity
+and the choice of section, it vanishes identically near zero.
+In the flow box of $E$ with coordinates $(x,Y,Z)$ equal to
+$(x,y,z)$ on $x=0$, write $W=(-1,F,G)$. We obtain
+\[
+ F G_x-G F_x\equiv0 .
+\]
+For each fixed $(Y,Z)$, the vector $(F,G)$ takes values on one
+line as $x$ varies, by constancy of direction where nonzero and
+analytic continuation. Since the axes are different, we can
+fix a small $x_*$ with $(F,G)(x_*,0,0)\ne0$. Put
+$a(Y,Z)=(F,G)(x_*,Y,Z)$. The vector $(f,g)$
+on the section is collinear with $a$. Since $f$ does not vanish
+along $H$, we obtain $a_2-P'a_1=\high$ along the approximants.
+As $P'\to0$, necessarily $a_1(0,0)\ne0$. This contradicts
+Lemma~\ref{lem:regODE} for the analytic right side $a_2/a_1$.
+Taking a common upper bound on the first orders for the finitely
+many pairs proves the lemma.
+\end{proof}
+
+\subsection{Two paths with a common large end}
+For each $N$ take strict tests, written in original time,
+\begin{equation}\label{eq:twopaths}
+ p\longrightarrow r\quad\text{on }U_N,\qquad
+ r\longrightarrow q\quad\text{on }D_N,\qquad 0\le p,q<r.
+\end{equation}
+We use definable choices on arcs as in Lemma~\ref{lem:marked}.
+The two tests have their own parameters $\tau$ and relative
+steps $\Delta=1-p/r,1-q/r$, respectively, with
+$\tau=o(\Delta)$ in each. The times need
+not be comparable. We include the positive increments that give
+the stated endpoints exactly. Connecting through a jump of
+height $D_N(r)-U_N(r)$ and adjoining the outer paths to and
+from zero gives a return with error $O_N(r^N)$. All times and
+all added increments have power upper bounds at fixed $N$.
+The supplementary paths to and from zero may depend arbitrarily
+on the radius within the bounds of Lemma~\ref{lem:marked}.
+
+We give the estimates for the finite part of this return. On the
+sequence \eqref{eq:scales}, the total mass is $O_N(r_n^N)$ by
+Lemma~\ref{lem:prohibit}. In particular this estimate holds on
+the entire germ for the definable increments in the two tests.
+If $p$ or $q$ were zero, the corresponding test, in the direction
+from zero, would contradict \eqref{eq:directgap} for $N>d_1$.
+Indeed the enlarged family includes the word in that direction
+with the coefficients and any source fixed, and its height at
+the large end equals $U_N(r)$ or $-D_N(r)$. Hence both smaller
+ends are positive. Join all jumps by straight segments in space,
+also at the common radius $r$, to get a continuous path with
+a fixed bound on the number of pieces. Its coordinates, including
+the points on the added segments, are definable. Endpoints of
+partial increments on such segments can equally be treated as
+points on the return.
+
+At every point $(P,z)$ of this path,
+\begin{equation}\label{eq:pointheight}
+ |z|\le C_N(|P|+r^N).
+\end{equation}
+In fact, for $z$ too large compared with $|P|$ we may replace
+the prefix from zero by a positive increment. For $-z$ too large
+we may replace the suffix to zero. Either way the mass so obtained
+is $O_N(r_n^N)$ on \eqref{eq:scales}. Taking the supremum of the
+definable positive excess extends the bound uniformly to the
+whole germ. Similarly, at a point above $P_v$ on the ray,
+\begin{equation}\label{eq:sectionheight}
+ D_N(v)-O_N(r^N)\le z\le U_N(v)+O_N(r^N).
+\end{equation}
+For the upper bound we substitute the path to
+$U_N(v)$ followed by an upward jump. The supplementary times
+have power upper bounds uniformly since $0\le v$ is at most
+the maximal displacement of the finite path. For the lower
+bound we use the return from $D_N(v)$. Errors of order
+$O_N(r^N)$ in the horizontal matching can be retained as errors
+in these comparisons.
+
+We will also compare points from different returns. If two points
+have matching horizontal positions up to $O_N(r^k)$ and the
+errors on both returns are $O_N(r^k)$, their heights agree up
+to $O_N(r^k)$. Otherwise, on a subsequence of
+\eqref{eq:scales}, join the lower prefix to the higher suffix
+by an upward jump and the allowed error. The same argument
+applies to points on one return. Here we require the durations
+and masses to have power upper bounds in the common parameter.
+The conclusion on the sequence holds for arbitrary choices of
+points. For definable quantities it again holds on the whole
+germ, also uniformly on definable sets by taking suprema.
+
+Let $m$ be the largest radius of a point on the ray on the joined
+path. Then $m\ge r$. For an integer $A>d_1+1$ independent of $N$
+we have, for all sufficiently large $N$,
+\begin{equation}\label{eq:awayzero}
+ |P|\ge m^A\quad\text{everywhere on the path}.
+\end{equation}
+In \eqref{eq:directgap} we take a family including any subword of
+the two tests together, in either direction, with arbitrary cuts
+in its first and last pieces. If \eqref{eq:awayzero} fails we
+take a point with $|P|<m^A$ and travel from it to a maximal ray
+point, reversing the convention if necessary. By
+\eqref{eq:pointheight} the starting point in space is $O_N(m^A)$.
+The final height is $U_N(m)+O_N(m^N)$, or
+$-D_N(m)+O_N(m^N)$ in reverse time, by \eqref{eq:sectionheight}.
+Using just the actual flows with the same parameters from zero
+changes the endpoint by $O_N(m^A)$, since the discarded increments
+and errors total $O_N(r^N)$. This contradicts
+\eqref{eq:directgap}. All ray radii, including $p,q,r$, therefore
+satisfy \eqref{eq:comppowers} relative to $m$ and to one another.
+Upon reparametrization by any of them the two paths still have
+errors and positive increments of arbitrarily high order in
+their finite parts. In particular every ray height at radius $v$
+agrees with $U_N(v)$ to arbitrarily high order.

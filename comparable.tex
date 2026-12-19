@@ -1,0 +1,285 @@
+\section{A common power scale for the two coordinates}\label{sec:comparable}
+
+When \eqref{eq:long} fails and $Y/r^\nu$ has a finite positive
+limit, a group can change the transverse coordinate by a fixed
+fraction of its size. We pass to a limiting motion. Segments
+of positive limiting duration increase an angular coordinate.
+Those of zero limiting duration still constrain the covector.
+
+Keep a string of successive whole groups in one sector,
+with common alphabet $I$. Suppose for a fixed rational
+$\nu\ge1$ and some $\alpha>0$ we have throughout
+\begin{equation}\label{eq:twoorders}
+ R=s^\alpha,\qquad S=R^\nu,\qquad
+ x=r\asymp R,\qquad |y|\asymp S .
+\end{equation}
+By Section~\ref{sec:sectors} these are precisely the size
+bounds available when $Y/r^\nu$ has finite positive limit.
+Keep $x>0$ and take $E=\varepsilon\partial_x$. Allow reflection
+of $y$ so that the common sign in Proposition~\ref{prop:cross}
+is positive. The time factors \eqref{eq:digeneral} now read
+\begin{equation}\label{eq:delta}
+ d_i=R^{\delta_i},\quad
+ \delta_i=\max(\delta_i^0,\nu-h_i),\quad
+ \delta_i^0=\begin{cases}1&i\text{ fast},\\0&i\text{ slow}.\end{cases}
+\end{equation}
+Failure of \eqref{eq:long} means there is a letter $J$ with
+\begin{equation}\label{eq:carrier}
+ \delta_J>0,\qquad \delta_J+h_J=\nu .
+\end{equation}
+Indeed a fast letter with $h_i+1\le\nu$ or a slow letter
+with $h_i<\nu$ has this property.
+
+\begin{proposition}\label{prop:comparable}
+Under \eqref{eq:twoorders} and \eqref{eq:carrier} the number
+of consecutive whole groups with sufficiently many cycles
+in each is bounded in terms of the fixed fields, charts
+and $\nu$. The bound is independent of $\alpha$ and of
+the constants of comparison in \eqref{eq:twoorders}.
+\end{proposition}
+
+We prove the proposition in this and the next section.
+We may assume at least two groups and use the Euler derivative
+$\partial=(s/L)d/ds$ of \eqref{eq:rates} on the whole string.
+
+\subsection{Height and the cost of a segment}
+First change the height to $z-\zeta(y)$. Write $f_{J,h_J}$
+and $g_{J,h_J}$ for the coefficients of $x^{h_J}$ in
+the corresponding field components. Take the analytic
+solution of
+\begin{equation}\label{eq:calibrate}
+ \zeta'(y)=g_{J,h_J}(y,\zeta(y))/f_{J,h_J}(y,\zeta(y)),
+ \qquad \zeta(0)=0 .
+\end{equation}
+Indeed $f_{J,h_J}(0,0)=c_J\ne0$ by the initial shear.
+On the new zero section, the height velocity is
+$g_i(x,y,\zeta(y))-\zeta'(y)f_i(x,y,\zeta(y))$.
+With $z,f_i,g_i$ now
+denoting the new coordinate and components, respectively,
+\begin{equation}\label{eq:noh}
+ \text{the coefficient of }x^{h_J}\text{ in }g_J(x,y,0)
+                   \text{ vanishes identically}.
+\end{equation}
+The orders $h_i$ and $E$ are unchanged. The transported
+covector $p$ in the new coordinates has bounded components
+and $p_z=1+o(1)$. The vertical direction is unchanged.
+
+Use $a$ to index the actual segments and write
+$d_a=d_{i(a)}$, $\Lambda_a$ for their time factors and
+prices. Put
+\[
+ D=\max_{i\in I}d_i,\qquad
+ A=\max_a\Lambda_a d_a,\qquad Z_0=\sup |z|.
+\]
+We first prove
+\begin{equation}\label{eq:compfirst}
+ Z_0=O(S)+o(\lbase),\qquad A=O(S),\qquad
+ \sum_a t_a/d_a=O(1)
+\end{equation}
+with $\lbase=s^L$ the base price. At an $E$ point the
+height bound holds by \eqref{eq:axisdet} and $\zeta(y)=O(S)$.
+If $R^{h_i}\gg S+Z_0$, then $f_i\sim c_i x^{h_i}$, it
+has fixed sign, and $|g_i|\lesssim|f_i|$. Thus each such
+segment changes height by $O(S)$, by integration with
+respect to $y$. For the other letters $|g_i|\lesssim S+Z_0$,
+so their total contribution is $o(S+Z_0)$. We may fix this
+classification by the Puiseux orders of the maxima on the
+given finite word. This proves the first bound.
+
+At an endpoint of segment $a$ with letter $i$ we have
+$|\partial x|\lesssim R$, $|\partial y|\lesssim S$,
+$|u_i|\lesssim R/d_i$ and $|f_i|\le C S/d_i+o(\lbase)$.
+Proposition~\ref{prop:cross} implies
+\[
+ R\Lambda_a\lesssim |(\partial x) f_i-(\partial y)u_i|
+           \le C R(S/d_i+o(\lbase)).
+\]
+Thus $A=O(S)$ and $Z_0=O(S)+o(S/D)$, since $A\ge\lbase D$.
+For each letter satisfying \eqref{eq:carrier}, with its own
+indices, $f_i\sim c_i x^{h_i}$ and each duration is
+$O(S/R^{h_i})=O(d_i)$. The other fast letters have nonzero
+$x$ speed at zero so have durations $O(R)$, and the remaining
+slow letters have $d_i=1$. This proves \eqref{eq:compfirst}.
+
+Let $M=R^m$ be comparable to
+\begin{equation}\label{eq:Mcomp}
+ \max\big(\{A\}\cup
+   \{R^{\delta_i+k+\nu l}:
+          [x^k y^l]g_i(x,y,0)\ne0,\ i\in I\}\big).
+\end{equation}
+Here $[x^k y^l]$ denotes the coefficient of that monomial.
+The smallest weighted degree of each nonzero series exists
+because $\nu>0$. We have $m\ge\nu$ by
+\eqref{eq:compfirst}, $\delta_i+h_i\ge\nu$ and the
+nonnegative exponents in the series. If a monomial attains
+the scale $M$, $m$ belongs to a fixed finite list. If none
+does, $A\asymp M$ and no such restriction on $m$ is needed.
+
+\subsection{The horizontal covector components}
+We show that the same scale $M$ works for the two components
+of the covector after scaling the plane. Put
+\[
+ P=R p_x,\qquad Q=S p_y,\qquad
+ \mathcal P=\sup (|P|+|Q|).
+\]
+We claim
+\begin{equation}\label{eq:compsecond}
+ \mathcal P=O(M),\qquad Z_0=O(M)+o(\lbase).
+\end{equation}
+It matters here that $M$ can be much smaller than $S$.
+
+Appendix~\ref{sub:adjointverify} gives
+\begin{equation}\label{eq:absorbcommon}
+ \begin{split}
+ Z_0&\le C(M+\mathcal P)+o(\lbase),\\
+ \mathcal P&\le C M+o(\mathcal P)+\eta Z_0,
+          \qquad \eta=o(1),\quad \eta=O(D).
+ \end{split}
+\end{equation}
+For the first line, use \eqref{eq:pre} at an $E$ point in the
+first group and integrate the height velocity. For the second,
+start there with $|P|\le A$ and stop at the next letter
+satisfying \eqref{eq:carrier}. This occurs by the second
+group. Until then either the scaled time is small or the
+coefficient of $|P|+|Q|$ in the bound for $|\dot P|$ is small.
+At the stopping point $|(d_i/S) f_i|\gtrsim1$, so the
+active pairing bounds $Q$ too. Integrating the adjoint equations
+in both directions gives the second line. The coefficient
+of $Z_0$ from integration is bounded by the original duration
+and also by $D$ times the scaled duration, up to constants.
+Thus $\eta=o(1)$ permits absorption of $\eta\mathcal P$,
+while $\eta=O(D)$ gives $\eta\,o(\lbase)=o(M)$ since
+$D\lbase\le A\lesssim M$. This proves \eqref{eq:compsecond}.
+
+\subsection{The limiting fields and their constraints}
+Take $z_*=0$ if $D=1$, and otherwise the height of the
+chosen first-group $E$ point. In the first case
+$Z_0=O(M)$ since $\lbase\le A$. In the second case
+$D\to0$ and $D|z_*|=o(M)$ by \eqref{eq:compsecond}.
+Integration of the bound $|\dot z|\lesssim M+d_i Z_0$
+then gives $|z-z_*|=O(M)$ in both cases.
+Use \eqref{eq:scaleweak}, so
+\begin{equation}\label{eq:limitvars}
+ X=x/R,\qquad Y=y/S,\qquad Z=(z-z_*)/M,\qquad
+ \bar p=(R p_x/M,S p_y/M,p_z).
+\end{equation}
+Through Section~\ref{sec:modes}, $Y$ denotes the signed scaled
+coordinate.
+The paths and covectors lie in a fixed compact set with
+$X,|Y|$ bounded away from zero. Each scaled field converges
+with every fixed number of derivatives there to a polynomial
+field $\mathcal V_i^\circ$.
+
+For $\delta_i>0$ this field is independent of $Z$ and equals
+\begin{equation}\label{eq:limfield}
+ \mathcal V_i^\circ=
+  \big(U_i,\ F_i X^{h_i},\ G_i(X,Y)\big),
+\end{equation}
+where $U_i=u_i(0)$ if $i$ is fast and $\delta_i=1$,
+and zero otherwise. The second component is zero
+if $h_i=\infty$ or $\delta_i+h_i>\nu$, and otherwise $F_i=c_i$.
+Here and below $G_i(X,Y)$ consists of the terms of weight
+$m-\delta_i$ of $g_i(x,y,0)$ for weights $1,\nu$.
+Indeed the terms involving $z$ in the height component tend
+to zero after scaling since $d_i\to0$, $d_i|z_*|=o(M)$.
+In the second component use in addition $M=O(S)$, and in
+the first $S\le R$. The terms involving $y$ in the second
+component acquire a factor $d_i$. For a slow field
+$u_i(0)=0$, so its first component also disappears.
+
+For $\delta_i=0$ the letter is slow, $D=1$, $z_*=0$.
+The three components of the limiting field are weighted
+homogeneous of degrees $1,\nu,m$ respectively in the
+weights $1,\nu,m$ on $X,Y,Z$. There are no terms of lower
+weight in the original series, by the slow condition,
+$h_i\ge\nu$ and \eqref{eq:Mcomp}. At $Z=0$ the height
+component is $G_i(X,Y)$. For both kinds of field the
+derivative convergence follows by Taylor expansion to
+sufficient order on a neighborhood of the compact set,
+since the sizes in the original variables are bounded by
+positive powers of $s$. The contributions involving $z_*$
+obey the same estimates after scaled spatial derivatives,
+by expanding first in $z$.
+
+Take limits of the scaled durations and endpoint data for
+the fixed word. The motion on each segment in the limit is
+the flow of its limiting field, with the covector transported
+by that flow. Indeed reparametrizing each segment to $[0,1]$
+gives convergence by the integral equations for the state
+and the covector, using the uniform derivative bounds.
+A segment of limiting duration zero changes neither one.
+Write $\bar p$ also for the limit, with $\bar p_Z=1$.
+Since every group contains a letter with $d_i=D$ and the
+price scales increase by powers between groups, before the
+last group we have
+\begin{equation}\label{eq:unpriced}
+ \Lambda_a d_a=o(A),\qquad
+ \bar p\mathcal V_{i(a)}^\circ=0
+\end{equation}
+where the pairing is evaluated on the corresponding limiting
+segment, even for zero duration. When $D=1$ we have in
+addition
+\begin{equation}\label{eq:eulerlim}
+ X\bar p_X+\nu Y\bar p_Y+m Z=0 .
+\end{equation}
+Indeed for points at fixed segment fractions, the limits of
+$\partial x/R,\partial y/S,\partial z/M$ with scales frozen
+are $\gamma X,\gamma\nu Y,\gamma m Z$, respectively, with
+$\gamma=\alpha/L>0$. This follows from the Puiseux leading
+terms, also when the last limiting coordinate is zero.
+Since $p\partial q=o(\lbase)$ in original coordinates by
+\eqref{eq:pre} and $\lbase\lesssim M$ when $D=1$, we get
+\eqref{eq:eulerlim}. We will not need this equality for
+$D\to0$.
+
+\subsection{The angular variable}
+Use
+\[
+ u=Y/X^\nu,\qquad w=\log X .
+\]
+For $\delta_i>0$ let $b_i(u)$ denote the affine function
+$F_i-\nu u U_i$, with absent terms in \eqref{eq:limfield}
+interpreted as zero. The angular velocity is
+\begin{equation}\label{eq:limangle}
+ \dot u=X^{-\delta_i} b_i(u).
+\end{equation}
+Indeed $U_i$ can be nonzero only when $\delta_i=1$.
+This velocity is strictly positive at the endpoints of
+every such segment. For a fast field the scaled determinant
+of $(\partial x/R,\partial y/S)$ with its scaled plane
+velocity is positive and bounded below by \eqref{eq:axisdet},
+since $RS/d_i\asymp |y|+r^{h_i+1}$. For a slow field with
+$\delta_i>0$ the limiting plane velocity is strictly
+transverse to $(X,\nu Y)$, by \eqref{eq:carrier} for that
+letter and $U_i=0$. The sign is positive by
+Proposition~\ref{prop:cross}. In each case
+$(\partial x/R,\partial y/S)$ tends to $\gamma(X,\nu Y)$.
+Along the limiting segment the solution of \eqref{eq:limangle}
+cannot pass through a zero of $b_i$ by uniqueness. Letters
+with $\delta_i=0$ have zero limiting duration. Hence $u$
+is nondecreasing and increases strictly on every segment
+of positive limiting duration.
+
+Every group has a positive increment of $u$ if the prescribed
+number of cycles is sufficiently large. Otherwise all its
+scaled durations tend to zero and the scaled plane coordinates
+change by $o(1)$ on it. Taking the absolute initial plane
+coordinates in the original box as the two scales in
+\eqref{eq:smbox} changes the $d_i$ only by bounded factors
+with bounded inverses. At the $E$ point in that group
+\eqref{eq:axisdet} holds with the base price, which is
+at most the group scale. Thus Proposition~\ref{prop:box}
+excludes this possibility.
+
+Consider now successive segments of positive limiting duration
+before the last group. All intervening scaled durations tend
+to zero. The angular velocity bounds prove the determinant
+hypotheses of Lemma~\ref{lem:compressed}, and \eqref{eq:unpriced}
+gives the required price bound. We obtain, with at most
+three exceptions among these transitions,
+\begin{equation}\label{eq:compbr}
+ \bar p[\mathcal V_i^\circ,\mathcal V_j^\circ]\le0 .
+\end{equation}
+The common point in the limit includes the intervening
+zero-duration segments. Their equations \eqref{eq:unpriced}
+are retained.

@@ -1,0 +1,303 @@
+\section{Short comparisons in a flow box}\label{sec:window}
+
+Using Appendix~\ref{sec:profiles}, we construct a reference
+motion between two points of a curve. Its velocity is a
+nonnegative combination of two fields plus an upward
+correction and a small error. In Appendix~\ref{sec:shortpaths}
+we remove both additions to obtain a genuine motion ending
+below the curve. We require the error in the first component
+to vanish because the coordinate change there can magnify
+that component by an unbounded factor.
+
+Let $E=\partial_X$, $W=(a,f,g)$ in coordinates $(X,t,Z)$.
+The field $W$ belongs to a fixed definable family with parameter
+$p=p(r)$, a definable function of $r>0$. On a fixed open box the
+chosen fields are analytic in space, bounded with bounded first
+derivatives uniformly for small $r$. The box and the bounds
+may depend on the chosen parameter curve. Let
+\[
+ Q_r(t)=(A_r(t),t,H_r(t))
+\]
+be definable in $(r,t)$, in a compact subset of the box for $t$
+in a fixed open interval $J$, with $|A_r'|+|H_r'|\le C$. Omit
+the index and set
+\begin{equation}\label{eq:LD}
+ \begin{split}
+ L(X,t)&=A'(t)f(X,t,H(t))-a(X,t,H(t)),\\
+ D(X,t)&=H'(t)f(X,t,H(t))-g(X,t,H(t)),\\
+ L(t)&=L(A(t),t),\qquad d(t)=D(A(t),t).
+ \end{split}
+\end{equation}
+Here $L(t)$ is the additional $E$-velocity needed to follow
+the horizontal projection of the curve. The required additional
+vertical velocity is $d(t)$.
+
+\begin{proposition}\label{prop:window}
+Suppose $L(t)\ge0$, $d(t)\ge d_0(r)>0$ on $J$.
+Given any $\eta,w_0>0$, for every sufficiently small $r$
+there is a reference motion from $Q_r(t_-)$ to $Q_r(t_+)$ with
+$t_\pm\in J$, of the form
+\begin{equation}\label{eq:ref}
+ \begin{split}
+ \dot q &= V(q)+k e_Z+\epsilon,\qquad
+       k\ge0,\qquad \epsilon_X=0,\\
+ \int k &\ge c_* d_0(r),\qquad
+ \int |\epsilon|\le\eta\int k ,
+ \end{split}
+\end{equation}
+where $c_*>0$ is independent of $r$. The time-dependent field
+$V$ uses at most three consecutive pieces, each a nonnegative
+combination of $E,W$. On rescaling each piece to $[0,1]$ the
+two coefficients are $l$ times squares of analytic functions of
+time and compact box parameters from a finite list depending
+only on the original family. The sum of the nonnegative $l$'s
+can be taken below $w_0$.
+\end{proposition}
+
+We first connect the curve to a short segment of a
+trajectory. When the available interval is too narrow,
+we select a critical point to determine the control on
+that segment. In both cases we use \eqref{eq:wi} finitely many times, always retaining
+a fixed open interval and working on smaller compact intervals
+in its interior. Thus for a positive definable quantity we may
+use bounded logarithmic derivative with respect to $t$, with
+a bound depending on the chosen family of curves. A dot denotes
+time derivative. For a segment called a reference $W$ segment
+we use
+\begin{equation}\label{eq:refW}
+ \dot X=a(X,t,H(t)),\qquad \dot t=f(X,t,H(t)),\qquad Z=H(t).
+\end{equation}
+Its added velocity is $D(X,t)e_Z$ and
+$d(X-A(t))/ds=-L(X,t)$ at time $s$.
+
+\subsection{Horizontal intervals}
+We first look for enough room to use a single reference $W$
+segment, closing the horizontal displacement by $E$. All time
+bounds below can be reduced by an arbitrary fixed factor.
+
+If $L=O(d)$, start on the curve at an interior $T$ and follow
+\eqref{eq:refW} for a small fixed time $w$. For $\Delta=X-A(t)$
+we have
+\[
+ \dot\Delta=-L(t)+O(|\Delta|),\qquad \Delta(0)=0.
+\]
+Hence $\Delta\le0$, $|\Delta|\le C w d(T)$, since $L\ge0$
+and $d(t)/d(T)=1+O(w)$. As $D_X$ is bounded,
+$D(X,t)\ge d(T)/2$ for $w$ small. We return to the curve by
+$E$ in time $|\Delta(w)|$. This gives \eqref{eq:ref} even for
+$L\equiv0$.
+
+Thus suppose $d=o(L)$. Let $I(t)$ be the closed component
+containing $A(t)$ of
+\begin{equation}\label{eq:I}
+ |X-A(t)|\le c_0 L(t),\qquad D(X,t)\ge d(t)/2 .
+\end{equation}
+Since $L_X$ is bounded, we can choose $c_0>0$ small so that
+this range is inside the box and $|L(X,t)-L(t)|\le L(t)/2$
+throughout it. The endpoints are definable.
+If the width to the left is comparable to $L(t)$, we can take
+\eqref{eq:refW} from the curve for a small fixed time $w$
+and return by $E$. Indeed $L(t)/L(T)=1+O(w)$ and
+$-C w L(T)\le\Delta\le0$. If the width to the right is comparable
+to $L(t)$, solve \eqref{eq:refW} backwards from the curve for
+such a time and start the motion by $E$ at the resulting $t$.
+These constructions meet the same bounds as before.
+
+In the remaining case both endpoints have $D=d(t)/2$, and
+\begin{equation}\label{eq:thin}
+ |I(t)|=o(L(t)),\qquad M_1(t)=\max_{X\in I(t)}D(X,t)=o(L(t)).
+\end{equation}
+The second estimate follows from the bound on $D_X$.
+By \eqref{eq:wi} the endpoint derivatives differ from $A'$
+by $o(L(t))$. A point of $I(t)$ at height $H(t)$ can be reached
+from the curve and returned to the curve using one segment each,
+of duration $o(1)$. To see this, a point on the right can be
+reached by $E$, and from a point on the left we can return by
+$E$. From a point on the right, follow \eqref{eq:refW}
+until $X=A(t)$. Its velocity relative to the right endpoint,
+as well as relative to $A$, is negative of magnitude comparable
+to $L(t)$. Thus the segment stays in $I$ and the hitting time
+is $o(1)$. Solving backwards from a point on the left gives
+the other connection. These segments use the original interval
+in $t$, even when the central piece will occupy a much smaller
+range.
+
+Minimize $|f(X,t,H(t))|/D(X,t)$ on $I(t)$. If the minimum
+is $o(1)$, take a minimizing point at $T$. There $a<0$ by
+\eqref{eq:thin}, and $-g\sim D$. Use the constant coefficient
+$-a$ at that point in $W-a E$ and hold the reference point
+fixed for a small time $w$. This gives $k=-g$ and
+$\epsilon=(0,-f,0)$. Adding the connections proves the
+proposition in this case. Otherwise, shrinking the interval,
+\begin{equation}\label{eq:fd}
+ |f(X,t,H(t))|\ge c D(X,t)>0\qquad(X\in I(t)).
+\end{equation}
+
+\subsection{A critical position in a thin interval}
+A position maximizing $D$ would require knowledge of $H'$.
+Instead we select an extremum of a quotient which involves the
+height but no derivative of the curve. We then construct a
+nearby height by an equation from the fixed family.
+
+Take an interior $T_0$ and put $M=M_1(T_0)$, $\lambda=7M/10$.
+On a smaller fixed interval about $T_0$ we have
+$2/3<\lambda/M_1(t)<3/4$ by \eqref{eq:wi}. At height $H(t)$
+minimize $(g+\lambda)/f$ on $I(t)$ if $f>0$, and maximize if
+$f<0$. Since
+\[
+ H'-(g+\lambda)/f=(D-\lambda)/f ,
+\]
+by \eqref{eq:fd} the extremum has $D>\lambda$, and lies
+strictly between the endpoints. Its position is an isolated
+root in $X$ of
+\begin{equation}\label{eq:Xroot}
+ g_X f-(g+\lambda) f_X=0
+\end{equation}
+by analyticity and nonconstancy of the quotient on $I(t)$.
+
+For the original definable family, all isolated roots of
+\eqref{eq:Xroot} with $f\ne0$ are given by a finite list of
+definable functions $C(p,\lambda,t,Z)$. This follows from the
+uniform finite bound on fibers applied to the set of isolated
+roots. For each root include also
+\[
+ K=(g+\lambda)/f,\qquad f_C=f,\qquad a_C=a
+ \quad\text{at }(C,t,Z).
+\]
+By \eqref{eq:wi} and cell decomposition we can choose a
+fixed index of the extremizing root on a smaller interval.
+Apply Lemma~\ref{lem:rectangle} with parameter $(p,\lambda)$
+to $C,K,f_C,a_C$, writing $T$ for the new interior point.
+Both $p$ and $\lambda$ are fixed as $t$ varies and are suppressed
+below. With $F=|f_C(T,H(T))|$ we have on this rectangle
+\begin{equation}\label{eq:rectsize}
+ c M\le F\le C_0,\qquad |f_C|\asymp F,\qquad
+ |K|\le C_0,\qquad |K_Z|\le C_0/F\quad(h>0).
+\end{equation}
+In fact at the central point $|H'-K|\le C M/F$ by the
+extremum property and \eqref{eq:fd}. This gives the first
+three bounds after shrinking, by the normalized representations
+in Lemma~\ref{lem:rectangle}. The root remains inside the
+space box by the same representation and the fixed margin.
+On the open fiber, \eqref{eq:Xroot} yields
+$K_Z=(g_Z-K f_Z)/f_C$, giving the last bound. In particular
+we have no need of a bound on $C_Z$.
+The graph $H(t)$ lies in the rectangle for small $|t-T|$
+by \eqref{eq:beta}. There $|H'-K(t,H)|\le C M/F$.
+
+Put $t=T+F u$. We seek a function $Z(t)$ with
+\begin{equation}\label{eq:Zsmall}
+ |Z(t)-H(t)|\le C |u| M
+\end{equation}
+for small $|u|$ independent of $r$, with a finite analytic
+representation up to a scalar as a function of $u$.
+If $h=O(M)$, set $Z=\beta(t)+\sigma h$, using $Z=\beta$
+for $h=0$. The bound follows from \eqref{eq:beta}.
+If $M=o(h)$, solve $Z'=K(t,Z)$ with $Z(T)=H(T)$.
+In \eqref{eq:hrect} this becomes
+\[
+ \frac{dv}{du}=\frac{F}{h}
+  \big(K(T+F u,\beta(T+F u)+h(\sigma+v))-\beta'(T+F u)\big),
+ \qquad v(0)=0 .
+\]
+The right side at height $H$ is bounded by \eqref{eq:beta}
+and the bound for $H'-K(t,H)$. Its $v$-derivative is bounded
+by \eqref{eq:rectsize}. Hence the solution exists on a small
+fixed interval, and \eqref{eq:Zsmall} follows by Gronwall's
+inequality in $u$. By Lemma~\ref{lem:rectangle} the right
+side has a finite analytic representation up to a scalar.
+The rules following Lemma~\ref{lem:normalize} give the
+representation for the solution and thus for $Z$. They also
+apply in the case $h=O(M)$. We can therefore use
+\begin{equation}\label{eq:Bt}
+ B(t)=C(t,Z(t))
+\end{equation}
+and the corresponding values of $f_C,a_C$, with finite analytic
+representations up to scalars in $u$.
+
+We verify that on a smaller fixed interval in $u$
+\begin{equation}\label{eq:Bgood}
+ B(t)\in I(t),\qquad D(B(t),t)-d(t)/2\ge c_1 M,\qquad
+ F(B'-A')=o(L(T)).
+\end{equation}
+For $h>0$ take any height $\zeta$ between $Z(t)$ and $H(t)$.
+From \eqref{eq:rectsize}, \eqref{eq:Zsmall} and the fixed sign
+of $f_C$,
+\[
+ f_C(t,\zeta)\big(H'-K(t,\zeta)\big)\ge -C |u| M .
+\]
+Indeed the product is positive at $H(t)$, and the change
+of the second factor is at most $C |u|M/F$.
+At fixed position $C(t,\zeta)$, changing the height from
+$\zeta$ to $H(t)$ in $H'f-g$ gives
+$D(C(t,\zeta),t)\ge\lambda-C'|u|M$ by the spatial derivative
+bound. For small $|u|$ this exceeds $d(t)/2$ by at least
+$c_1 M$. By continuity the position cannot pass either
+endpoint of $I(t)$. For $h=0$ the same assertion follows
+from the extremum property. We now have
+$B-A=o(L(T))$ uniformly in this interval by \eqref{eq:thin}.
+To differentiate this estimate apply Lemma~\ref{lem:normalize}
+in $u$, temporarily including the local analytic representation
+of $A(T+F u)$ given by \eqref{eq:wi} for this curve. This gives
+the last estimate of \eqref{eq:Bgood} on a smaller interval.
+No function of the tested curve is thereby required in a control.
+
+\subsection{The control and the reference motion}
+We now prescribe $t$ and the coefficient of $E$ using the
+auxiliary height. For $0\le s\le w$ let
+\begin{equation}\label{eq:alpha}
+ \dot t=f_C(t,Z(t)),\qquad t(0)=T,\qquad
+ \alpha=B'(t)f_C(t,Z(t))-a_C(t,Z(t)).
+\end{equation}
+Here $|u|\le C w$ by \eqref{eq:rectsize}. We claim
+\begin{equation}\label{eq:alphaL}
+ \alpha=(1+o(1)) L(t)>0 .
+\end{equation}
+Indeed by \eqref{eq:Bgood}, $M=O(F)$ and $M=o(L(T))$
+we have $M(1+|B'|)=o(L(T))$. Changing the evaluation
+height in $f_C,a_C$ to $H(t)$ at fixed $B(t)$ thus changes
+$\alpha$ by $o(L(T))$. Next replace $B'$ by $A'$ using
+\eqref{eq:Bgood} and $|f(B,t,H)|=O(F)$. Finally
+$|L(B,t)-L(t)|\le C |B-A|=o(L(T))$, proving
+\eqref{eq:alphaL}.
+
+In variable $u$, $\alpha/L(T)$ has a finite analytic
+representation up to a scalar, using only \eqref{eq:Bt},
+\eqref{eq:alpha} and the scalars, since $B'=F^{-1}dB/du$.
+We may restrict to $1/2\le\alpha/L(T)\le2$ by \eqref{eq:wi}.
+The equation $\dot u=f_C/F$ also has bounded right side.
+Apply Lemma~\ref{lem:normalize} and the solution and composition
+rules following it to obtain a finite analytic representation
+for $\sqrt{\alpha/L(T)}$ as a function of rescaled time.
+In particular a further fixed reduction of $w$ is allowed,
+using a ratio in $[0,1]$ as a parameter.
+
+For the control $W+\alpha E$ we use the reference path
+$(X_*,t,H(t))$ where
+\begin{equation}\label{eq:Xstar}
+ \dot X_*=a(X_*,t,H(t))+\alpha,\qquad X_*(0)=B(T).
+\end{equation}
+The position $B$ itself satisfies
+$\dot B=a(B,t,Z(t))+\alpha$. By \eqref{eq:Zsmall}
+and Gronwall's inequality,
+$|X_*-B|\le C w^2 M$. By \eqref{eq:Bgood}, the bound on
+$D_X$ and \eqref{eq:thin}, the whole interval between $B$
+and $X_*$ remains in $I(t)$ with $D\ge c_1 M/2$. Thus the
+connections of the first subsection apply at both ends.
+Taking $k=D(X_*,t)$ on the central piece, the error in
+\eqref{eq:ref} is
+\[
+ \epsilon=\big(0,1,H'(t)\big)
+          \big(f_C(t,Z(t))-f(X_*,t,H(t))\big)=O(wM).
+\]
+The first component is exactly zero by \eqref{eq:Xstar}.
+Since the connections add only nonnegative $k$, choosing
+$w$ small gives \eqref{eq:ref} with $c_*>0$.
+
+All scalar bounds on the coefficients are independent of $r$.
+For example on the central piece use
+$l=w\max(1,L(T))$, absorbing the square roots of the two
+remaining scalar factors, each at most one, as parameters.
+The connections have lengths $o(1)$, and all fixed durations
+can be chosen arbitrarily small before letting $r$ tend to
+zero. This proves Proposition~\ref{prop:window}.

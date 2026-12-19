@@ -1,0 +1,228 @@
+\section{Local bounds in the fast flow box}\label{sec:nearaxis}
+
+We bound cycles under \eqref{eq:long} even when the radius
+changes order. We also need a local bound for a group with
+small relative displacements and small total time in separate
+units for the two coordinates.
+
+All arguments in this section concern one group of price
+scale $\lambda_*$. Use the Euler derivative with
+$\partial\lambda_*=\lambda_*$. In applications of
+\eqref{eq:scaletrans} we may reflect $x$ so that
+$E=\partial_x$, using $r=|x|$. Before rescaling, write
+$(u_i,f_i,g_i)$ for the field components and $\bar p$ for
+the transported covector in the flow box. In particular
+$\bar p_z=1+o(1)$ and $\bar p$ is bounded.
+
+For \eqref{eq:long} we use the following scales.
+\[
+ R=\max r,\qquad S=\max Y,\qquad
+ H=\min\big(\{1\}\cup\{S/R^{h_i}:i\text{ fast},\ h_i<\infty\}\big).
+\]
+The maxima are over the group.
+When both coordinates have small relative changes, let $R,S$
+be positive Puiseux scales with $S=O(R)$ and put
+\begin{equation}\label{eq:digeneral}
+ d_i=\min(d_i^0,S/R^{h_i}),\qquad
+ d_i^0=\begin{cases}R & i\text{ fast},\\ 1&i\text{ slow}.\end{cases}
+\end{equation}
+As before omit the term involving $h_i$ for $h_i=\infty$.
+
+The choices in the three applications of the local bounds
+are
+\begin{equation}\label{eq:local-table}
+\begin{array}{@{}lllll@{}}
+ \text{Hypothesis}&D& d_i &\sigma&\text{Marked letters}\\
+ \hline
+ \text{All slow}&I_3&1&1&\text{all}\\
+ \eqref{eq:long}&H I_3&H\ \text{fast},\ 1\ \text{slow}
+   &R/H&\text{slow}\\
+ \eqref{eq:smbox}&\operatorname{diag}(R,S,S)&\eqref{eq:digeneral}
+   &1& a_i\to0
+\end{array}
+\end{equation}
+With a nonempty marked set we apply
+Proposition~\ref{prop:marked}. With no marks we apply
+Proposition~\ref{prop:unmarked}. We proved the first row in
+Section~\ref{sec:slowblock}. In the last row the time unit
+of each marked letter must be bounded below.
+
+\subsection{Small transverse displacement}
+Under \eqref{eq:long} every fast field has initial direction
+parallel to $E$, since $h_i=0$ for a fast field would imply
+$r=o(Y)$. We use the second row of \eqref{eq:local-table}.
+
+\begin{proposition}\label{prop:long}
+A group satisfying \eqref{eq:long} throughout, with all letters
+of $I$ in each cycle, has a bounded number of cycles.
+\end{proposition}
+
+\begin{proof}
+We obtain a common transverse scale, rescale time and apply
+the appropriate criterion from Section~\ref{sec:localcriteria}.
+
+\noindent\textbf{Step 1. A common transverse scale.}
+Assume there are at least two cycles. At a point of maximum $r$
+we have $R^{h_i+1}=o(S)$ for fast letters, and
+$R^{h_i}=O(S)$ for slow letters, omitting infinite orders.
+In particular $R/H=o(1)$. Each fast segment has duration
+$O(R)$ by the fixed lower bound on $|u_i|$. The total fast
+duration is also $O(R)$ since the word is held fixed.
+The slow duration is $o(1)$.
+
+At an $E$ point, \eqref{eq:axisdet} gives
+$|z|\le C S+o(\lambda_*)$. For either transverse component,
+the velocity bound is $C(S/H+Y+|z|)$ on fast segments and
+$C(S+Y+|z|)$ on slow segments. Integration in both directions
+from the $E$ point gives
+\begin{equation}\label{eq:RSlong}
+ |z|\le C S+o(\lambda_*),\qquad
+ \operatorname{osc} y=o(S)+o((T_f+T_s)\lambda_*),
+\end{equation}
+where $T_f,T_s$ are the two total durations. Indeed
+$T_f/H+T_s=o(1)$, and the integrated term involving the maximum
+of $|z|$ can be absorbed in its own bound.
+
+If there is a slow letter, use \eqref{eq:cross} at an endpoint
+of its segment. Since $|\partial x|\lesssim r$,
+$|\partial y|\lesssim S$, $|u_i|\lesssim r$ and
+$|f_i|\le C S+o(\lambda_*)$, we get
+$r\lambda_*\lesssim r(S+o(\lambda_*))$ and $\lambda_*\lesssim S$.
+With only fast letters we claim $\lambda_*\lesssim S/H$.
+Otherwise $S/H=o(\lambda_*)$ as germs. Then
+$|y|+|z|=o(\lambda_*)$ and, for every letter,
+\[
+ |f_i|+|g_i|+R|\partial_x f_i|+R|\partial_x g_i|=o(\lambda_*) ,
+\]
+by Taylor expansion from the axis. The active pairing and
+$|u_i|\gtrsim1$ give $|\bar p_x|=O(\lambda_*)$.
+Thus $|\bar p[V_i,V_j]|=o(\lambda_*/R)$ for all the letters,
+using the bounded first derivatives on transverse components
+of the velocity and the preceding bounds on its $x$ derivative.
+Over total time $O(R)$ this gives a change of $o(\lambda_*)$
+in each $\bar p V_j$. A repeated letter has distinct prices
+differing by at least $c\lambda_*$, a contradiction.
+In either case \eqref{eq:RSlong} now gives
+$Y=(1+o(1))S$ throughout.
+
+\noindent\textbf{Step 2. Scaling fast time.}
+Take
+\begin{equation}\label{eq:scaleH}
+ D=H I_3,\qquad \sigma=R/H,\qquad S_0=S/H,\qquad
+ d_i=\begin{cases}H &\text{fast},\\ 1 &\text{slow}.\end{cases}
+\end{equation}
+Then $E=\partial_x$, $p^0=\bar p$,
+$T=T_f/H+T_s=o(1)$ and $\xi=\lambda_*/H$.
+Appendix~\ref{sub:longverify} proves \eqref{eq:derH}
+and the basis bounds of \eqref{eq:secondscale} with
+$r'=r/H$. The key estimates are
+$|J_y|\asymp S_0$ and $|J_x|\lesssim r'$, even for $r=o(R)$.
+Indeed on a fast segment of duration $t_m$, the distance
+from its smaller end gives $t_m\min(u,1-u)\lesssim r$.
+This bounds the change in $J_x$ under \eqref{eq:Jdelta}
+because $|\partial u|\lesssim\min(u,1-u)$.
+Thus $b_i=f_i'/J_y=O(1)$ for the scaled transverse
+component $f_i'$, and $a_i=(V_i)_x-b_iJ_x$ has a positive
+limit for fast letters and is $O(r')$ for slow ones.
+
+\noindent\textbf{Step 3. The two criteria.}
+With only fast letters, $T=O(\sigma)$ and $D_*=H$.
+All bounds of \eqref{eq:unmarked} follow, since the vertical
+derivatives of $V_i,K_{i,k}$ are $O(H)$. Thus
+Proposition~\ref{prop:unmarked} applies.
+
+If there are slow letters, mark all of them. Then
+$\xi\lesssim S_0$ and $|J_z|\lesssim S_0$ by
+\eqref{eq:RSlong} and \eqref{eq:Jdelta}. We have
+\eqref{eq:base0} from \eqref{eq:pre}, \eqref{eq:pairing}
+and the frozen derivative convention. The parameter derivative
+of $p^0$ is bounded by \eqref{eq:euler} and \eqref{eq:Jdelta}.
+By \eqref{eq:cross} on an actual slow segment,
+\[
+ a\gtrsim \frac{r\lambda_*}{H^2 S_0}
+          =r'\xi/S_0 .
+\]
+For fast segments this follows from $a\asymp1$ and
+$\xi\lesssim S_0$. Further,
+$P=p^0 E=O(S_0/\sigma)$. Indeed at an actual $E$ point it
+is $O(\lambda_*)$, and everywhere
+$|\dot P|\lesssim |P|+S_0/\sigma$ by \eqref{eq:derH} for
+$k=1$. Thus \eqref{eq:secondscale} holds with local radius
+$r'$. The integrated $a$ is $O(\sigma)$ since the scaled
+fast duration is $O(\sigma)$ and on the remaining segments
+$a=O(\sigma)$. At a switch involving a marked letter the
+smaller of the two coefficients $a_i,a_j$ belongs to a
+slow letter, hence one duration coefficient in
+\eqref{eq:scaledvar} has modulus one. This verifies
+Proposition~\ref{prop:marked} and finishes the proof.
+\end{proof}
+
+\subsection{Small relative changes in both coordinates}
+We now give a local estimate for use within the proof of
+Proposition~\ref{prop:comparable}. We scale the two plane
+coordinates separately.
+
+\begin{proposition}\label{prop:box}
+Suppose throughout a group in the chosen sector that
+\begin{equation}\label{eq:smbox}
+ r=(1+o(1))R,\qquad Y=(1+o(1))S,\qquad
+ T=\sum_m t_m/d_{i(m)}=o(1).
+\end{equation}
+Then the group has a bounded number of cycles.
+\end{proposition}
+
+\begin{proof}
+We verify the scale bounds and then decide which letters to
+mark. At an actual $E$ point $|z|\le C S+o(\lambda_*)$ by
+\eqref{eq:axisdet}. At any point on a segment of letter $i$
+the transverse speed is $O(S/d_i+|z|)$ by
+\eqref{eq:digeneral}. Integration over the finite word gives
+$|z|\le C S+o(\lambda_*)$ throughout. Also $|u_i|\lesssim R/d_i$
+since $|q|=O(R)$ in original coordinates.
+Using \eqref{eq:cross} at an actual point of each letter
+with $|\partial x|\lesssim R$, $|\partial y|\lesssim S$ gives
+\[
+ R\lambda_*\lesssim R(S/d_i+o(\lambda_*)),\qquad
+ \xi d_i=O(1),\quad \xi=\lambda_*/S .
+\]
+Thus $|z|=O(S)+o(S/D_*)$ and $\operatorname{osc}z=o(S)$.
+The height itself may be larger than $S$.
+
+Use $D=\operatorname{diag}(R,S,S)$ in
+\eqref{eq:scaletrans}, with $\sigma=1$.
+Appendix~\ref{sub:boxverify} checks the bounds on the scaled
+fields, $p^0$, $p^0J$ and the basis. In particular the signed
+orders of $R,S$ give nonzero limits for $J_x,J_y$. Each $a_i$
+has a nonnegative constant limit and $a_i\gtrsim\xi d_i$ where
+active. For a fast letter \eqref{eq:axisdet} gives a positive
+limit since $Y+r^{h_i+1}\asymp RS/d_i$.
+
+If $d_i\to0$ for a slow letter, then $S=o(R^{h_i})$,
+$|z|=o(R^{h_i})$ and $d_i=S/R^{h_i}$.
+Thus the scaled plane velocity has first component tending to
+zero and second component with nonzero limit by the order
+condition on $f_i$. The limit of $a_i$ is strictly positive
+by the nonzero limit of $J_x$. Consequently each letter with
+$a_i\to0$ is slow and has $d_i$ bounded below.
+
+If there is no such letter, the bounds just proved give
+\eqref{eq:unmarked}, so Proposition~\ref{prop:unmarked} applies.
+Otherwise mark precisely the letters with $a_i\to0$.
+Then $D_*\gtrsim1$, $\xi=O(1)$, and the bound for $p^0J$
+with the horizontal estimates gives bounded $J_z$.
+The scaled $p^0$ has bounded parameter derivative, first along
+each selection by \eqref{eq:frozen} componentwise, then at
+fixed fractions by \eqref{eq:Jdelta}. We have
+\eqref{eq:base0} for $p=p^0$ by the price equalities, and
+\eqref{eq:firstscale} with $m_0=1$. Indeed $\xi\lesssim a$
+at marked letters by the lower bound on $d_i$, and at
+the others by their positive limits. At a switch involving
+a marked letter, the smaller coefficient belongs to a
+marked letter. Hence one of $|l|,|h|$ in
+\eqref{eq:scaledvar} is bounded below. This proves the
+result by Proposition~\ref{prop:marked}.
+\end{proof}
+
+In both applications the reference $E$ is fixed by the sector.
+The field bounds hold on the pieces left after removing
+exceptional switches, including pieces on which $E$ is inactive.

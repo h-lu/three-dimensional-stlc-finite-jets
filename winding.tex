@@ -1,0 +1,161 @@
+\section{From crossings to near returns of winding number one}\label{sec:winding}
+
+We apply Lemma~\ref{lem:overlap} to the two paths
+\eqref{eq:twopaths}. A path leaving the ray and returning very
+close to its starting point can contain pieces almost parallel
+to the ray. We first bound the change of radius accounted for
+by those pieces.
+
+\subsection{Successive visits to the ray}
+Cut the two continuous projections at their visits to $x=0,y>0$.
+There is a uniform finite bound on the number of connected
+components of the visits by cell decomposition, since the pieces
+belong to the fixed finite families, including straight segments
+for jumps. Retain intervals on the ray separately. Each remaining
+arc has its interior off the ray. Write $a,b$ for the starting
+and ending radii of an arc and put $h=\max|x|$ on it.
+Let $T_f$ be the total time of the ordinary fast pieces, and
+$T_s$ the sum of slow times and all parameters $l$ of
+\eqref{eq:profiles}, counted proportionally on subintervals.
+By \eqref{eq:mixedbounds}, \eqref{eq:pointheight} and the
+fixed bound on the number of pieces,
+\begin{equation}\label{eq:striparc}
+ T_f\le C h,\qquad
+ \max |P|\le C(a+h)+\high,\qquad
+ |b-a|\le C(h+a T_s)+\high .
+\end{equation}
+Indeed, each ordinary fast piece has monotone $x$ with
+$|\dot x|$ bounded below. All other pieces apart from jumps
+contribute at most $C T_s(\max|P|+\high)$ to the displacement,
+which gives the bounds by absorption. We may exchange $a,b$.
+For an interval on the ray the same estimates hold with $h=0$.
+
+We pass to subsequences in $N$ as necessary. At each fixed $N$
+the discrete choices are constant for all sufficiently small
+$r$. The bound on the number of arcs is independent of $N$,
+so we may fix their number and their types. Call an arc narrow
+if $h=o(a)$ and wide otherwise. A wide arc has $h\gtrsim_N a$
+and $h\gtrsim_N b$. Here and below, for a finite array of
+positive definable germs indexed by $N$, we can pass to a
+subsequence on which each has a fixed power lower bound or
+is $\high$, by considering its leading orders.
+
+\begin{lemma}\label{lem:windtypes}
+After passage to a subsequence the following statements hold.
+\begin{enumerate}
+\item On narrow arcs $|b-a|\le C_N a T_s+\high$.
+\item All wide arcs of both paths depart on the same side of the
+ray and arrive on the other side.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\noindent\textbf{(1)} By \eqref{eq:striparc} we need only consider
+$aT_s=o(h)$ and $h$ with a fixed power lower bound. Reparametrize
+by $a$, which is possible by \eqref{eq:awayzero} and the
+one-variable expansions. On this narrow arc all $y=a+o(a)$.
+The slow and extra pieces and all jumps move $x$ by $o(h)$
+in total. Divide $x$ by $h$. The finitely many endpoints have
+limits, and the limiting fast intervals go from zero to $1$ or
+$-1$ and back to zero. Two of opposite directions therefore
+cover a common closed interval of positive length in their
+interiors.
+
+On a smaller such interval the two pieces can be matched at
+every $x$ by varying the radius parameter of the second piece.
+In fact for $a'\in[(1-\delta)a,(1+\delta)a]$ the ratio
+$h(a')/h(a)$ stays as close to one as desired for a small fixed
+$\delta>0$ depending on $N$, by the leading power. Thus the
+second piece still covers the interval in the original scale,
+with time margins at least $c_N h$. Its ordinate at a fixed $x$
+is continuous in $a'$ and equals $a'+o(a')$ uniformly. It
+attains the required $a+o(a)$ by the intermediate value theorem.
+The two fields have different axes since their $x$-speeds have
+opposite signs and \eqref{eq:noaxis} holds. The matching violates
+Lemma~\ref{lem:overlap}. This proves the estimate for narrow arcs.
+
+\smallskip
+\noindent\textbf{(2)} Suppose a departure and an arrival of wide
+arcs occur on the same side, possibly on a single arc. From the
+departure go up to the first $|x|=\delta_N a$ for a small fixed
+$\delta_N>0$. By the proof of \eqref{eq:striparc} on this part
+we have $|y-a|\le a/10$ after reducing $\delta_N$ and then $a$.
+Thus $x$ has fixed sign in its interior. The pieces other than
+ordinary fast pieces move by $o(a)$ in total. Divide $|x|$ by
+$a$ and take the first piece with positive limiting end value.
+It is an ordinary fast piece directed away from the ray, with
+starting value tending to zero. All preceding fast times in
+this part total $o(a)$. The same argument backwards at the
+arrival with radius $b$ gives a fast piece with the opposite
+$x$-velocity in original time.
+
+Use $a$ and $b$ as separate parameters. Both cover entire small
+intervals by \eqref{eq:awayzero}. For $a/2\le b\le2a$ the two
+fast pieces cover the same range
+$\gamma_N a\le |x|\le 2\gamma_N a$ on that side for a sufficiently
+small fixed $\gamma_N>0$, with time margins at least $c_N a$.
+There the ordinates are
+\[
+ a+O(\gamma_N a)+o(a),\qquad b+O(\gamma_N a)+o(a).
+\]
+The bounds follow from the preceding $o(a)$ displacements and
+transversality of the fast pieces. Taking $\gamma_N$ small,
+variation of $b$ matches the ordinates throughout the interval,
+again contradicting Lemma~\ref{lem:overlap}. Thus no side can
+serve for both a departure and an arrival. This proves (2).
+\end{proof}
+
+\subsection{A loop with a prescribed crossing}
+A wide arc connects the two copies of the ray in the slit plane,
+so its total continuous angle change is $2\pi$ or $-2\pi$,
+with a common sign. We use one such arc from each path.
+
+\begin{proof}[Proof of Proposition~\ref{prop:nearloop}]
+On the first path at least one wide arc strictly increases the
+radius. Indeed, if every wide arc had nonincreasing radius then
+Lemma~\ref{lem:windtypes}(1) and \eqref{eq:striparc} on intervals
+of visits would give $r\le p(1+C_N\tau)+\high$. This contradicts
+$\tau=o(\Delta)$ and Lemma~\ref{lem:step}. The second path
+likewise has a wide arc with strictly decreasing radius.
+
+Reparametrize both selected arcs by their larger radius $v$.
+Their endpoints on the ray have radii
+\[
+ a(v)<v\quad\text{to }v,\qquad
+ v\quad\text{to }b(v)<v .
+\]
+All the estimates on the two arcs persist by
+\eqref{eq:awayzero}. At $v$ their heights agree with $U_N(v)$
+up to $\high$. In the closed strip of polar coordinates cut
+at the ray, the two paths connect opposite sides in the same
+direction with reversed orders at the sides. Hence they have
+an interior intersection. For instance, disjoint compact
+paths could be approximated by disjoint polygonal paths with
+the same boundary order and interiors off the boundary.
+Deleting loops from the first polygonal path then contradicts
+the Jordan curve theorem in a rectangle containing the paths.
+The intersection can be selected definably in the plane since
+the interiors avoid the ray. The two heights there agree up to
+$\high$ by the exchange of prefixes in
+Appendix~\ref{sec:precision}.
+
+From $v$ we follow the second arc up to the intersection and
+the first from the intersection back to $v$. The horizontal
+winding number has absolute value one since the two copies of
+the intersection have the same angle in the strip. All jumps
+and matching errors in this finite path are $\high$. Deleting
+them, starting at $(0,v,U_N(v))$ and using the same flows and
+parameters changes all points by $\high$, by \eqref{eq:flow}.
+The actual projection closed by a short straight segment has
+the same winding number, since its distance from zero before
+the change has a fixed power lower bound by
+\eqref{eq:awayzero}. The closing segment is in $y>0$, so the
+actual path meets the required opposite half of the section.
+
+For any extra piece the state norm stays comparable to its
+original initial norm by \eqref{eq:mixedbounds}, even if we cut
+or reverse the profile. The changes just made are negligible
+relative to that norm by \eqref{eq:awayzero}. This gives
+\eqref{eq:slowcenter}. The length bound counts only the original
+finite tests and a bounded number of cuts.
+\end{proof}
