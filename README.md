@@ -3,6 +3,8 @@
 **Haibo Lu**  
 Shanghai Institute of Technology
 
+[![Lean CI](https://github.com/h-lu/three-dimensional-stlc-finite-jets/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/three-dimensional-stlc-finite-jets/actions/workflows/lean.yml)
+
 ## Question
 
 For a real analytic control-affine system in three state variables, how small can the reachable neighborhood of a drift equilibrium be? Does fixing finitely many Taylor coefficients preserve small-time local controllability (STLC)?
@@ -19,6 +21,20 @@ The implication starts from STLC of $X$ and gives no finite test for failure of 
 ## Main contributions
 
 A one-sided region of reachable points and an inverse flow give the jet implication. To prove the ball estimate, the paper constructs two comparison graphs with a common rule for initial heights. Independent time prices and second variations bound repetition in minimizing paths. When the leading height coefficient vanishes, the proof compares individual fields and restores each intermediate radius exactly.
+
+## Lean formalization of Theorem 1.2
+
+[The complete main theorem](formalization/STLC3/Theorem12.lean) proves both conclusions of the public 125-page preprint under its stated hypotheses. In particular, it proves the **whole reachable-ball lower bound for every sufficiently small positive time** using actual trajectories under measurable cube-valued controls, and **persistence under matching finite Taylor jets**, with the jet order fixed before quantifying over analytic perturbations.
+
+The [statement comparison](formalization/scripts/PaperStatement.lean) checks the paper formulation in both directions against the [Lean statement](formalization/STLC3/Statement.lean). See the [proof-to-paper map](formalization/docs/PROOFS.md) and [verification record](formalization/docs/VERIFICATION.md). The cold local rebuild checked 1,968 project modules; axiom auditing and fresh Lean kernel replay passed. The formalization covers the main theorem, not every separately stated claim or example in the paper.
+
+GitHub Actions uses pinned Lean and Mathlib versions, a clean project build, a transitive axiom audit, and fresh kernel replay. For local replication:
+
+```bash
+cd formalization
+lake exe cache get
+bash scripts/check.sh --clean
+```
 
 ## Build
 

@@ -1,0 +1,51 @@
+name: Lean formal verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths: ['formalization/**', '.github/workflows/lean.yml', 'intro.tex', 'paper.pdf']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  theorem-1-2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      LEAN_NUM_THREADS: "2"
+      LAKE_ARTIFACT_CACHE: "false"
+    defaults:
+      run:
+        shell: bash
+        working-directory: formalization
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formalization
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "false"
+      - name: Fetch the pinned modules used by the proof
+        run: |
+          export MATHLIB_CACHE_DIR="$RUNNER_TEMP/stlc3-mathlib-cache"
+          lean --version | grep -F 'version 4.36.0,'
+          imports=$(grep -rhE --include='*.lean' '^(public )?import Mathlib\.' STLC3.lean STLC3 scripts | awk '{print $NF}' | sort -u)
+          test -n "$imports"
+          mapfile -t modules <<< "$imports"
+          lake exe cache get "${modules[@]}"
+          lake exe cache clean!
+          git diff --exit-code -- lean-toolchain lakefile.toml lake-manifest.json
+          df -h .
+      - name: Cold project build, exact statement check, axiom audit and fresh kernel replay
+        run: |
+          time bash scripts/check.sh --clean
+          git diff --exit-code -- lean-toolchain lakefile.toml lake-manifest.json
