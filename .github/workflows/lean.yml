@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    paths: ['formalization/**', '.github/workflows/lean.yml', 'intro.tex', 'paper.pdf']
+    paths: ['formalization/**', '.github/workflows/lean.yml', 'paper/latex/intro.tex', 'paper/paper.pdf']
   workflow_dispatch:
 
 permissions:

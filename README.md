@@ -36,6 +36,12 @@ lake exe cache get
 bash scripts/check.sh --clean
 ```
 
+## Repository layout
+
+- [Paper](paper/): the [125-page PDF](paper/paper.pdf), [LaTeX source archive](paper/source.zip), and [checksums](paper/SHA256SUMS).
+- [LaTeX sources](paper/latex/): the manuscript source and its local build script.
+- [Lean formalization](formalization/): the statements, proofs, and verification instructions.
+
 ## Build
 
 Extract the source archive into a writable directory and run
@@ -48,4 +54,4 @@ The script produces the A4 file `main.pdf` from `main.tex`. It uses a POSIX shel
 
 Every run starts in an empty directory under `.build/`. The script checks the last two sets of references, the log and the page size before copying the PDF. A fixed build timestamp permits byte comparisons with the same TeX installation and fonts.
 
-The [125-page preprint](paper.pdf) and [standalone LaTeX source archive](source.zip) are included. To build straight from a repository checkout, run `sh build.sh`.
+From a repository checkout, run `sh paper/latex/build.sh`. The rebuilt PDF is written to `paper/latex/main.pdf`; the checked-in PDF stays at `paper/paper.pdf`. To verify the released files, run `(cd paper && sha256sum -c SHA256SUMS)`.

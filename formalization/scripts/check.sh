@@ -8,12 +8,12 @@ case "${1:-}" in
   *) echo "Usage: bash scripts/check.sh [--clean]" >&2; exit 2 ;;
 esac
 
-echo '3049bee1d8a2bd03281637ff2368f276ec5f07a4b26886c2c08fcf57014270be  ../paper.pdf' | sha256sum --check
+echo '3049bee1d8a2bd03281637ff2368f276ec5f07a4b26886c2c08fcf57014270be  ../paper/paper.pdf' | sha256sum --check
 python3 - <<'PAPER_CHECK'
 import hashlib
 import pathlib
 import re
-source = pathlib.Path('../intro.tex').read_bytes()
+source = pathlib.Path('../paper/latex/intro.tex').read_bytes()
 theorem = re.search(rb'\\begin\{theorem\}\\label\{thm:main\}(.*?)\\end\{theorem\}', source, re.S)
 if not theorem or hashlib.sha256(theorem[1]).hexdigest() != '0319a143cae905a6b35f87a6c2952fe5d5d3d01912cbb7ad4feae3cc26f16332':
     raise SystemExit('The public preprint theorem statement changed')
