@@ -1,4 +1,4 @@
-# Reachable balls and finite jets for small-time local controllability in dimension three
+# Small-Time Local Controllability in Dimension Three: Reachable-Ball Bounds and Finite-Jet Determination
 
 **Haibo Lu**  
 Shanghai Institute of Technology

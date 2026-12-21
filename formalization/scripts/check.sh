@@ -8,7 +8,7 @@ case "${1:-}" in
   *) echo "Usage: bash scripts/check.sh [--clean]" >&2; exit 2 ;;
 esac
 
-echo 'bf9becb3a95ac0eb0d2f03b10344b9fc46fc627351c68f784e250e59908ab41f  ../paper.pdf' | sha256sum --check
+echo '3049bee1d8a2bd03281637ff2368f276ec5f07a4b26886c2c08fcf57014270be  ../paper.pdf' | sha256sum --check
 python3 - <<'PAPER_CHECK'
 import hashlib
 import pathlib

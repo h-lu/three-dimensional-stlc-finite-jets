@@ -49,7 +49,8 @@ lake env lean scripts/MainDependencies.lean
 | 对象 | 核对值 |
 |---|---|
 | 公开预印本 | 125 页版；第 1.2 定理 LaTeX 文字与原验收版本逐字节一致 |
-| 公开论文 PDF 的 SHA-256 | `bf9becb3a95ac0eb0d2f03b10344b9fc46fc627351c68f784e250e59908ab41f` |
+| 当前公开论文 PDF 的 SHA-256 | `3049bee1d8a2bd03281637ff2368f276ec5f07a4b26886c2c08fcf57014270be` |
+| 标题更新前的原验收 PDF SHA-256 | `bf9becb3a95ac0eb0d2f03b10344b9fc46fc627351c68f784e250e59908ab41f` |
 | 公开第 1.2 定理 LaTeX 陈述 SHA-256 | `0319a143cae905a6b35f87a6c2952fe5d5d3d01912cbb7ad4feae3cc26f16332` |
 | 原始 Statement.lean 的 SHA-256 | `5865fc1420b2a6c94711311d44662ddf6617466fae3655649fb9d455ceeaa003` |
 | Lean | 4.36.0，`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9` |
@@ -57,7 +58,7 @@ lake env lean scripts/MainDependencies.lean
 | 主证明传递依赖，含主项 | 77,632 个常量，其中 1,931 个项目模块贡献 17,802 个声明，含 13,828 个定理条目 |
 | 全库审计 | 1,968 个项目模块，23,030 个声明，含 16,228 个定理条目。传递依赖共 83,203 个常量 |
 
-本次核验于 05:53:30 UTC 开始，06:34:27 UTC 结束。源码、构建日志、生成的 `.olean` 和导入环境各自给出 1,968 个互不重复的项目模块，四份清单一致。锁定的九个依赖包版本与清单逐一相符。公开版第 1.2 定理陈述与本地核验时的论文版本逐字节一致；公开 PDF 保持原状。
+本次核验于 05:53:30 UTC 开始，06:34:27 UTC 结束。源码、构建日志、生成的 `.olean` 和导入环境各自给出 1,968 个互不重复的项目模块，四份清单一致。锁定的九个依赖包版本与清单逐一相符。公开版第 1.2 定理陈述与本地核验时的论文版本逐字节一致；此后仅更换论文标题、页眉短标题和 PDF 标题元数据。定理陈述与 Lean 证明源码不变。
 
 核验脚本对项目 Lean 源码扫描了 `sorry`、`admit`、`axiom`、`unsafe`、`native_decide`、`implemented_by`、`extern` 和 `partial`。扫描与内核常量审计均通过。全部 1,706 条公理查询输出都只列出 `propext`、`Classical.choice`、`Quot.sound`。主定理的依赖路径在常规构建和空目录构建中输出一致。
 
