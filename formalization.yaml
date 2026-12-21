@@ -1,0 +1,54 @@
+version: "v0.4"
+project:
+  name: "Reachable balls and finite jets for small-time local controllability in dimension three"
+  description: >-
+    For a real analytic control-affine system in three state variables
+    with bounded measurable controls, small-time local controllability
+    at a drift equilibrium implies a power-law inner bound on the set
+    of actual reachable endpoints and persistence of controllability
+    under every analytic perturbation agreeing through a fixed finite jet.
+  authors:
+    - name: "Haibo Lu"
+      github: "h-lu"
+  license: "Apache-2.0"
+  responsible_maintainers: ["Haibo Lu"]
+classification:
+  arxiv: ["math.OC", "math.DS"]
+  msc2020: ["93B05", "37C10", "03B35"]
+sources:
+  - title: "Reachable balls and finite jets for small-time local controllability in dimension three"
+    type: paper
+    authors: ["Haibo Lu"]
+    location: "https://github.com/h-lu/three-dimensional-stlc-finite-jets/blob/12ef169823aa5e469d112533b7e58995d54b632d/paper.pdf"
+    relationship: formalizes
+    note: "Theorem 1.2, both conclusions, in the public 125-page version."
+    author_endorsement: participated
+related_formalizations:
+  - id: "https://github.com/h-lu/three-dimensional-stlc-finite-jets/tree/12ef169823aa5e469d112533b7e58995d54b632d/formalization"
+    relationship: adapts
+    note: "The complete substantive Lean development is included with identical proof sources plus separate Comparator entry points."
+status:
+  scope: "Theorem 1.2 in full: the reachable-ball bound and finite-jet persistence."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.3 Astra"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4 and pinned Mathlib, with a clean rebuild and fresh Lean kernel replay."
+  spend_usd: "not tracked"
+fidelity:
+  divergences: "No theorem-level divergence known. Reachability uses actual absolutely continuous trajectories and interval-restricted measurable cube-valued control representatives. Equality of multilinear derivatives is equivalent to equality of the mixed partial derivatives through the indicated order."
+review:
+  status: "Clean rebuild, statement comparison, axiom audit, and fresh Lean kernel replay performed; no outside peer review claimed."
+  reviewers: []
+alignment:
+  namespace: "STLC3"
+  statements:
+    - source: "Theorem 1.2"
+      lean: "STLC3.palomar_theorem_1_2"
+      module: "Solution"
+      status: "proved"
+      note: "The same positive c, p and T0 work for every sufficiently small positive time; the fixed finite order N precedes quantification over perturbations."
