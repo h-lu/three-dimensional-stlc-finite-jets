@@ -1,6 +1,6 @@
 version: "v0.4"
 project:
-  name: "Reachable balls and finite jets for small-time local controllability in dimension three"
+  name: "Small-Time Local Controllability in Dimension Three: Reachable-Ball Bounds and Finite-Jet Determination"
   description: >-
     For a real analytic control-affine system in three state variables
     with bounded measurable controls, small-time local controllability
@@ -16,10 +16,10 @@ classification:
   arxiv: ["math.OC", "math.DS"]
   msc2020: ["93B05", "37C10", "03B35"]
 sources:
-  - title: "Reachable balls and finite jets for small-time local controllability in dimension three"
+  - title: "Small-Time Local Controllability in Dimension Three: Reachable-Ball Bounds and Finite-Jet Determination"
     type: paper
     authors: ["Haibo Lu"]
-    location: "https://github.com/h-lu/three-dimensional-stlc-finite-jets/blob/12ef169823aa5e469d112533b7e58995d54b632d/paper.pdf"
+    location: "https://github.com/h-lu/three-dimensional-stlc-finite-jets/blob/275db224d02e2b6a2bb0640f5e1b5bcd06095dc7/paper/paper.pdf"
     relationship: formalizes
     note: "Theorem 1.2, both conclusions, in the public 125-page version."
     author_endorsement: participated
