@@ -5,6 +5,8 @@ Shanghai Institute of Technology
 
 [![Lean CI](https://github.com/h-lu/three-dimensional-stlc-finite-jets/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/three-dimensional-stlc-finite-jets/actions/workflows/lean.yml)
 
+**Palomar:** [PALOMAR-2026-12-22-000073 (v1) — Lean-verified registration of the reachable-ball and finite-jet persistence theorem](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000073&version=1).
+
 ## Question
 
 For a real analytic control-affine system in three state variables, how small can the reachable neighborhood of a drift equilibrium be? Does fixing finitely many Taylor coefficients preserve small-time local controllability (STLC)?
